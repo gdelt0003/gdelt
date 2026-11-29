@@ -1,7 +1,287 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T00:35:39+00:00",
+  "generated_at": "2026-11-29T17:47:01+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 0,
-  "items": []
+  "records": 3,
+  "items": [
+    {
+      "id": "RT_20261129_053000_Worlds_Apart",
+      "title": "of all it's insults or whether it's eyes in court doing what many people thought you would think do, and not teaming up with benjamin netanyahu with the, to splitting the role of p…",
+      "source": "RT",
+      "date": "2026-11-29T00:00:00Z",
+      "image_url": "https://archive.org/services/img/RT_20261129_053000_Worlds_Apart/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/RT_20261129_053000_Worlds_Apart",
+      "description_zh": "画面候选标签：text on screen、a protest、an explosion、military、a news studio、屏幕文字、抗议活动、police、flooding、a flag、a mountain、an animal",
+      "description_en": "Visual candidate labels: text on screen, a protest, an explosion, military, a news studio, 屏幕文字, 抗议活动, police, flooding, a flag, a mountain, an animal",
+      "keywords": "text on screen,a protest,an explosion,military,a news studio,屏幕文字,抗议活动,police,flooding,a flag,a mountain,an animal,basketball,a speech,a train,fire,a horse,新闻演播室,a beach,a river",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.4261
+        },
+        {
+          "label": "a protest",
+          "score": 0.397
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3767
+        },
+        {
+          "label": "military",
+          "score": 0.3555
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3528
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3525
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3523
+        },
+        {
+          "label": "police",
+          "score": 0.3512
+        },
+        {
+          "label": "flooding",
+          "score": 0.3407
+        },
+        {
+          "label": "a flag",
+          "score": 0.3396
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3378
+        },
+        {
+          "label": "an animal",
+          "score": 0.3323
+        },
+        {
+          "label": "basketball",
+          "score": 0.3317
+        },
+        {
+          "label": "a speech",
+          "score": 0.3305
+        },
+        {
+          "label": "a train",
+          "score": 0.3289
+        },
+        {
+          "label": "fire",
+          "score": 0.3279
+        },
+        {
+          "label": "a horse",
+          "score": 0.3263
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.325
+        },
+        {
+          "label": "a beach",
+          "score": 0.3216
+        },
+        {
+          "label": "a river",
+          "score": 0.3191
+        }
+      ]
+    },
+    {
+      "id": "ALARABIYA_20261129_010000",
+      "title": "on behalf of the iraqi government, al arabiya confirms that securing the borders is the responsibility of the federal government and that iraq's crossings are sovereign.",
+      "source": "ALARABIYA",
+      "date": "2026-11-29T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALARABIYA_20261129_010000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALARABIYA_20261129_010000",
+      "description_zh": "画面候选标签：a building、an explosion、a news studio、text on screen、a city street、a map、a flag、fire、police、a road、a protest、a ship",
+      "description_en": "Visual candidate labels: a building, an explosion, a news studio, text on screen, a city street, a map, a flag, fire, police, a road, a protest, a ship",
+      "keywords": "a building,an explosion,a news studio,text on screen,a city street,a map,a flag,fire,police,a road,a protest,a ship,a crowd,an animal,抗议活动,a speech,flooding,a train,running,新闻演播室",
+      "visual_labels": [
+        {
+          "label": "a building",
+          "score": 0.4215
+        },
+        {
+          "label": "an explosion",
+          "score": 0.407
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3995
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3936
+        },
+        {
+          "label": "a city street",
+          "score": 0.3874
+        },
+        {
+          "label": "a map",
+          "score": 0.38
+        },
+        {
+          "label": "a flag",
+          "score": 0.3757
+        },
+        {
+          "label": "fire",
+          "score": 0.3725
+        },
+        {
+          "label": "police",
+          "score": 0.3719
+        },
+        {
+          "label": "a road",
+          "score": 0.3705
+        },
+        {
+          "label": "a protest",
+          "score": 0.368
+        },
+        {
+          "label": "a ship",
+          "score": 0.3638
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3631
+        },
+        {
+          "label": "an animal",
+          "score": 0.3624
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.358
+        },
+        {
+          "label": "a speech",
+          "score": 0.3575
+        },
+        {
+          "label": "flooding",
+          "score": 0.3549
+        },
+        {
+          "label": "a train",
+          "score": 0.3543
+        },
+        {
+          "label": "running",
+          "score": 0.3527
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3512
+        }
+      ]
+    },
+    {
+      "id": "YONHAPNEWS_20261129_010000",
+      "title": "according to the fire department, two people were transported to the hospital in cardiac arrest due to the fire that broke out around 6:32 am today.",
+      "source": "YONHAPNEWS",
+      "date": "2026-11-29T00:00:00Z",
+      "image_url": "https://archive.org/services/img/YONHAPNEWS_20261129_010000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/YONHAPNEWS_20261129_010000",
+      "description_zh": "画面候选标签：a news studio、text on screen、屏幕文字、抗议活动、新闻演播室、a protest、fire、a speech、an explosion、police、a river、a map",
+      "description_en": "Visual candidate labels: a news studio, text on screen, 屏幕文字, 抗议活动, 新闻演播室, a protest, fire, a speech, an explosion, police, a river, a map",
+      "keywords": "a news studio,text on screen,屏幕文字,抗议活动,新闻演播室,a protest,fire,a speech,an explosion,police,a river,a map,smoke,警察,a flag,演讲,military,a mountain,a ship,a crowd",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.3877
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3711
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3634
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3631
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.361
+        },
+        {
+          "label": "a protest",
+          "score": 0.3595
+        },
+        {
+          "label": "fire",
+          "score": 0.3519
+        },
+        {
+          "label": "a speech",
+          "score": 0.348
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3431
+        },
+        {
+          "label": "police",
+          "score": 0.3407
+        },
+        {
+          "label": "a river",
+          "score": 0.3394
+        },
+        {
+          "label": "a map",
+          "score": 0.336
+        },
+        {
+          "label": "smoke",
+          "score": 0.3332
+        },
+        {
+          "label": "警察",
+          "score": 0.3303
+        },
+        {
+          "label": "a flag",
+          "score": 0.3293
+        },
+        {
+          "label": "演讲",
+          "score": 0.3275
+        },
+        {
+          "label": "military",
+          "score": 0.3271
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3249
+        },
+        {
+          "label": "a ship",
+          "score": 0.3246
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3222
+        }
+      ]
+    }
+  ]
 }
