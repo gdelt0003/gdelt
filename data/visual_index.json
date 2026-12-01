@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T08:13:24+00:00",
+  "generated_at": "2026-11-30T21:25:19+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "RT_20261130_013000_Going_Underground",
-      "title": "according to vice president bonds, the victories of the democrats fell more on the children of guys or in lebanon, and more more on russia through ukraine.",
-      "source": "RT",
+      "id": "VTV1_20261130_043000",
+      "title": "tran len minh, ceo of vristing, for coming to discuss with is not only a recognition of financial capacity and economic prospects, but also opens up more room for vietnam to access…",
+      "source": "VTV1",
       "date": "2026-11-30T00:00:00Z",
-      "image_url": "https://archive.org/services/img/RT_20261130_013000_Going_Underground/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/RT_20261130_013000_Going_Underground",
-      "description_zh": "画面候选标签：a news studio、a protest、新闻演播室、text on screen、a sports match、an explosion、a road、a train、a speech、flooding、fire、a building",
-      "description_en": "Visual candidate labels: a news studio, a protest, 新闻演播室, text on screen, a sports match, an explosion, a road, a train, a speech, flooding, fire, a building",
-      "keywords": "a news studio,a protest,新闻演播室,text on screen,a sports match,an explosion,a road,a train,a speech,flooding,fire,a building,military,a ship,a forest,an airplane,a river,smoke,a horse,police",
+      "image_url": "https://archive.org/services/img/VTV1_20261130_043000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/VTV1_20261130_043000",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a protest、text on screen、a speech、演讲、屏幕文字、a sports match、抗议活动、basketball、a road、police",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a protest, text on screen, a speech, 演讲, 屏幕文字, a sports match, 抗议活动, basketball, a road, police",
+      "keywords": "a news studio,新闻演播室,a protest,text on screen,a speech,演讲,屏幕文字,a sports match,抗议活动,basketball,a road,police,a building,a flag,a ship,soccer,running,an explosion,a car,a river",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4425
-        },
-        {
-          "label": "a protest",
-          "score": 0.4135
+          "score": 0.4111
         },
         {
           "label": "新闻演播室",
-          "score": 0.4103
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3997
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3976
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3975
-        },
-        {
-          "label": "a road",
-          "score": 0.3824
-        },
-        {
-          "label": "a train",
-          "score": 0.3786
-        },
-        {
-          "label": "a speech",
-          "score": 0.3728
-        },
-        {
-          "label": "flooding",
-          "score": 0.3702
-        },
-        {
-          "label": "fire",
-          "score": 0.3689
-        },
-        {
-          "label": "a building",
-          "score": 0.3683
-        },
-        {
-          "label": "military",
-          "score": 0.3682
-        },
-        {
-          "label": "a ship",
-          "score": 0.3659
-        },
-        {
-          "label": "a forest",
-          "score": 0.3657
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3625
-        },
-        {
-          "label": "a river",
-          "score": 0.3624
-        },
-        {
-          "label": "smoke",
-          "score": 0.3615
-        },
-        {
-          "label": "a horse",
-          "score": 0.3583
-        },
-        {
-          "label": "police",
-          "score": 0.3583
-        }
-      ]
-    },
-    {
-      "id": "TV3_20261130_000000",
-      "title": "and that is, obviously it has not been the first force, i think that today the left-right axis and above all, the right turn, is confirmed in catalonia and the rest of spain, and f…",
-      "source": "TV3",
-      "date": "2026-11-30T00:00:00Z",
-      "image_url": "https://archive.org/services/img/TV3_20261130_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/TV3_20261130_000000",
-      "description_zh": "画面候选标签：a news studio、a protest、text on screen、新闻演播室、a speech、a crowd、a flag、抗议活动、an explosion、police、a sports match、fire",
-      "description_en": "Visual candidate labels: a news studio, a protest, text on screen, 新闻演播室, a speech, a crowd, a flag, 抗议活动, an explosion, police, a sports match, fire",
-      "keywords": "a news studio,a protest,text on screen,新闻演播室,a speech,a crowd,a flag,抗议活动,an explosion,police,a sports match,fire,soccer,屏幕文字,a building,a river,smoke,an animal,演讲,flooding",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4434
+          "score": 0.4074
         },
         {
           "label": "a protest",
-          "score": 0.4146
+          "score": 0.3903
         },
         {
           "label": "text on screen",
-          "score": 0.3963
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.396
+          "score": 0.3691
         },
         {
           "label": "a speech",
-          "score": 0.3907
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3896
-        },
-        {
-          "label": "a flag",
-          "score": 0.3896
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3888
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3761
-        },
-        {
-          "label": "police",
-          "score": 0.3747
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3743
-        },
-        {
-          "label": "fire",
-          "score": 0.364
-        },
-        {
-          "label": "soccer",
-          "score": 0.363
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3625
-        },
-        {
-          "label": "a building",
-          "score": 0.3607
-        },
-        {
-          "label": "a river",
-          "score": 0.359
-        },
-        {
-          "label": "smoke",
-          "score": 0.357
-        },
-        {
-          "label": "an animal",
-          "score": 0.3567
+          "score": 0.3585
         },
         {
           "label": "演讲",
-          "score": 0.3525
+          "score": 0.3569
         },
         {
-          "label": "flooding",
-          "score": 0.3511
+          "label": "屏幕文字",
+          "score": 0.3567
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3497
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.343
+        },
+        {
+          "label": "basketball",
+          "score": 0.3418
+        },
+        {
+          "label": "a road",
+          "score": 0.3403
+        },
+        {
+          "label": "police",
+          "score": 0.3398
+        },
+        {
+          "label": "a building",
+          "score": 0.3391
+        },
+        {
+          "label": "a flag",
+          "score": 0.3336
+        },
+        {
+          "label": "a ship",
+          "score": 0.3313
+        },
+        {
+          "label": "soccer",
+          "score": 0.3304
+        },
+        {
+          "label": "running",
+          "score": 0.327
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3269
+        },
+        {
+          "label": "a car",
+          "score": 0.3251
+        },
+        {
+          "label": "a river",
+          "score": 0.3251
         }
       ]
     },
     {
-      "id": "SUDAN_20261130_003000",
-      "title": "i mean, the efforts of the government, the state government and the executive body in rehabilitating the internal roads in al-jazirah state.",
-      "source": "SUDAN",
+      "id": "RTPI_20261130_041100_Hora_dos_Portugueses",
+      "title": "after the trilateral summit between the presidents of russia, china and the united states, psd and cds meps say that the european union should engage in dialogue with major powers…",
+      "source": "RTPI",
       "date": "2026-11-30T00:00:00Z",
-      "image_url": "https://archive.org/services/img/SUDAN_20261130_003000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/SUDAN_20261130_003000",
-      "description_zh": "画面候选标签：a news studio、text on screen、a protest、a flag、a crowd、an explosion、新闻演播室、抗议活动、a building、a truck、fire、police",
-      "description_en": "Visual candidate labels: a news studio, text on screen, a protest, a flag, a crowd, an explosion, 新闻演播室, 抗议活动, a building, a truck, fire, police",
-      "keywords": "a news studio,text on screen,a protest,a flag,a crowd,an explosion,新闻演播室,抗议活动,a building,a truck,fire,police,a speech,basketball,a ship,military,a sports match,屏幕文字,a car,a road",
+      "image_url": "https://archive.org/services/img/RTPI_20261130_041100_Hora_dos_Portugueses/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/RTPI_20261130_041100_Hora_dos_Portugueses",
+      "description_zh": "画面候选标签：a protest、a city street、running、a crowd、police、a road、抗议活动、an explosion、a sports match、flooding、a forest、a map",
+      "description_en": "Visual candidate labels: a protest, a city street, running, a crowd, police, a road, 抗议活动, an explosion, a sports match, flooding, a forest, a map",
+      "keywords": "a protest,a city street,running,a crowd,police,a road,抗议活动,an explosion,a sports match,flooding,a forest,a map,a river,soccer,the countryside,a building,城市街道,a train,a news studio,text on screen",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4204
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3878
-        },
-        {
           "label": "a protest",
-          "score": 0.3807
+          "score": 0.4296
         },
         {
-          "label": "a flag",
-          "score": 0.3748
+          "label": "a city street",
+          "score": 0.417
+        },
+        {
+          "label": "running",
+          "score": 0.4123
         },
         {
           "label": "a crowd",
-          "score": 0.3717
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3639
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3613
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3596
-        },
-        {
-          "label": "a building",
-          "score": 0.3592
-        },
-        {
-          "label": "a truck",
-          "score": 0.358
-        },
-        {
-          "label": "fire",
-          "score": 0.357
+          "score": 0.4106
         },
         {
           "label": "police",
-          "score": 0.3562
-        },
-        {
-          "label": "a speech",
-          "score": 0.3551
-        },
-        {
-          "label": "basketball",
-          "score": 0.3463
-        },
-        {
-          "label": "a ship",
-          "score": 0.343
-        },
-        {
-          "label": "military",
-          "score": 0.3422
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3402
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3383
-        },
-        {
-          "label": "a car",
-          "score": 0.3371
+          "score": 0.4064
         },
         {
           "label": "a road",
-          "score": 0.3359
+          "score": 0.4053
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3971
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3902
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3894
+        },
+        {
+          "label": "flooding",
+          "score": 0.3851
+        },
+        {
+          "label": "a forest",
+          "score": 0.3848
+        },
+        {
+          "label": "a map",
+          "score": 0.3806
+        },
+        {
+          "label": "a river",
+          "score": 0.3796
+        },
+        {
+          "label": "soccer",
+          "score": 0.3711
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3699
+        },
+        {
+          "label": "a building",
+          "score": 0.3695
+        },
+        {
+          "label": "城市街道",
+          "score": 0.3686
+        },
+        {
+          "label": "a train",
+          "score": 0.3685
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3666
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3659
+        }
+      ]
+    },
+    {
+      "id": "FRANCE24_20261130_030000",
+      "title": "okay, you just deciphering the results of the let's review these figures when we say that he legislative elections in spain, which mark a turning point, the end of the pedro sanche…",
+      "source": "FRANCE24",
+      "date": "2026-11-30T00:00:00Z",
+      "image_url": "https://archive.org/services/img/FRANCE24_20261130_030000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/FRANCE24_20261130_030000",
+      "description_zh": "画面候选标签：text on screen、a speech、a news studio、a map、a flag、a building、a sports match、basketball、soccer、a river、flooding、an explosion",
+      "description_en": "Visual candidate labels: text on screen, a speech, a news studio, a map, a flag, a building, a sports match, basketball, soccer, a river, flooding, an explosion",
+      "keywords": "text on screen,a speech,a news studio,a map,a flag,a building,a sports match,basketball,soccer,a river,flooding,an explosion,a road,a crowd,a beach,an airplane,屏幕文字,a mountain,a city street,a ship",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.4293
+        },
+        {
+          "label": "a speech",
+          "score": 0.4206
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4177
+        },
+        {
+          "label": "a map",
+          "score": 0.4159
+        },
+        {
+          "label": "a flag",
+          "score": 0.3996
+        },
+        {
+          "label": "a building",
+          "score": 0.3953
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3917
+        },
+        {
+          "label": "basketball",
+          "score": 0.3897
+        },
+        {
+          "label": "soccer",
+          "score": 0.3867
+        },
+        {
+          "label": "a river",
+          "score": 0.3851
+        },
+        {
+          "label": "flooding",
+          "score": 0.3839
+        },
+        {
+          "label": "an explosion",
+          "score": 0.38
+        },
+        {
+          "label": "a road",
+          "score": 0.3797
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3772
+        },
+        {
+          "label": "a beach",
+          "score": 0.3753
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3738
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3733
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3716
+        },
+        {
+          "label": "a city street",
+          "score": 0.3696
+        },
+        {
+          "label": "a ship",
+          "score": 0.3682
         }
       ]
     }
