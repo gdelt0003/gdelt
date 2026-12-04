@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T08:58:27+00:00",
+  "generated_at": "2026-12-04T07:53:09+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "HIRTV_20261202_000000_Televizios_vasarlasi_musorablak",
-      "title": "these companies are already playing a very important role in hungary, and we welcome their contributions public, because there is a great to the hungarian economy.\" they already kn…",
-      "source": "HIRTV",
-      "date": "2026-12-02T00:00:00Z",
-      "image_url": "https://archive.org/services/img/HIRTV_20261202_000000_Televizios_vasarlasi_musorablak/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/HIRTV_20261202_000000_Televizios_vasarlasi_musorablak",
-      "description_zh": "画面候选标签：a news studio、text on screen、a protest、新闻演播室、a building、a river、an explosion、an animal、a mountain、a flag、flooding、a train",
-      "description_en": "Visual candidate labels: a news studio, text on screen, a protest, 新闻演播室, a building, a river, an explosion, an animal, a mountain, a flag, flooding, a train",
-      "keywords": "a news studio,text on screen,a protest,新闻演播室,a building,a river,an explosion,an animal,a mountain,a flag,flooding,a train,a ship,military,a speech,the countryside,a sports match,a city street,抗议活动,a crowd",
+      "id": "BBCNEWS_20261204_030000_Newsday",
+      "title": "jensen wong has for the first time admitted advanced ai chips were smuggled into china, and his affair with alice wang continued despite warnings over mega speed the company she le…",
+      "source": "BBCNEWS",
+      "date": "2026-12-04T00:00:00Z",
+      "image_url": "https://archive.org/services/img/BBCNEWS_20261204_030000_Newsday/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/BBCNEWS_20261204_030000_Newsday",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a building、text on screen、an explosion、a flag、a protest、police、a city street、fire、屏幕文字、basketball",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a building, text on screen, an explosion, a flag, a protest, police, a city street, fire, 屏幕文字, basketball",
+      "keywords": "a news studio,新闻演播室,a building,text on screen,an explosion,a flag,a protest,police,a city street,fire,屏幕文字,basketball,烟雾,建筑物,a river,a road,抗议活动,a speech,a crowd,an animal",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4377
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4206
-        },
-        {
-          "label": "a protest",
-          "score": 0.4183
+          "score": 0.4758
         },
         {
           "label": "新闻演播室",
-          "score": 0.4039
+          "score": 0.4246
         },
         {
           "label": "a building",
-          "score": 0.3977
+          "score": 0.4216
         },
         {
-          "label": "a river",
-          "score": 0.3934
+          "label": "text on screen",
+          "score": 0.3813
         },
         {
           "label": "an explosion",
-          "score": 0.3934
-        },
-        {
-          "label": "an animal",
-          "score": 0.3818
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3818
-        },
-        {
-          "label": "a flag",
-          "score": 0.3818
-        },
-        {
-          "label": "flooding",
           "score": 0.379
         },
         {
-          "label": "a train",
-          "score": 0.3788
+          "label": "a flag",
+          "score": 0.3775
         },
         {
-          "label": "a ship",
-          "score": 0.377
-        },
-        {
-          "label": "military",
-          "score": 0.377
-        },
-        {
-          "label": "a speech",
+          "label": "a protest",
           "score": 0.3735
         },
         {
-          "label": "the countryside",
-          "score": 0.3734
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3705
+          "label": "police",
+          "score": 0.3728
         },
         {
           "label": "a city street",
-          "score": 0.3686
+          "score": 0.3714
         },
         {
-          "label": "抗议活动",
-          "score": 0.3681
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3632
-        }
-      ]
-    },
-    {
-      "id": "KNTV_20261202_013000_NBC_Bay_Area_News__530PM",
-      "title": "the defense continues to make its closing arguments in the federal corruption trial of former oakland mayor sheng thao and her three coconspirators.",
-      "source": "KNTV",
-      "date": "2026-12-02T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KNTV_20261202_013000_NBC_Bay_Area_News__530PM/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KNTV_20261202_013000_NBC_Bay_Area_News__530PM",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、a protest、text on screen、a beach、basketball、a building、an explosion、a river、屏幕文字、an animal",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, a protest, text on screen, a beach, basketball, a building, an explosion, a river, 屏幕文字, an animal",
-      "keywords": "a news studio,新闻演播室,a speech,a protest,text on screen,a beach,basketball,a building,an explosion,a river,屏幕文字,an animal,an airplane,抗议活动,flooding,a sports match,fire,a road,a city street,a mountain",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4529
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4208
-        },
-        {
-          "label": "a speech",
-          "score": 0.3807
-        },
-        {
-          "label": "a protest",
-          "score": 0.378
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3757
-        },
-        {
-          "label": "a beach",
-          "score": 0.3673
-        },
-        {
-          "label": "basketball",
-          "score": 0.3651
-        },
-        {
-          "label": "a building",
-          "score": 0.3618
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3602
-        },
-        {
-          "label": "a river",
-          "score": 0.3551
+          "label": "fire",
+          "score": 0.3699
         },
         {
           "label": "屏幕文字",
-          "score": 0.3502
+          "score": 0.3661
         },
         {
-          "label": "an animal",
-          "score": 0.3474
+          "label": "basketball",
+          "score": 0.3661
         },
         {
-          "label": "an airplane",
-          "score": 0.346
+          "label": "烟雾",
+          "score": 0.3637
         },
         {
-          "label": "抗议活动",
-          "score": 0.3433
+          "label": "建筑物",
+          "score": 0.3623
         },
         {
-          "label": "flooding",
-          "score": 0.3433
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3425
-        },
-        {
-          "label": "fire",
-          "score": 0.3407
+          "label": "a river",
+          "score": 0.3609
         },
         {
           "label": "a road",
-          "score": 0.3394
+          "score": 0.3608
         },
         {
-          "label": "a city street",
-          "score": 0.3385
+          "label": "抗议活动",
+          "score": 0.3601
         },
         {
-          "label": "a mountain",
-          "score": 0.3373
+          "label": "a speech",
+          "score": 0.3581
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3567
+        },
+        {
+          "label": "an animal",
+          "score": 0.3564
         }
       ]
     },
     {
-      "id": "ALJAZ_20261202_003000",
-      "title": "i have long roads and 11 on capital purchasing a government decision to act against the great level ins cabinet house were fed, 13 people accused smuggling explosives for has broug…",
-      "source": "ALJAZ",
-      "date": "2026-12-02T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261202_003000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261202_003000",
-      "description_zh": "画面候选标签：a city street、a crowd、a protest、a road、抗议活动、人群、an explosion、police、the countryside、a building、城市街道、fire",
-      "description_en": "Visual candidate labels: a city street, a crowd, a protest, a road, 抗议活动, 人群, an explosion, police, the countryside, a building, 城市街道, fire",
-      "keywords": "a city street,a crowd,a protest,a road,抗议活动,人群,an explosion,police,the countryside,a building,城市街道,fire,smoke,running,a news studio,a train,a map,flooding,a river,a flag",
+      "id": "HIRTV_20261204_020000_Vetito",
+      "title": "you just send it to tisza leadership, and your own account, book it and send it to the state account, that's how it will be, that's how it will be, well, there are perverse communi…",
+      "source": "HIRTV",
+      "date": "2026-12-04T00:00:00Z",
+      "image_url": "https://archive.org/services/img/HIRTV_20261204_020000_Vetito/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/HIRTV_20261204_020000_Vetito",
+      "description_zh": "画面候选标签：a protest、a news studio、a speech、text on screen、an explosion、a flag、新闻演播室、a river、屏幕文字、a sports match、fire、a map",
+      "description_en": "Visual candidate labels: a protest, a news studio, a speech, text on screen, an explosion, a flag, 新闻演播室, a river, 屏幕文字, a sports match, fire, a map",
+      "keywords": "a protest,a news studio,a speech,text on screen,an explosion,a flag,新闻演播室,a river,屏幕文字,a sports match,fire,a map,演讲,抗议活动,a mountain,a building,police,a forest,an animal,a train",
       "visual_labels": [
         {
-          "label": "a city street",
-          "score": 0.4423
-        },
-        {
-          "label": "a crowd",
-          "score": 0.4183
-        },
-        {
           "label": "a protest",
-          "score": 0.3974
-        },
-        {
-          "label": "a road",
-          "score": 0.3942
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3843
-        },
-        {
-          "label": "人群",
-          "score": 0.3822
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3789
-        },
-        {
-          "label": "police",
-          "score": 0.3783
-        },
-        {
-          "label": "the countryside",
-          "score": 0.3746
-        },
-        {
-          "label": "a building",
-          "score": 0.3732
-        },
-        {
-          "label": "城市街道",
-          "score": 0.371
-        },
-        {
-          "label": "fire",
-          "score": 0.3677
-        },
-        {
-          "label": "smoke",
-          "score": 0.3659
-        },
-        {
-          "label": "running",
-          "score": 0.3627
+          "score": 0.4282
         },
         {
           "label": "a news studio",
-          "score": 0.3621
+          "score": 0.4266
         },
         {
-          "label": "a train",
-          "score": 0.3598
+          "label": "a speech",
+          "score": 0.4012
         },
         {
-          "label": "a map",
-          "score": 0.3571
+          "label": "text on screen",
+          "score": 0.3998
         },
         {
-          "label": "flooding",
-          "score": 0.3555
-        },
-        {
-          "label": "a river",
-          "score": 0.3552
+          "label": "an explosion",
+          "score": 0.3825
         },
         {
           "label": "a flag",
-          "score": 0.3544
+          "score": 0.3768
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3764
+        },
+        {
+          "label": "a river",
+          "score": 0.3733
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3714
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3694
+        },
+        {
+          "label": "fire",
+          "score": 0.3691
+        },
+        {
+          "label": "a map",
+          "score": 0.3679
+        },
+        {
+          "label": "演讲",
+          "score": 0.3646
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.364
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3622
+        },
+        {
+          "label": "a building",
+          "score": 0.3605
+        },
+        {
+          "label": "police",
+          "score": 0.3592
+        },
+        {
+          "label": "a forest",
+          "score": 0.3588
+        },
+        {
+          "label": "an animal",
+          "score": 0.3587
+        },
+        {
+          "label": "a train",
+          "score": 0.3586
+        }
+      ]
+    },
+    {
+      "id": "KGO_20261204_000000_ABC7_Eyewitness_News_400PM",
+      "title": ">> today, facing sharp questions from lawmakers on both sides of the aisle, jensen huang for the first time, publicly admitting he believes his company's high tech and closely guar…",
+      "source": "KGO",
+      "date": "2026-12-04T00:00:00Z",
+      "image_url": "https://archive.org/services/img/KGO_20261204_000000_ABC7_Eyewitness_News_400PM/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KGO_20261204_000000_ABC7_Eyewitness_News_400PM",
+      "description_zh": "画面候选标签：新闻演播室、a news studio、a protest、text on screen、a speech、屏幕文字、an explosion、a flag、a crowd、soccer、fire、演讲",
+      "description_en": "Visual candidate labels: 新闻演播室, a news studio, a protest, text on screen, a speech, 屏幕文字, an explosion, a flag, a crowd, soccer, fire, 演讲",
+      "keywords": "新闻演播室,a news studio,a protest,text on screen,a speech,屏幕文字,an explosion,a flag,a crowd,soccer,fire,演讲,抗议活动,flooding,a road,a map,a river,a building,人群,a sports match",
+      "visual_labels": [
+        {
+          "label": "新闻演播室",
+          "score": 0.431
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4109
+        },
+        {
+          "label": "a protest",
+          "score": 0.3805
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3694
+        },
+        {
+          "label": "a speech",
+          "score": 0.3671
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3572
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3527
+        },
+        {
+          "label": "a flag",
+          "score": 0.3477
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3383
+        },
+        {
+          "label": "soccer",
+          "score": 0.3379
+        },
+        {
+          "label": "fire",
+          "score": 0.3363
+        },
+        {
+          "label": "演讲",
+          "score": 0.3354
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3348
+        },
+        {
+          "label": "flooding",
+          "score": 0.3338
+        },
+        {
+          "label": "a road",
+          "score": 0.3332
+        },
+        {
+          "label": "a map",
+          "score": 0.3319
+        },
+        {
+          "label": "a river",
+          "score": 0.3298
+        },
+        {
+          "label": "a building",
+          "score": 0.3296
+        },
+        {
+          "label": "人群",
+          "score": 0.3272
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3263
         }
       ]
     }
