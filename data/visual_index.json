@@ -1,9 +1,102 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T03:56:51+00:00",
+  "generated_at": "2026-12-06T13:26:04+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
+    {
+      "id": "SUDAN_20261206_033000",
+      "title": "the nature constitutes a position of what is called collective security or the security of the collective mind for the geographical scope accompanying sudan, which will change rapi…",
+      "source": "SUDAN",
+      "date": "2026-12-06T00:00:00Z",
+      "image_url": "https://archive.org/services/img/SUDAN_20261206_033000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/SUDAN_20261206_033000",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、a protest、a speech、police、an explosion、a building、a ship、a truck、屏幕文字、a river",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, a protest, a speech, police, an explosion, a building, a ship, a truck, 屏幕文字, a river",
+      "keywords": "a news studio,新闻演播室,text on screen,a protest,a speech,police,an explosion,a building,a ship,a truck,屏幕文字,a river,soccer,a flag,演讲,fire,flooding,a train,a road,an airplane",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.456
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.4249
+        },
+        {
+          "label": "text on screen",
+          "score": 0.4154
+        },
+        {
+          "label": "a protest",
+          "score": 0.4047
+        },
+        {
+          "label": "a speech",
+          "score": 0.4027
+        },
+        {
+          "label": "police",
+          "score": 0.3841
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3823
+        },
+        {
+          "label": "a building",
+          "score": 0.3821
+        },
+        {
+          "label": "a ship",
+          "score": 0.377
+        },
+        {
+          "label": "a truck",
+          "score": 0.3756
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3722
+        },
+        {
+          "label": "a river",
+          "score": 0.3707
+        },
+        {
+          "label": "soccer",
+          "score": 0.3686
+        },
+        {
+          "label": "a flag",
+          "score": 0.3672
+        },
+        {
+          "label": "演讲",
+          "score": 0.3651
+        },
+        {
+          "label": "fire",
+          "score": 0.3651
+        },
+        {
+          "label": "flooding",
+          "score": 0.3651
+        },
+        {
+          "label": "a train",
+          "score": 0.3645
+        },
+        {
+          "label": "a road",
+          "score": 0.3642
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3639
+        }
+      ]
+    },
     {
       "id": "CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush",
       "title": ">> as we celebrate america's 250th birthday this year, the organization, known as more perfect, has commissioned a series of essays about american presidents and first ladies, writ…",
@@ -98,188 +191,95 @@
       ]
     },
     {
-      "id": "CBCNEWS_20261206_020000_Live_CBC_Newsroom_with_Deana_Sumanac-Johnson",
-      "title": "...we're in edmonton, just days ahead of a crucial provincial referendum that risks reshaping the country; asking albertans whether they want to remain a province of canada.",
-      "source": "CBCNEWS",
+      "id": "CHILEVISION_20261206_070000",
+      "title": "we will also is added, for example, to this law will come from discuss with specialists the situation of the labor market and end-of-year annual tax units, which opportunities, the…",
+      "source": "CHILEVISION",
       "date": "2026-12-06T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CBCNEWS_20261206_020000_Live_CBC_Newsroom_with_Deana_Sumanac-Johnson/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CBCNEWS_20261206_020000_Live_CBC_Newsroom_with_Deana_Sumanac-Johnson",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、屏幕文字、抗议活动、fire、basketball、a car、a crowd、a river、smoke、flooding",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, 屏幕文字, 抗议活动, fire, basketball, a car, a crowd, a river, smoke, flooding",
-      "keywords": "a news studio,新闻演播室,text on screen,屏幕文字,抗议活动,fire,basketball,a car,a crowd,a river,smoke,flooding,police,a protest,烟雾,爆炸,演讲,an explosion,an airplane,soccer",
+      "image_url": "https://archive.org/services/img/CHILEVISION_20261206_070000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CHILEVISION_20261206_070000",
+      "description_zh": "画面候选标签：a mountain、a river、a news studio、a map、a forest、a road、an animal、text on screen、the countryside、a building、running、山",
+      "description_en": "Visual candidate labels: a mountain, a river, a news studio, a map, a forest, a road, an animal, text on screen, the countryside, a building, running, 山",
+      "keywords": "a mountain,a river,a news studio,a map,a forest,a road,an animal,text on screen,the countryside,a building,running,山,a speech,an explosion,a flag,a beach,a horse,an airplane,森林,a train",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4252
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4149
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4105
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3829
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3527
-        },
-        {
-          "label": "fire",
-          "score": 0.3485
-        },
-        {
-          "label": "basketball",
-          "score": 0.345
-        },
-        {
-          "label": "a car",
-          "score": 0.3448
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3407
+          "label": "a mountain",
+          "score": 0.4532
         },
         {
           "label": "a river",
-          "score": 0.3403
-        },
-        {
-          "label": "smoke",
-          "score": 0.3367
-        },
-        {
-          "label": "flooding",
-          "score": 0.3348
-        },
-        {
-          "label": "police",
-          "score": 0.3332
-        },
-        {
-          "label": "a protest",
-          "score": 0.333
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3301
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3295
-        },
-        {
-          "label": "演讲",
-          "score": 0.329
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3275
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3273
-        },
-        {
-          "label": "soccer",
-          "score": 0.3265
-        }
-      ]
-    },
-    {
-      "id": "CSPAN_20261206_020000_Public_Affairs_Events",
-      "title": "if we don't get these deals feinberg has made with all these companies out there and they don't get the money, they are going to have a tough time making that deal again next year.",
-      "source": "CSPAN",
-      "date": "2026-12-06T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN_20261206_020000_Public_Affairs_Events/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN_20261206_020000_Public_Affairs_Events",
-      "description_zh": "画面候选标签：a building、a news studio、a flag、a speech、a protest、military、text on screen、an explosion、旗帜、建筑物、police、a crowd",
-      "description_en": "Visual candidate labels: a building, a news studio, a flag, a speech, a protest, military, text on screen, an explosion, 旗帜, 建筑物, police, a crowd",
-      "keywords": "a building,a news studio,a flag,a speech,a protest,military,text on screen,an explosion,旗帜,建筑物,police,a crowd,a map,basketball,演讲,smoke,an animal,抗议活动,a sports match,a horse",
-      "visual_labels": [
-        {
-          "label": "a building",
-          "score": 0.4331
+          "score": 0.412
         },
         {
           "label": "a news studio",
-          "score": 0.4283
-        },
-        {
-          "label": "a flag",
-          "score": 0.4251
-        },
-        {
-          "label": "a speech",
-          "score": 0.4004
-        },
-        {
-          "label": "a protest",
-          "score": 0.3976
-        },
-        {
-          "label": "military",
-          "score": 0.391
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3869
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3858
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3848
-        },
-        {
-          "label": "建筑物",
-          "score": 0.3833
-        },
-        {
-          "label": "police",
-          "score": 0.3816
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3802
+          "score": 0.3966
         },
         {
           "label": "a map",
-          "score": 0.3792
+          "score": 0.3952
         },
         {
-          "label": "basketball",
-          "score": 0.3787
+          "label": "a forest",
+          "score": 0.3893
         },
         {
-          "label": "演讲",
-          "score": 0.3711
-        },
-        {
-          "label": "smoke",
-          "score": 0.3711
+          "label": "a road",
+          "score": 0.3875
         },
         {
           "label": "an animal",
-          "score": 0.3693
+          "score": 0.3867
         },
         {
-          "label": "抗议活动",
-          "score": 0.3685
+          "label": "text on screen",
+          "score": 0.3728
         },
         {
-          "label": "a sports match",
-          "score": 0.3676
+          "label": "the countryside",
+          "score": 0.3705
+        },
+        {
+          "label": "a building",
+          "score": 0.3705
+        },
+        {
+          "label": "running",
+          "score": 0.3702
+        },
+        {
+          "label": "山",
+          "score": 0.3692
+        },
+        {
+          "label": "a speech",
+          "score": 0.3684
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3609
+        },
+        {
+          "label": "a flag",
+          "score": 0.359
+        },
+        {
+          "label": "a beach",
+          "score": 0.3589
         },
         {
           "label": "a horse",
-          "score": 0.3671
+          "score": 0.3588
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3579
+        },
+        {
+          "label": "森林",
+          "score": 0.3549
+        },
+        {
+          "label": "a train",
+          "score": 0.3543
         }
       ]
     }
