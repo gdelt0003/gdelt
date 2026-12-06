@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T17:11:05+00:00",
+  "generated_at": "2026-12-06T03:56:51+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "GEONEWS_20261205_110000",
-      "title": "according to the government of balochistan, security forces killed three terrorists and cleared a large portion of the camp.",
-      "source": "GEONEWS",
-      "date": "2026-12-05T00:00:00Z",
-      "image_url": "https://archive.org/services/img/GEONEWS_20261205_110000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/GEONEWS_20261205_110000",
-      "description_zh": "画面候选标签：text on screen、a news studio、新闻演播室、fire、a train、a protest、a sports match、a road、police、a ship、屏幕文字、抗议活动",
-      "description_en": "Visual candidate labels: text on screen, a news studio, 新闻演播室, fire, a train, a protest, a sports match, a road, police, a ship, 屏幕文字, 抗议活动",
-      "keywords": "text on screen,a news studio,新闻演播室,fire,a train,a protest,a sports match,a road,police,a ship,屏幕文字,抗议活动,an explosion,a river,running,an airplane,a truck,a building,basketball,flooding",
+      "id": "CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush",
+      "title": ">> as we celebrate america's 250th birthday this year, the organization, known as more perfect, has commissioned a series of essays about american presidents and first ladies, writ…",
+      "source": "CSPAN2",
+      "date": "2026-12-06T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush",
+      "description_zh": "画面候选标签：a news studio、a protest、新闻演播室、text on screen、a flag、a speech、an explosion、police、抗议活动、屏幕文字、a ship、flooding",
+      "description_en": "Visual candidate labels: a news studio, a protest, 新闻演播室, text on screen, a flag, a speech, an explosion, police, 抗议活动, 屏幕文字, a ship, flooding",
+      "keywords": "a news studio,a protest,新闻演播室,text on screen,a flag,a speech,an explosion,police,抗议活动,屏幕文字,a ship,flooding,a river,an animal,a building,a road,military,a crowd,fire,an airplane",
       "visual_labels": [
         {
-          "label": "text on screen",
-          "score": 0.4192
+          "label": "a news studio",
+          "score": 0.4281
         },
         {
-          "label": "a news studio",
-          "score": 0.4158
+          "label": "a protest",
+          "score": 0.4218
         },
         {
           "label": "新闻演播室",
-          "score": 0.4032
-        },
-        {
-          "label": "fire",
-          "score": 0.379
-        },
-        {
-          "label": "a train",
-          "score": 0.3779
-        },
-        {
-          "label": "a protest",
-          "score": 0.3766
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3739
-        },
-        {
-          "label": "a road",
-          "score": 0.3731
-        },
-        {
-          "label": "police",
-          "score": 0.3731
-        },
-        {
-          "label": "a ship",
-          "score": 0.3705
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3671
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3667
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3655
-        },
-        {
-          "label": "a river",
-          "score": 0.3605
-        },
-        {
-          "label": "running",
-          "score": 0.3604
-        },
-        {
-          "label": "an airplane",
-          "score": 0.359
-        },
-        {
-          "label": "a truck",
-          "score": 0.3586
-        },
-        {
-          "label": "a building",
-          "score": 0.3579
-        },
-        {
-          "label": "basketball",
-          "score": 0.3566
-        },
-        {
-          "label": "flooding",
-          "score": 0.3544
-        }
-      ]
-    },
-    {
-      "id": "ESPRESO_20261205_110000",
-      "title": "they are not state department people, they are not cia people, they are not american state mechanism people, but they perform an extremely important function, and we do not know wh…",
-      "source": "ESPRESO",
-      "date": "2026-12-05T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ESPRESO_20261205_110000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ESPRESO_20261205_110000",
-      "description_zh": "画面候选标签：a protest、a news studio、text on screen、a speech、a flag、an explosion、a ship、police、military、a river、抗议活动、fire",
-      "description_en": "Visual candidate labels: a protest, a news studio, text on screen, a speech, a flag, an explosion, a ship, police, military, a river, 抗议活动, fire",
-      "keywords": "a protest,a news studio,text on screen,a speech,a flag,an explosion,a ship,police,military,a river,抗议活动,fire,a mountain,a car,a building,a sports match,smoke,a truck,屏幕文字,a horse",
-      "visual_labels": [
-        {
-          "label": "a protest",
-          "score": 0.4356
-        },
-        {
-          "label": "a news studio",
-          "score": 0.4091
+          "score": 0.4024
         },
         {
           "label": "text on screen",
-          "score": 0.4014
-        },
-        {
-          "label": "a speech",
-          "score": 0.3923
+          "score": 0.4
         },
         {
           "label": "a flag",
-          "score": 0.3828
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3815
-        },
-        {
-          "label": "a ship",
-          "score": 0.37
-        },
-        {
-          "label": "police",
-          "score": 0.3647
-        },
-        {
-          "label": "military",
-          "score": 0.3616
-        },
-        {
-          "label": "a river",
-          "score": 0.3605
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3584
-        },
-        {
-          "label": "fire",
-          "score": 0.3584
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3542
-        },
-        {
-          "label": "a car",
-          "score": 0.3523
-        },
-        {
-          "label": "a building",
-          "score": 0.3523
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3498
-        },
-        {
-          "label": "smoke",
-          "score": 0.346
-        },
-        {
-          "label": "a truck",
-          "score": 0.3457
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3415
-        },
-        {
-          "label": "a horse",
-          "score": 0.3393
-        }
-      ]
-    },
-    {
-      "id": "TVCNEWS_20261205_000000",
-      "title": "and i can tell you right from of well as a commander in the field, i no country can give you of 100% what you need, so it is you make of up what of you do, and i can tell you so mu…",
-      "source": "TVCNEWS",
-      "date": "2026-12-05T00:00:00Z",
-      "image_url": "https://archive.org/services/img/TVCNEWS_20261205_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/TVCNEWS_20261205_000000",
-      "description_zh": "画面候选标签：a news studio、a protest、military、an explosion、a sports match、新闻演播室、text on screen、police、a speech、flooding、a building、a truck",
-      "description_en": "Visual candidate labels: a news studio, a protest, military, an explosion, a sports match, 新闻演播室, text on screen, police, a speech, flooding, a building, a truck",
-      "keywords": "a news studio,a protest,military,an explosion,a sports match,新闻演播室,text on screen,police,a speech,flooding,a building,a truck,a flag,a ship,屏幕文字,a train,the countryside,a horse,a crowd,a road",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4305
-        },
-        {
-          "label": "a protest",
-          "score": 0.4029
-        },
-        {
-          "label": "military",
-          "score": 0.4025
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3894
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3848
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3839
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3826
-        },
-        {
-          "label": "police",
-          "score": 0.3783
+          "score": 0.3919
         },
         {
           "label": "a speech",
-          "score": 0.3733
+          "score": 0.391
         },
         {
-          "label": "flooding",
-          "score": 0.3688
+          "label": "an explosion",
+          "score": 0.3909
         },
         {
-          "label": "a building",
-          "score": 0.3626
+          "label": "police",
+          "score": 0.3681
         },
         {
-          "label": "a truck",
+          "label": "抗议活动",
           "score": 0.3592
         },
         {
-          "label": "a flag",
-          "score": 0.3572
+          "label": "屏幕文字",
+          "score": 0.3589
         },
         {
           "label": "a ship",
+          "score": 0.3562
+        },
+        {
+          "label": "flooding",
           "score": 0.3552
         },
         {
-          "label": "屏幕文字",
-          "score": 0.3549
+          "label": "a river",
+          "score": 0.3543
         },
         {
-          "label": "a train",
-          "score": 0.3538
+          "label": "an animal",
+          "score": 0.3508
         },
         {
-          "label": "the countryside",
-          "score": 0.3522
-        },
-        {
-          "label": "a horse",
-          "score": 0.3503
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3495
+          "label": "a building",
+          "score": 0.3502
         },
         {
           "label": "a road",
-          "score": 0.3466
+          "score": 0.3494
+        },
+        {
+          "label": "military",
+          "score": 0.3472
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3456
+        },
+        {
+          "label": "fire",
+          "score": 0.344
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3426
+        }
+      ]
+    },
+    {
+      "id": "CBCNEWS_20261206_020000_Live_CBC_Newsroom_with_Deana_Sumanac-Johnson",
+      "title": "...we're in edmonton, just days ahead of a crucial provincial referendum that risks reshaping the country; asking albertans whether they want to remain a province of canada.",
+      "source": "CBCNEWS",
+      "date": "2026-12-06T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CBCNEWS_20261206_020000_Live_CBC_Newsroom_with_Deana_Sumanac-Johnson/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CBCNEWS_20261206_020000_Live_CBC_Newsroom_with_Deana_Sumanac-Johnson",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、屏幕文字、抗议活动、fire、basketball、a car、a crowd、a river、smoke、flooding",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, 屏幕文字, 抗议活动, fire, basketball, a car, a crowd, a river, smoke, flooding",
+      "keywords": "a news studio,新闻演播室,text on screen,屏幕文字,抗议活动,fire,basketball,a car,a crowd,a river,smoke,flooding,police,a protest,烟雾,爆炸,演讲,an explosion,an airplane,soccer",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4252
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.4149
+        },
+        {
+          "label": "text on screen",
+          "score": 0.4105
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3829
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3527
+        },
+        {
+          "label": "fire",
+          "score": 0.3485
+        },
+        {
+          "label": "basketball",
+          "score": 0.345
+        },
+        {
+          "label": "a car",
+          "score": 0.3448
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3407
+        },
+        {
+          "label": "a river",
+          "score": 0.3403
+        },
+        {
+          "label": "smoke",
+          "score": 0.3367
+        },
+        {
+          "label": "flooding",
+          "score": 0.3348
+        },
+        {
+          "label": "police",
+          "score": 0.3332
+        },
+        {
+          "label": "a protest",
+          "score": 0.333
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3301
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3295
+        },
+        {
+          "label": "演讲",
+          "score": 0.329
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3275
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3273
+        },
+        {
+          "label": "soccer",
+          "score": 0.3265
+        }
+      ]
+    },
+    {
+      "id": "CSPAN_20261206_020000_Public_Affairs_Events",
+      "title": "if we don't get these deals feinberg has made with all these companies out there and they don't get the money, they are going to have a tough time making that deal again next year.",
+      "source": "CSPAN",
+      "date": "2026-12-06T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN_20261206_020000_Public_Affairs_Events/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN_20261206_020000_Public_Affairs_Events",
+      "description_zh": "画面候选标签：a building、a news studio、a flag、a speech、a protest、military、text on screen、an explosion、旗帜、建筑物、police、a crowd",
+      "description_en": "Visual candidate labels: a building, a news studio, a flag, a speech, a protest, military, text on screen, an explosion, 旗帜, 建筑物, police, a crowd",
+      "keywords": "a building,a news studio,a flag,a speech,a protest,military,text on screen,an explosion,旗帜,建筑物,police,a crowd,a map,basketball,演讲,smoke,an animal,抗议活动,a sports match,a horse",
+      "visual_labels": [
+        {
+          "label": "a building",
+          "score": 0.4331
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4283
+        },
+        {
+          "label": "a flag",
+          "score": 0.4251
+        },
+        {
+          "label": "a speech",
+          "score": 0.4004
+        },
+        {
+          "label": "a protest",
+          "score": 0.3976
+        },
+        {
+          "label": "military",
+          "score": 0.391
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3869
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3858
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3848
+        },
+        {
+          "label": "建筑物",
+          "score": 0.3833
+        },
+        {
+          "label": "police",
+          "score": 0.3816
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3802
+        },
+        {
+          "label": "a map",
+          "score": 0.3792
+        },
+        {
+          "label": "basketball",
+          "score": 0.3787
+        },
+        {
+          "label": "演讲",
+          "score": 0.3711
+        },
+        {
+          "label": "smoke",
+          "score": 0.3711
+        },
+        {
+          "label": "an animal",
+          "score": 0.3693
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3685
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3676
+        },
+        {
+          "label": "a horse",
+          "score": 0.3671
         }
       ]
     }
