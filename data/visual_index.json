@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T13:26:04+00:00",
+  "generated_at": "2026-12-07T03:26:58+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "SUDAN_20261206_033000",
-      "title": "the nature constitutes a position of what is called collective security or the security of the collective mind for the geographical scope accompanying sudan, which will change rapi…",
-      "source": "SUDAN",
-      "date": "2026-12-06T00:00:00Z",
-      "image_url": "https://archive.org/services/img/SUDAN_20261206_033000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/SUDAN_20261206_033000",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、a protest、a speech、police、an explosion、a building、a ship、a truck、屏幕文字、a river",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, a protest, a speech, police, an explosion, a building, a ship, a truck, 屏幕文字, a river",
-      "keywords": "a news studio,新闻演播室,text on screen,a protest,a speech,police,an explosion,a building,a ship,a truck,屏幕文字,a river,soccer,a flag,演讲,fire,flooding,a train,a road,an airplane",
+      "id": "CBCNEWS_20261207_000000_The_Fifth_Estate",
+      "title": "eisenkot says he has notified eisenkot says he has notified president isaac herzog that he's president isaac herzog that he's ready to present his government ready to present his g…",
+      "source": "CBCNEWS",
+      "date": "2026-12-07T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CBCNEWS_20261207_000000_The_Fifth_Estate/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CBCNEWS_20261207_000000_The_Fifth_Estate",
+      "description_zh": "画面候选标签：a news studio、text on screen、an explosion、新闻演播室、a car、屏幕文字、flooding、fire、a crowd、a road、a truck、a protest",
+      "description_en": "Visual candidate labels: a news studio, text on screen, an explosion, 新闻演播室, a car, 屏幕文字, flooding, fire, a crowd, a road, a truck, a protest",
+      "keywords": "a news studio,text on screen,an explosion,新闻演播室,a car,屏幕文字,flooding,fire,a crowd,a road,a truck,a protest,a map,a building,police,抗议活动,an airplane,smoke,警察,a city street",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.456
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4249
+          "score": 0.4503
         },
         {
           "label": "text on screen",
-          "score": 0.4154
-        },
-        {
-          "label": "a protest",
-          "score": 0.4047
-        },
-        {
-          "label": "a speech",
-          "score": 0.4027
-        },
-        {
-          "label": "police",
-          "score": 0.3841
+          "score": 0.4263
         },
         {
           "label": "an explosion",
-          "score": 0.3823
+          "score": 0.4097
         },
         {
-          "label": "a building",
-          "score": 0.3821
+          "label": "新闻演播室",
+          "score": 0.408
         },
         {
-          "label": "a ship",
-          "score": 0.377
-        },
-        {
-          "label": "a truck",
-          "score": 0.3756
+          "label": "a car",
+          "score": 0.3811
         },
         {
           "label": "屏幕文字",
-          "score": 0.3722
+          "score": 0.3774
         },
         {
-          "label": "a river",
-          "score": 0.3707
-        },
-        {
-          "label": "soccer",
-          "score": 0.3686
-        },
-        {
-          "label": "a flag",
-          "score": 0.3672
-        },
-        {
-          "label": "演讲",
-          "score": 0.3651
+          "label": "flooding",
+          "score": 0.3712
         },
         {
           "label": "fire",
-          "score": 0.3651
-        },
-        {
-          "label": "flooding",
-          "score": 0.3651
-        },
-        {
-          "label": "a train",
-          "score": 0.3645
-        },
-        {
-          "label": "a road",
-          "score": 0.3642
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3639
-        }
-      ]
-    },
-    {
-      "id": "CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush",
-      "title": ">> as we celebrate america's 250th birthday this year, the organization, known as more perfect, has commissioned a series of essays about american presidents and first ladies, writ…",
-      "source": "CSPAN2",
-      "date": "2026-12-06T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN2_20261206_004000_America_250_Condoleezza_Rice_on_President_George_H.W._Bush",
-      "description_zh": "画面候选标签：a news studio、a protest、新闻演播室、text on screen、a flag、a speech、an explosion、police、抗议活动、屏幕文字、a ship、flooding",
-      "description_en": "Visual candidate labels: a news studio, a protest, 新闻演播室, text on screen, a flag, a speech, an explosion, police, 抗议活动, 屏幕文字, a ship, flooding",
-      "keywords": "a news studio,a protest,新闻演播室,text on screen,a flag,a speech,an explosion,police,抗议活动,屏幕文字,a ship,flooding,a river,an animal,a building,a road,military,a crowd,fire,an airplane",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4281
-        },
-        {
-          "label": "a protest",
-          "score": 0.4218
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4024
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4
-        },
-        {
-          "label": "a flag",
-          "score": 0.3919
-        },
-        {
-          "label": "a speech",
-          "score": 0.391
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3909
-        },
-        {
-          "label": "police",
-          "score": 0.3681
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3592
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3589
-        },
-        {
-          "label": "a ship",
-          "score": 0.3562
-        },
-        {
-          "label": "flooding",
-          "score": 0.3552
-        },
-        {
-          "label": "a river",
-          "score": 0.3543
-        },
-        {
-          "label": "an animal",
-          "score": 0.3508
-        },
-        {
-          "label": "a building",
-          "score": 0.3502
-        },
-        {
-          "label": "a road",
-          "score": 0.3494
-        },
-        {
-          "label": "military",
-          "score": 0.3472
+          "score": 0.3688
         },
         {
           "label": "a crowd",
-          "score": 0.3456
+          "score": 0.365
         },
         {
-          "label": "fire",
-          "score": 0.344
+          "label": "a road",
+          "score": 0.364
+        },
+        {
+          "label": "a truck",
+          "score": 0.356
+        },
+        {
+          "label": "a protest",
+          "score": 0.3511
+        },
+        {
+          "label": "a map",
+          "score": 0.3491
+        },
+        {
+          "label": "a building",
+          "score": 0.3484
+        },
+        {
+          "label": "police",
+          "score": 0.3471
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3443
         },
         {
           "label": "an airplane",
-          "score": 0.3426
+          "score": 0.3432
+        },
+        {
+          "label": "smoke",
+          "score": 0.3432
+        },
+        {
+          "label": "警察",
+          "score": 0.3382
+        },
+        {
+          "label": "a city street",
+          "score": 0.3351
         }
       ]
     },
     {
-      "id": "CHILEVISION_20261206_070000",
-      "title": "we will also is added, for example, to this law will come from discuss with specialists the situation of the labor market and end-of-year annual tax units, which opportunities, the…",
-      "source": "CHILEVISION",
-      "date": "2026-12-06T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CHILEVISION_20261206_070000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CHILEVISION_20261206_070000",
-      "description_zh": "画面候选标签：a mountain、a river、a news studio、a map、a forest、a road、an animal、text on screen、the countryside、a building、running、山",
-      "description_en": "Visual candidate labels: a mountain, a river, a news studio, a map, a forest, a road, an animal, text on screen, the countryside, a building, running, 山",
-      "keywords": "a mountain,a river,a news studio,a map,a forest,a road,an animal,text on screen,the countryside,a building,running,山,a speech,an explosion,a flag,a beach,a horse,an airplane,森林,a train",
+      "id": "ALJAZ_20261207_003000",
+      "title": "for their belongings, this place people living in dire circumstances without any help from the government,   the,   the, you're watching ill, just hear just a reminder about top st…",
+      "source": "ALJAZ",
+      "date": "2026-12-07T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261207_003000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261207_003000",
+      "description_zh": "画面候选标签：flooding、an explosion、a crowd、a news studio、running、an animal、a horse、a sports match、a building、the countryside、抗议活动、a road",
+      "description_en": "Visual candidate labels: flooding, an explosion, a crowd, a news studio, running, an animal, a horse, a sports match, a building, the countryside, 抗议活动, a road",
+      "keywords": "flooding,an explosion,a crowd,a news studio,running,an animal,a horse,a sports match,a building,the countryside,抗议活动,a road,a protest,soccer,text on screen,fire,a forest,a map,a beach,police",
       "visual_labels": [
         {
-          "label": "a mountain",
-          "score": 0.4532
-        },
-        {
-          "label": "a river",
-          "score": 0.412
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3966
-        },
-        {
-          "label": "a map",
-          "score": 0.3952
-        },
-        {
-          "label": "a forest",
-          "score": 0.3893
-        },
-        {
-          "label": "a road",
-          "score": 0.3875
-        },
-        {
-          "label": "an animal",
-          "score": 0.3867
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3728
-        },
-        {
-          "label": "the countryside",
-          "score": 0.3705
-        },
-        {
-          "label": "a building",
-          "score": 0.3705
-        },
-        {
-          "label": "running",
-          "score": 0.3702
-        },
-        {
-          "label": "山",
-          "score": 0.3692
-        },
-        {
-          "label": "a speech",
-          "score": 0.3684
+          "label": "flooding",
+          "score": 0.4281
         },
         {
           "label": "an explosion",
-          "score": 0.3609
+          "score": 0.4256
         },
         {
-          "label": "a flag",
-          "score": 0.359
+          "label": "a crowd",
+          "score": 0.3973
         },
         {
-          "label": "a beach",
-          "score": 0.3589
+          "label": "a news studio",
+          "score": 0.392
+        },
+        {
+          "label": "running",
+          "score": 0.3902
+        },
+        {
+          "label": "an animal",
+          "score": 0.3889
         },
         {
           "label": "a horse",
-          "score": 0.3588
+          "score": 0.3854
         },
         {
-          "label": "an airplane",
-          "score": 0.3579
+          "label": "a sports match",
+          "score": 0.3753
         },
         {
-          "label": "森林",
-          "score": 0.3549
+          "label": "a building",
+          "score": 0.3747
         },
         {
-          "label": "a train",
-          "score": 0.3543
+          "label": "the countryside",
+          "score": 0.3726
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.372
+        },
+        {
+          "label": "a road",
+          "score": 0.3692
+        },
+        {
+          "label": "a protest",
+          "score": 0.3689
+        },
+        {
+          "label": "soccer",
+          "score": 0.3667
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3663
+        },
+        {
+          "label": "fire",
+          "score": 0.3654
+        },
+        {
+          "label": "a forest",
+          "score": 0.3629
+        },
+        {
+          "label": "a map",
+          "score": 0.3619
+        },
+        {
+          "label": "a beach",
+          "score": 0.361
+        },
+        {
+          "label": "police",
+          "score": 0.3582
+        }
+      ]
+    },
+    {
+      "id": "ESPRESO_20261207_000000",
+      "title": "you needed it, i chose what i know how to do, since i have an education as a nurse, and i am by education, and i think that this is what i do best, because at that time, of course…",
+      "source": "ESPRESO",
+      "date": "2026-12-07T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ESPRESO_20261207_000000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ESPRESO_20261207_000000",
+      "description_zh": "画面候选标签：a protest、military、抗议活动、a news studio、text on screen、a flag、police、an explosion、a forest、军队、a speech、a map",
+      "description_en": "Visual candidate labels: a protest, military, 抗议活动, a news studio, text on screen, a flag, police, an explosion, a forest, 军队, a speech, a map",
+      "keywords": "a protest,military,抗议活动,a news studio,text on screen,a flag,police,an explosion,a forest,军队,a speech,a map,fire,旗帜,新闻演播室,a truck,屏幕文字,a car,flooding,a mountain",
+      "visual_labels": [
+        {
+          "label": "a protest",
+          "score": 0.411
+        },
+        {
+          "label": "military",
+          "score": 0.4072
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3943
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3889
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3822
+        },
+        {
+          "label": "a flag",
+          "score": 0.3779
+        },
+        {
+          "label": "police",
+          "score": 0.3747
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3652
+        },
+        {
+          "label": "a forest",
+          "score": 0.3632
+        },
+        {
+          "label": "军队",
+          "score": 0.3623
+        },
+        {
+          "label": "a speech",
+          "score": 0.3621
+        },
+        {
+          "label": "a map",
+          "score": 0.3535
+        },
+        {
+          "label": "fire",
+          "score": 0.3514
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3509
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3489
+        },
+        {
+          "label": "a truck",
+          "score": 0.3488
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.347
+        },
+        {
+          "label": "a car",
+          "score": 0.3464
+        },
+        {
+          "label": "flooding",
+          "score": 0.346
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3418
         }
       ]
     }
