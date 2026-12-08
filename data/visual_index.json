@@ -1,99 +1,99 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T03:26:58+00:00",
+  "generated_at": "2026-12-07T15:13:44+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "CBCNEWS_20261207_000000_The_Fifth_Estate",
-      "title": "eisenkot says he has notified eisenkot says he has notified president isaac herzog that he's president isaac herzog that he's ready to present his government ready to present his g…",
-      "source": "CBCNEWS",
+      "id": "ALJAZ_20261207_030000",
+      "title": "the crash and the strength of the news was incorrect and targeted by a number of american acros down being president obama by promises a better future of a whole less he's re met t…",
+      "source": "ALJAZ",
       "date": "2026-12-07T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CBCNEWS_20261207_000000_The_Fifth_Estate/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CBCNEWS_20261207_000000_The_Fifth_Estate",
-      "description_zh": "画面候选标签：a news studio、text on screen、an explosion、新闻演播室、a car、屏幕文字、flooding、fire、a crowd、a road、a truck、a protest",
-      "description_en": "Visual candidate labels: a news studio, text on screen, an explosion, 新闻演播室, a car, 屏幕文字, flooding, fire, a crowd, a road, a truck, a protest",
-      "keywords": "a news studio,text on screen,an explosion,新闻演播室,a car,屏幕文字,flooding,fire,a crowd,a road,a truck,a protest,a map,a building,police,抗议活动,an airplane,smoke,警察,a city street",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261207_030000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261207_030000",
+      "description_zh": "画面候选标签：人群、旗帜、a flag、fire、烟雾、a news studio、text on screen、爆炸、a forest、动物、an animal、屏幕文字",
+      "description_en": "Visual candidate labels: 人群, 旗帜, a flag, fire, 烟雾, a news studio, text on screen, 爆炸, a forest, 动物, an animal, 屏幕文字",
+      "keywords": "人群,旗帜,a flag,fire,烟雾,a news studio,text on screen,爆炸,a forest,动物,an animal,屏幕文字,a speech,奔跑,新闻演播室,抗议活动,an explosion,河流,a crowd,乡村",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4503
+          "label": "人群",
+          "score": 0.3628
         },
         {
-          "label": "text on screen",
-          "score": 0.4263
+          "label": "旗帜",
+          "score": 0.3601
         },
         {
-          "label": "an explosion",
-          "score": 0.4097
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.408
-        },
-        {
-          "label": "a car",
-          "score": 0.3811
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3774
-        },
-        {
-          "label": "flooding",
-          "score": 0.3712
+          "label": "a flag",
+          "score": 0.3557
         },
         {
           "label": "fire",
-          "score": 0.3688
+          "score": 0.3534
         },
         {
-          "label": "a crowd",
-          "score": 0.365
+          "label": "烟雾",
+          "score": 0.353
         },
         {
-          "label": "a road",
-          "score": 0.364
+          "label": "a news studio",
+          "score": 0.3526
         },
         {
-          "label": "a truck",
-          "score": 0.356
+          "label": "text on screen",
+          "score": 0.3526
         },
         {
-          "label": "a protest",
-          "score": 0.3511
+          "label": "爆炸",
+          "score": 0.3515
         },
         {
-          "label": "a map",
-          "score": 0.3491
+          "label": "a forest",
+          "score": 0.3494
         },
         {
-          "label": "a building",
-          "score": 0.3484
-        },
-        {
-          "label": "police",
+          "label": "动物",
           "score": 0.3471
         },
         {
+          "label": "an animal",
+          "score": 0.3465
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3463
+        },
+        {
+          "label": "a speech",
+          "score": 0.3435
+        },
+        {
+          "label": "奔跑",
+          "score": 0.3399
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3393
+        },
+        {
           "label": "抗议活动",
-          "score": 0.3443
+          "score": 0.3388
         },
         {
-          "label": "an airplane",
-          "score": 0.3432
+          "label": "an explosion",
+          "score": 0.3387
         },
         {
-          "label": "smoke",
-          "score": 0.3432
+          "label": "河流",
+          "score": 0.3365
         },
         {
-          "label": "警察",
-          "score": 0.3382
+          "label": "a crowd",
+          "score": 0.334
         },
         {
-          "label": "a city street",
-          "score": 0.3351
+          "label": "乡村",
+          "score": 0.3338
         }
       ]
     },
@@ -191,95 +191,95 @@
       ]
     },
     {
-      "id": "ESPRESO_20261207_000000",
-      "title": "you needed it, i chose what i know how to do, since i have an education as a nurse, and i am by education, and i think that this is what i do best, because at that time, of course…",
-      "source": "ESPRESO",
+      "id": "BBCNEWS_20261207_044500_BBC_Sport",
+      "title": "the english premier league league releases the full details details in the manchester city scandal.",
+      "source": "BBCNEWS",
       "date": "2026-12-07T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ESPRESO_20261207_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ESPRESO_20261207_000000",
-      "description_zh": "画面候选标签：a protest、military、抗议活动、a news studio、text on screen、a flag、police、an explosion、a forest、军队、a speech、a map",
-      "description_en": "Visual candidate labels: a protest, military, 抗议活动, a news studio, text on screen, a flag, police, an explosion, a forest, 军队, a speech, a map",
-      "keywords": "a protest,military,抗议活动,a news studio,text on screen,a flag,police,an explosion,a forest,军队,a speech,a map,fire,旗帜,新闻演播室,a truck,屏幕文字,a car,flooding,a mountain",
+      "image_url": "https://archive.org/services/img/BBCNEWS_20261207_044500_BBC_Sport/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/BBCNEWS_20261207_044500_BBC_Sport",
+      "description_zh": "画面候选标签：a news studio、a sports match、basketball、soccer、a flag、text on screen、a protest、a speech、新闻演播室、体育比赛、a car、a forest",
+      "description_en": "Visual candidate labels: a news studio, a sports match, basketball, soccer, a flag, text on screen, a protest, a speech, 新闻演播室, 体育比赛, a car, a forest",
+      "keywords": "a news studio,a sports match,basketball,soccer,a flag,text on screen,a protest,a speech,新闻演播室,体育比赛,a car,a forest,a river,a beach,an animal,a building,a road,屏幕文字,a mountain,an explosion",
       "visual_labels": [
         {
-          "label": "a protest",
-          "score": 0.411
-        },
-        {
-          "label": "military",
-          "score": 0.4072
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3943
-        },
-        {
           "label": "a news studio",
-          "score": 0.3889
+          "score": 0.4636
         },
         {
-          "label": "text on screen",
-          "score": 0.3822
+          "label": "a sports match",
+          "score": 0.4553
+        },
+        {
+          "label": "basketball",
+          "score": 0.4098
+        },
+        {
+          "label": "soccer",
+          "score": 0.407
         },
         {
           "label": "a flag",
-          "score": 0.3779
+          "score": 0.4035
         },
         {
-          "label": "police",
-          "score": 0.3747
+          "label": "text on screen",
+          "score": 0.4007
         },
         {
-          "label": "an explosion",
-          "score": 0.3652
-        },
-        {
-          "label": "a forest",
-          "score": 0.3632
-        },
-        {
-          "label": "军队",
-          "score": 0.3623
+          "label": "a protest",
+          "score": 0.3973
         },
         {
           "label": "a speech",
-          "score": 0.3621
-        },
-        {
-          "label": "a map",
-          "score": 0.3535
-        },
-        {
-          "label": "fire",
-          "score": 0.3514
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3509
+          "score": 0.393
         },
         {
           "label": "新闻演播室",
-          "score": 0.3489
+          "score": 0.3927
         },
         {
-          "label": "a truck",
-          "score": 0.3488
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.347
+          "label": "体育比赛",
+          "score": 0.3847
         },
         {
           "label": "a car",
-          "score": 0.3464
+          "score": 0.376
         },
         {
-          "label": "flooding",
-          "score": 0.346
+          "label": "a forest",
+          "score": 0.3752
+        },
+        {
+          "label": "a river",
+          "score": 0.3744
+        },
+        {
+          "label": "a beach",
+          "score": 0.374
+        },
+        {
+          "label": "an animal",
+          "score": 0.3714
+        },
+        {
+          "label": "a building",
+          "score": 0.3686
+        },
+        {
+          "label": "a road",
+          "score": 0.3684
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.367
         },
         {
           "label": "a mountain",
-          "score": 0.3418
+          "score": 0.3659
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3647
         }
       ]
     }
