@@ -1,285 +1,192 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T15:13:44+00:00",
+  "generated_at": "2026-12-08T16:40:17+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 3,
+  "records": 2,
   "items": [
     {
-      "id": "ALJAZ_20261207_030000",
-      "title": "the crash and the strength of the news was incorrect and targeted by a number of american acros down being president obama by promises a better future of a whole less he's re met t…",
-      "source": "ALJAZ",
-      "date": "2026-12-07T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261207_030000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261207_030000",
-      "description_zh": "画面候选标签：人群、旗帜、a flag、fire、烟雾、a news studio、text on screen、爆炸、a forest、动物、an animal、屏幕文字",
-      "description_en": "Visual candidate labels: 人群, 旗帜, a flag, fire, 烟雾, a news studio, text on screen, 爆炸, a forest, 动物, an animal, 屏幕文字",
-      "keywords": "人群,旗帜,a flag,fire,烟雾,a news studio,text on screen,爆炸,a forest,动物,an animal,屏幕文字,a speech,奔跑,新闻演播室,抗议活动,an explosion,河流,a crowd,乡村",
+      "id": "PRESSTV_20261208_053000",
+      "title": "of under a a cold rain, millions of indians were hoping to resume warm relations with the world's first of economy, of of relations that change india.",
+      "source": "PRESSTV",
+      "date": "2026-12-08T00:00:00Z",
+      "image_url": "https://archive.org/services/img/PRESSTV_20261208_053000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/PRESSTV_20261208_053000",
+      "description_zh": "画面候选标签：a protest、a crowd、抗议活动、a road、an explosion、police、a news studio、military、a car、text on screen、新闻演播室、flooding",
+      "description_en": "Visual candidate labels: a protest, a crowd, 抗议活动, a road, an explosion, police, a news studio, military, a car, text on screen, 新闻演播室, flooding",
+      "keywords": "a protest,a crowd,抗议活动,a road,an explosion,police,a news studio,military,a car,text on screen,新闻演播室,flooding,人群,a city street,a flag,running,警察,城市街道,a truck,a train",
       "visual_labels": [
         {
-          "label": "人群",
-          "score": 0.3628
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3601
-        },
-        {
-          "label": "a flag",
-          "score": 0.3557
-        },
-        {
-          "label": "fire",
-          "score": 0.3534
-        },
-        {
-          "label": "烟雾",
-          "score": 0.353
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3526
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3526
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3515
-        },
-        {
-          "label": "a forest",
-          "score": 0.3494
-        },
-        {
-          "label": "动物",
-          "score": 0.3471
-        },
-        {
-          "label": "an animal",
-          "score": 0.3465
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3463
-        },
-        {
-          "label": "a speech",
-          "score": 0.3435
-        },
-        {
-          "label": "奔跑",
-          "score": 0.3399
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3393
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3388
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3387
-        },
-        {
-          "label": "河流",
-          "score": 0.3365
+          "label": "a protest",
+          "score": 0.3895
         },
         {
           "label": "a crowd",
-          "score": 0.334
-        },
-        {
-          "label": "乡村",
-          "score": 0.3338
-        }
-      ]
-    },
-    {
-      "id": "ALJAZ_20261207_003000",
-      "title": "for their belongings, this place people living in dire circumstances without any help from the government,   the,   the, you're watching ill, just hear just a reminder about top st…",
-      "source": "ALJAZ",
-      "date": "2026-12-07T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261207_003000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261207_003000",
-      "description_zh": "画面候选标签：flooding、an explosion、a crowd、a news studio、running、an animal、a horse、a sports match、a building、the countryside、抗议活动、a road",
-      "description_en": "Visual candidate labels: flooding, an explosion, a crowd, a news studio, running, an animal, a horse, a sports match, a building, the countryside, 抗议活动, a road",
-      "keywords": "flooding,an explosion,a crowd,a news studio,running,an animal,a horse,a sports match,a building,the countryside,抗议活动,a road,a protest,soccer,text on screen,fire,a forest,a map,a beach,police",
-      "visual_labels": [
-        {
-          "label": "flooding",
-          "score": 0.4281
-        },
-        {
-          "label": "an explosion",
-          "score": 0.4256
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3973
-        },
-        {
-          "label": "a news studio",
-          "score": 0.392
-        },
-        {
-          "label": "running",
-          "score": 0.3902
-        },
-        {
-          "label": "an animal",
-          "score": 0.3889
-        },
-        {
-          "label": "a horse",
           "score": 0.3854
         },
         {
-          "label": "a sports match",
-          "score": 0.3753
-        },
-        {
-          "label": "a building",
-          "score": 0.3747
-        },
-        {
-          "label": "the countryside",
-          "score": 0.3726
-        },
-        {
           "label": "抗议活动",
-          "score": 0.372
+          "score": 0.3833
         },
         {
           "label": "a road",
-          "score": 0.3692
+          "score": 0.3805
         },
         {
-          "label": "a protest",
-          "score": 0.3689
-        },
-        {
-          "label": "soccer",
-          "score": 0.3667
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3663
-        },
-        {
-          "label": "fire",
-          "score": 0.3654
-        },
-        {
-          "label": "a forest",
-          "score": 0.3629
-        },
-        {
-          "label": "a map",
-          "score": 0.3619
-        },
-        {
-          "label": "a beach",
-          "score": 0.361
+          "label": "an explosion",
+          "score": 0.3791
         },
         {
           "label": "police",
-          "score": 0.3582
+          "score": 0.3775
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3753
+        },
+        {
+          "label": "military",
+          "score": 0.3678
+        },
+        {
+          "label": "a car",
+          "score": 0.3576
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3576
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3542
+        },
+        {
+          "label": "flooding",
+          "score": 0.3524
+        },
+        {
+          "label": "人群",
+          "score": 0.3494
+        },
+        {
+          "label": "a city street",
+          "score": 0.3492
+        },
+        {
+          "label": "a flag",
+          "score": 0.3479
+        },
+        {
+          "label": "running",
+          "score": 0.342
+        },
+        {
+          "label": "警察",
+          "score": 0.3403
+        },
+        {
+          "label": "城市街道",
+          "score": 0.3365
+        },
+        {
+          "label": "a truck",
+          "score": 0.3339
+        },
+        {
+          "label": "a train",
+          "score": 0.3334
         }
       ]
     },
     {
-      "id": "BBCNEWS_20261207_044500_BBC_Sport",
-      "title": "the english premier league league releases the full details details in the manchester city scandal.",
-      "source": "BBCNEWS",
-      "date": "2026-12-07T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261207_044500_BBC_Sport/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261207_044500_BBC_Sport",
-      "description_zh": "画面候选标签：a news studio、a sports match、basketball、soccer、a flag、text on screen、a protest、a speech、新闻演播室、体育比赛、a car、a forest",
-      "description_en": "Visual candidate labels: a news studio, a sports match, basketball, soccer, a flag, text on screen, a protest, a speech, 新闻演播室, 体育比赛, a car, a forest",
-      "keywords": "a news studio,a sports match,basketball,soccer,a flag,text on screen,a protest,a speech,新闻演播室,体育比赛,a car,a forest,a river,a beach,an animal,a building,a road,屏幕文字,a mountain,an explosion",
+      "id": "TVPINFO_20261208_054200_Info_Poranek",
+      "title": "effectively two sides: the first one, which says that there is absolutely no such possibility, because financially, well, it makes no sense, the logistical operation of withdrawing…",
+      "source": "TVPINFO",
+      "date": "2026-12-08T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TVPINFO_20261208_054200_Info_Poranek/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TVPINFO_20261208_054200_Info_Poranek",
+      "description_zh": "画面候选标签：a news studio、a protest、a flag、新闻演播室、text on screen、flooding、an explosion、a crowd、抗议活动、a speech、an airplane、police",
+      "description_en": "Visual candidate labels: a news studio, a protest, a flag, 新闻演播室, text on screen, flooding, an explosion, a crowd, 抗议活动, a speech, an airplane, police",
+      "keywords": "a news studio,a protest,a flag,新闻演播室,text on screen,flooding,an explosion,a crowd,抗议活动,a speech,an airplane,police,a ship,屏幕文字,旗帜,fire,a train,soccer,military,running",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4636
-        },
-        {
-          "label": "a sports match",
-          "score": 0.4553
-        },
-        {
-          "label": "basketball",
-          "score": 0.4098
-        },
-        {
-          "label": "soccer",
-          "score": 0.407
-        },
-        {
-          "label": "a flag",
-          "score": 0.4035
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4007
+          "score": 0.4113
         },
         {
           "label": "a protest",
-          "score": 0.3973
+          "score": 0.4101
         },
         {
-          "label": "a speech",
-          "score": 0.393
+          "label": "a flag",
+          "score": 0.395
         },
         {
           "label": "新闻演播室",
-          "score": 0.3927
+          "score": 0.3885
         },
         {
-          "label": "体育比赛",
-          "score": 0.3847
+          "label": "text on screen",
+          "score": 0.3834
         },
         {
-          "label": "a car",
-          "score": 0.376
-        },
-        {
-          "label": "a forest",
-          "score": 0.3752
-        },
-        {
-          "label": "a river",
-          "score": 0.3744
-        },
-        {
-          "label": "a beach",
-          "score": 0.374
-        },
-        {
-          "label": "an animal",
-          "score": 0.3714
-        },
-        {
-          "label": "a building",
-          "score": 0.3686
-        },
-        {
-          "label": "a road",
-          "score": 0.3684
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.367
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3659
+          "label": "flooding",
+          "score": 0.3787
         },
         {
           "label": "an explosion",
-          "score": 0.3647
+          "score": 0.3734
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3651
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.362
+        },
+        {
+          "label": "a speech",
+          "score": 0.3619
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3508
+        },
+        {
+          "label": "police",
+          "score": 0.3496
+        },
+        {
+          "label": "a ship",
+          "score": 0.3484
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.343
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3422
+        },
+        {
+          "label": "fire",
+          "score": 0.337
+        },
+        {
+          "label": "a train",
+          "score": 0.3341
+        },
+        {
+          "label": "soccer",
+          "score": 0.3332
+        },
+        {
+          "label": "military",
+          "score": 0.3324
+        },
+        {
+          "label": "running",
+          "score": 0.3309
         }
       ]
     }
