@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T19:37:31.777646+00:00",
+  "generated_at": "2026-12-09T22:34:34.431278+00:00",
   "source": "Eastmoney push2 quote API",
   "source_url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&fields=f2,f3,f4,f12,f14,f15,f16,f17,f18&secids=1.000001,0.399001,0.399006",
   "market": "中国 A 股主要指数",
@@ -8,43 +8,43 @@
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3639.59,
-      "change_percent": 1.08,
-      "change": 38.97,
-      "open": 3600.1,
-      "previous_close": 3600.62,
-      "high": 3644.41,
-      "low": 3583.17
+      "price": 3635.07,
+      "change_percent": -0.12,
+      "change": -4.52,
+      "open": 3630.07,
+      "previous_close": 3639.59,
+      "high": 3644.24,
+      "low": 3613.72
     },
     {
       "code": "399001",
       "name": "深证成指",
-      "price": 10768.18,
-      "change_percent": 1.59,
-      "change": 168.94,
-      "open": 10590.28,
-      "previous_close": 10599.24,
-      "high": 10823.07,
-      "low": 10502.2
+      "price": 10667.45,
+      "change_percent": -0.94,
+      "change": -100.73,
+      "open": 10685.66,
+      "previous_close": 10768.18,
+      "high": 10754.4,
+      "low": 10603.3
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2335.84,
-      "change_percent": 1.51,
-      "change": 34.77,
-      "open": 2298.33,
-      "previous_close": 2301.07,
-      "high": 2361.26,
-      "low": 2268.19
+      "price": 2304.29,
+      "change_percent": -1.35,
+      "change": -31.55,
+      "open": 2308.12,
+      "previous_close": 2335.84,
+      "high": 2336.75,
+      "low": 2289.77
     }
   ],
   "judgment": {
-    "choice": "up",
-    "label": "上涨",
+    "choice": "down",
+    "label": "下跌",
     "probabilities": {
-      "up": 1.0,
-      "down": 0.0,
+      "up": 0.0,
+      "down": 1.0,
       "flat": 0.0,
       "insufficient": 0.0
     },
