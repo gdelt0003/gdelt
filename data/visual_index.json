@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T06:50:47+00:00",
+  "generated_at": "2026-12-11T14:59:30+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "BBCNEWS_20261210_023000_Business_Today",
-      "title": "in a unanimous decision, decision, the federal reserve, america's america's central bank has raised raised the cost of borrowing for for the second time this year and and signalled…",
-      "source": "BBCNEWS",
-      "date": "2026-12-10T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261210_023000_Business_Today/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261210_023000_Business_Today",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、a building、a speech、text on screen、an explosion、屏幕文字、a crowd、an animal、a protest、a car、an airplane",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a building, a speech, text on screen, an explosion, 屏幕文字, a crowd, an animal, a protest, a car, an airplane",
-      "keywords": "a news studio,新闻演播室,a building,a speech,text on screen,an explosion,屏幕文字,a crowd,an animal,a protest,a car,an airplane,fire,basketball,a river,police,a road,a city street,抗议活动,a truck",
+      "id": "TVPINFO_20261211_045200_Info_Poranek",
+      "title": "let's recall that until now, as many as 55 laws have been vetoed by karol nawrocki, and this is also what the politico service, ladies and gentlemen, sees, which assesses that the…",
+      "source": "TVPINFO",
+      "date": "2026-12-11T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TVPINFO_20261211_045200_Info_Poranek/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TVPINFO_20261211_045200_Info_Poranek",
+      "description_zh": "画面候选标签：a news studio、a protest、抗议活动、新闻演播室、text on screen、police、a crowd、an explosion、人群、屏幕文字、旗帜、a speech",
+      "description_en": "Visual candidate labels: a news studio, a protest, 抗议活动, 新闻演播室, text on screen, police, a crowd, an explosion, 人群, 屏幕文字, 旗帜, a speech",
+      "keywords": "a news studio,a protest,抗议活动,新闻演播室,text on screen,police,a crowd,an explosion,人群,屏幕文字,旗帜,a speech,a flag,soccer,演讲,a map,a mountain,smoke,a horse,a sports match",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4856
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4043
-        },
-        {
-          "label": "a building",
-          "score": 0.3913
-        },
-        {
-          "label": "a speech",
-          "score": 0.3902
-        },
-        {
-          "label": "text on screen",
-          "score": 0.388
-        },
-        {
-          "label": "an explosion",
-          "score": 0.386
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3738
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3674
-        },
-        {
-          "label": "an animal",
-          "score": 0.3664
+          "score": 0.4207
         },
         {
           "label": "a protest",
-          "score": 0.3659
-        },
-        {
-          "label": "a car",
-          "score": 0.3653
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3647
-        },
-        {
-          "label": "fire",
-          "score": 0.3643
-        },
-        {
-          "label": "basketball",
-          "score": 0.3638
-        },
-        {
-          "label": "a river",
-          "score": 0.3579
-        },
-        {
-          "label": "police",
-          "score": 0.3577
-        },
-        {
-          "label": "a road",
-          "score": 0.3574
-        },
-        {
-          "label": "a city street",
-          "score": 0.3574
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3569
-        },
-        {
-          "label": "a truck",
-          "score": 0.3554
-        }
-      ]
-    },
-    {
-      "id": "KPIX_20261210_023000_CBS_Evening_News",
-      "title": "police say he climbed over a gate, scaled the roof and climbed down the chimney.",
-      "source": "KPIX",
-      "date": "2026-12-10T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KPIX_20261210_023000_CBS_Evening_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KPIX_20261210_023000_CBS_Evening_News",
-      "description_zh": "画面候选标签：police、text on screen、an explosion、smoke、a map、警察、fire、a ship、a forest、a protest、抗议活动、屏幕文字",
-      "description_en": "Visual candidate labels: police, text on screen, an explosion, smoke, a map, 警察, fire, a ship, a forest, a protest, 抗议活动, 屏幕文字",
-      "keywords": "police,text on screen,an explosion,smoke,a map,警察,fire,a ship,a forest,a protest,抗议活动,屏幕文字,a news studio,a river,the countryside,flooding,a speech,a mountain,a horse,a crowd",
-      "visual_labels": [
-        {
-          "label": "police",
-          "score": 0.4386
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3813
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3793
-        },
-        {
-          "label": "smoke",
-          "score": 0.3689
-        },
-        {
-          "label": "a map",
-          "score": 0.3675
-        },
-        {
-          "label": "警察",
-          "score": 0.3665
-        },
-        {
-          "label": "fire",
-          "score": 0.3623
-        },
-        {
-          "label": "a ship",
-          "score": 0.3621
-        },
-        {
-          "label": "a forest",
-          "score": 0.3617
-        },
-        {
-          "label": "a protest",
-          "score": 0.3591
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3562
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3556
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3523
-        },
-        {
-          "label": "a river",
-          "score": 0.3498
-        },
-        {
-          "label": "the countryside",
-          "score": 0.3479
-        },
-        {
-          "label": "flooding",
-          "score": 0.3456
-        },
-        {
-          "label": "a speech",
-          "score": 0.3441
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3408
-        },
-        {
-          "label": "a horse",
-          "score": 0.3399
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3392
-        }
-      ]
-    },
-    {
-      "id": "BBCNEWS_20261210_003000_Newscast",
-      "title": "it's it's been happening in winters for for many years in iran that even even though it has the world's second second largest proven natural gas gas reserves.",
-      "source": "BBCNEWS",
-      "date": "2026-12-10T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261210_003000_Newscast/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261210_003000_Newscast",
-      "description_zh": "画面候选标签：a news studio、a protest、an explosion、text on screen、新闻演播室、a flag、flooding、抗议活动、a speech、a building、police、fire",
-      "description_en": "Visual candidate labels: a news studio, a protest, an explosion, text on screen, 新闻演播室, a flag, flooding, 抗议活动, a speech, a building, police, fire",
-      "keywords": "a news studio,a protest,an explosion,text on screen,新闻演播室,a flag,flooding,抗议活动,a speech,a building,police,fire,a crowd,屏幕文字,military,a road,an animal,a river,a forest,an airplane",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4857
-        },
-        {
-          "label": "a protest",
-          "score": 0.422
-        },
-        {
-          "label": "an explosion",
-          "score": 0.4113
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4081
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4005
-        },
-        {
-          "label": "a flag",
-          "score": 0.3919
-        },
-        {
-          "label": "flooding",
-          "score": 0.3909
-        },
-        {
-          "label": "抗议活动",
           "score": 0.3893
         },
         {
-          "label": "a speech",
-          "score": 0.377
+          "label": "抗议活动",
+          "score": 0.3835
         },
         {
-          "label": "a building",
-          "score": 0.376
+          "label": "新闻演播室",
+          "score": 0.3706
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3623
         },
         {
           "label": "police",
-          "score": 0.3756
-        },
-        {
-          "label": "fire",
-          "score": 0.3735
+          "score": 0.3597
         },
         {
           "label": "a crowd",
-          "score": 0.3699
+          "score": 0.3528
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3506
+        },
+        {
+          "label": "人群",
+          "score": 0.3468
         },
         {
           "label": "屏幕文字",
-          "score": 0.3686
+          "score": 0.3438
         },
         {
-          "label": "military",
-          "score": 0.3681
+          "label": "旗帜",
+          "score": 0.341
         },
         {
-          "label": "a road",
-          "score": 0.3646
+          "label": "a speech",
+          "score": 0.336
+        },
+        {
+          "label": "a flag",
+          "score": 0.3313
+        },
+        {
+          "label": "soccer",
+          "score": 0.3288
+        },
+        {
+          "label": "演讲",
+          "score": 0.3284
+        },
+        {
+          "label": "a map",
+          "score": 0.3265
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3247
+        },
+        {
+          "label": "smoke",
+          "score": 0.3214
+        },
+        {
+          "label": "a horse",
+          "score": 0.3164
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3149
+        }
+      ]
+    },
+    {
+      "id": "ALJAZ_20261211_040000",
+      "title": "government is there as long as serve and prime minister benjamin then yeah, who is ousted from office as the country remains and boiled in wars and johnson lab and on and the wrong…",
+      "source": "ALJAZ",
+      "date": "2026-12-11T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261211_040000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261211_040000",
+      "description_zh": "画面候选标签：a river、a beach、a news studio、a flag、a map、a ship、text on screen、an animal、a horse、屏幕文字、a protest、a forest",
+      "description_en": "Visual candidate labels: a river, a beach, a news studio, a flag, a map, a ship, text on screen, an animal, a horse, 屏幕文字, a protest, a forest",
+      "keywords": "a river,a beach,a news studio,a flag,a map,a ship,text on screen,an animal,a horse,屏幕文字,a protest,a forest,a building,fire,an explosion,a road,a speech,a mountain,抗议活动,烟雾",
+      "visual_labels": [
+        {
+          "label": "a river",
+          "score": 0.4167
+        },
+        {
+          "label": "a beach",
+          "score": 0.4114
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4112
+        },
+        {
+          "label": "a flag",
+          "score": 0.3997
+        },
+        {
+          "label": "a map",
+          "score": 0.3913
+        },
+        {
+          "label": "a ship",
+          "score": 0.3901
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3892
         },
         {
           "label": "an animal",
-          "score": 0.3645
+          "score": 0.3857
         },
         {
-          "label": "a river",
-          "score": 0.3622
+          "label": "a horse",
+          "score": 0.3786
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3758
+        },
+        {
+          "label": "a protest",
+          "score": 0.3734
         },
         {
           "label": "a forest",
-          "score": 0.3591
+          "score": 0.3733
         },
         {
-          "label": "an airplane",
-          "score": 0.3586
+          "label": "a building",
+          "score": 0.3711
+        },
+        {
+          "label": "fire",
+          "score": 0.3709
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3672
+        },
+        {
+          "label": "a road",
+          "score": 0.3644
+        },
+        {
+          "label": "a speech",
+          "score": 0.361
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3603
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3566
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3565
+        }
+      ]
+    },
+    {
+      "id": "KBS1_20261211_003000",
+      "title": "KBS1｜KBS1电视节目",
+      "source": "KBS1",
+      "date": "2026-12-11T00:00:00Z",
+      "image_url": "https://archive.org/services/img/KBS1_20261211_003000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KBS1_20261211_003000",
+      "description_zh": "画面候选标签：military、新闻演播室、抗议活动、a news studio、a protest、police、军队、a car、a truck、警察、an explosion、text on screen",
+      "description_en": "Visual candidate labels: military, 新闻演播室, 抗议活动, a news studio, a protest, police, 军队, a car, a truck, 警察, an explosion, text on screen",
+      "keywords": "military,新闻演播室,抗议活动,a news studio,a protest,police,军队,a car,a truck,警察,an explosion,text on screen,屏幕文字,旗帜,卡车,a flag,a road,汽车,fire,a ship",
+      "visual_labels": [
+        {
+          "label": "military",
+          "score": 0.3882
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3834
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3762
+        },
+        {
+          "label": "a news studio",
+          "score": 0.376
+        },
+        {
+          "label": "a protest",
+          "score": 0.3583
+        },
+        {
+          "label": "police",
+          "score": 0.3563
+        },
+        {
+          "label": "军队",
+          "score": 0.3528
+        },
+        {
+          "label": "a car",
+          "score": 0.3498
+        },
+        {
+          "label": "a truck",
+          "score": 0.3456
+        },
+        {
+          "label": "警察",
+          "score": 0.3446
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3431
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3388
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.337
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3281
+        },
+        {
+          "label": "卡车",
+          "score": 0.325
+        },
+        {
+          "label": "a flag",
+          "score": 0.3248
+        },
+        {
+          "label": "a road",
+          "score": 0.3202
+        },
+        {
+          "label": "汽车",
+          "score": 0.3188
+        },
+        {
+          "label": "fire",
+          "score": 0.3181
+        },
+        {
+          "label": "a ship",
+          "score": 0.3166
         }
       ]
     }
