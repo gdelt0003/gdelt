@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T14:59:30+00:00",
+  "generated_at": "2026-12-12T07:41:16+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "TVPINFO_20261211_045200_Info_Poranek",
-      "title": "let's recall that until now, as many as 55 laws have been vetoed by karol nawrocki, and this is also what the politico service, ladies and gentlemen, sees, which assesses that the…",
-      "source": "TVPINFO",
-      "date": "2026-12-11T00:00:00Z",
-      "image_url": "https://archive.org/services/img/TVPINFO_20261211_045200_Info_Poranek/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/TVPINFO_20261211_045200_Info_Poranek",
-      "description_zh": "画面候选标签：a news studio、a protest、抗议活动、新闻演播室、text on screen、police、a crowd、an explosion、人群、屏幕文字、旗帜、a speech",
-      "description_en": "Visual candidate labels: a news studio, a protest, 抗议活动, 新闻演播室, text on screen, police, a crowd, an explosion, 人群, 屏幕文字, 旗帜, a speech",
-      "keywords": "a news studio,a protest,抗议活动,新闻演播室,text on screen,police,a crowd,an explosion,人群,屏幕文字,旗帜,a speech,a flag,soccer,演讲,a map,a mountain,smoke,a horse,a sports match",
+      "id": "DW_20261212_030000_DW_News",
+      "title": "this comes after a russian crow and straight killed more than 2 dozen people aboard buses in the southern ukrainian city of separate reesha.",
+      "source": "DW",
+      "date": "2026-12-12T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DW_20261212_030000_DW_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20261212_030000_DW_News",
+      "description_zh": "画面候选标签：a building、text on screen、the countryside、a road、fire、a news studio、a horse、乡村、a ship、a truck、a flag、a sports match",
+      "description_en": "Visual candidate labels: a building, text on screen, the countryside, a road, fire, a news studio, a horse, 乡村, a ship, a truck, a flag, a sports match",
+      "keywords": "a building,text on screen,the countryside,a road,fire,a news studio,a horse,乡村,a ship,a truck,a flag,a sports match,a mountain,a train,an animal,flooding,a speech,smoke,basketball,an explosion",
       "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4207
-        },
-        {
-          "label": "a protest",
-          "score": 0.3893
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3835
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3706
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3623
-        },
-        {
-          "label": "police",
-          "score": 0.3597
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3528
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3506
-        },
-        {
-          "label": "人群",
-          "score": 0.3468
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3438
-        },
-        {
-          "label": "旗帜",
-          "score": 0.341
-        },
-        {
-          "label": "a speech",
-          "score": 0.336
-        },
-        {
-          "label": "a flag",
-          "score": 0.3313
-        },
-        {
-          "label": "soccer",
-          "score": 0.3288
-        },
-        {
-          "label": "演讲",
-          "score": 0.3284
-        },
-        {
-          "label": "a map",
-          "score": 0.3265
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3247
-        },
-        {
-          "label": "smoke",
-          "score": 0.3214
-        },
-        {
-          "label": "a horse",
-          "score": 0.3164
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3149
-        }
-      ]
-    },
-    {
-      "id": "ALJAZ_20261211_040000",
-      "title": "government is there as long as serve and prime minister benjamin then yeah, who is ousted from office as the country remains and boiled in wars and johnson lab and on and the wrong…",
-      "source": "ALJAZ",
-      "date": "2026-12-11T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261211_040000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261211_040000",
-      "description_zh": "画面候选标签：a river、a beach、a news studio、a flag、a map、a ship、text on screen、an animal、a horse、屏幕文字、a protest、a forest",
-      "description_en": "Visual candidate labels: a river, a beach, a news studio, a flag, a map, a ship, text on screen, an animal, a horse, 屏幕文字, a protest, a forest",
-      "keywords": "a river,a beach,a news studio,a flag,a map,a ship,text on screen,an animal,a horse,屏幕文字,a protest,a forest,a building,fire,an explosion,a road,a speech,a mountain,抗议活动,烟雾",
-      "visual_labels": [
-        {
-          "label": "a river",
-          "score": 0.4167
-        },
-        {
-          "label": "a beach",
-          "score": 0.4114
-        },
-        {
-          "label": "a news studio",
-          "score": 0.4112
-        },
-        {
-          "label": "a flag",
-          "score": 0.3997
-        },
-        {
-          "label": "a map",
-          "score": 0.3913
-        },
-        {
-          "label": "a ship",
-          "score": 0.3901
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3892
-        },
-        {
-          "label": "an animal",
-          "score": 0.3857
-        },
-        {
-          "label": "a horse",
-          "score": 0.3786
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3758
-        },
-        {
-          "label": "a protest",
-          "score": 0.3734
-        },
-        {
-          "label": "a forest",
-          "score": 0.3733
-        },
         {
           "label": "a building",
-          "score": 0.3711
+          "score": 0.3885
         },
         {
-          "label": "fire",
-          "score": 0.3709
+          "label": "text on screen",
+          "score": 0.3837
         },
         {
-          "label": "an explosion",
-          "score": 0.3672
+          "label": "the countryside",
+          "score": 0.3754
         },
         {
           "label": "a road",
-          "score": 0.3644
+          "score": 0.3702
         },
         {
-          "label": "a speech",
-          "score": 0.361
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3603
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3566
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3565
-        }
-      ]
-    },
-    {
-      "id": "KBS1_20261211_003000",
-      "title": "KBS1｜KBS1电视节目",
-      "source": "KBS1",
-      "date": "2026-12-11T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KBS1_20261211_003000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KBS1_20261211_003000",
-      "description_zh": "画面候选标签：military、新闻演播室、抗议活动、a news studio、a protest、police、军队、a car、a truck、警察、an explosion、text on screen",
-      "description_en": "Visual candidate labels: military, 新闻演播室, 抗议活动, a news studio, a protest, police, 军队, a car, a truck, 警察, an explosion, text on screen",
-      "keywords": "military,新闻演播室,抗议活动,a news studio,a protest,police,军队,a car,a truck,警察,an explosion,text on screen,屏幕文字,旗帜,卡车,a flag,a road,汽车,fire,a ship",
-      "visual_labels": [
-        {
-          "label": "military",
-          "score": 0.3882
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3834
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3762
+          "label": "fire",
+          "score": 0.3698
         },
         {
           "label": "a news studio",
-          "score": 0.376
+          "score": 0.3666
         },
         {
-          "label": "a protest",
-          "score": 0.3583
+          "label": "a horse",
+          "score": 0.3654
         },
         {
-          "label": "police",
-          "score": 0.3563
+          "label": "乡村",
+          "score": 0.3614
         },
         {
-          "label": "军队",
-          "score": 0.3528
-        },
-        {
-          "label": "a car",
-          "score": 0.3498
+          "label": "a ship",
+          "score": 0.359
         },
         {
           "label": "a truck",
-          "score": 0.3456
-        },
-        {
-          "label": "警察",
-          "score": 0.3446
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3431
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3388
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.337
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3281
-        },
-        {
-          "label": "卡车",
-          "score": 0.325
+          "score": 0.3567
         },
         {
           "label": "a flag",
-          "score": 0.3248
+          "score": 0.3563
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3546
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3528
+        },
+        {
+          "label": "a train",
+          "score": 0.3523
+        },
+        {
+          "label": "an animal",
+          "score": 0.3504
+        },
+        {
+          "label": "flooding",
+          "score": 0.3501
+        },
+        {
+          "label": "a speech",
+          "score": 0.35
+        },
+        {
+          "label": "smoke",
+          "score": 0.3499
+        },
+        {
+          "label": "basketball",
+          "score": 0.3493
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3491
+        }
+      ]
+    },
+    {
+      "id": "KPIX_20261212_013000_CBS_News_Bay_Area_Evening_Edition_530pm",
+      "title": "today marks six months since this massive fire erupted at a medical supply warehouse in tracy, sending smoke pouring into the air for several days.",
+      "source": "KPIX",
+      "date": "2026-12-12T00:00:00Z",
+      "image_url": "https://archive.org/services/img/KPIX_20261212_013000_CBS_News_Bay_Area_Evening_Edition_530pm/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KPIX_20261212_013000_CBS_News_Bay_Area_Evening_Edition_530pm",
+      "description_zh": "画面候选标签：a car、a road、the countryside、text on screen、a mountain、fire、a river、a city street、a protest、屏幕文字、汽车、a map",
+      "description_en": "Visual candidate labels: a car, a road, the countryside, text on screen, a mountain, fire, a river, a city street, a protest, 屏幕文字, 汽车, a map",
+      "keywords": "a car,a road,the countryside,text on screen,a mountain,fire,a river,a city street,a protest,屏幕文字,汽车,a map,running,a building,a horse,a truck,a forest,a news studio,a train,an explosion",
+      "visual_labels": [
+        {
+          "label": "a car",
+          "score": 0.4189
         },
         {
           "label": "a road",
-          "score": 0.3202
+          "score": 0.3941
         },
         {
-          "label": "汽车",
-          "score": 0.3188
+          "label": "the countryside",
+          "score": 0.3676
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3628
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3567
         },
         {
           "label": "fire",
-          "score": 0.3181
+          "score": 0.3563
+        },
+        {
+          "label": "a river",
+          "score": 0.3515
+        },
+        {
+          "label": "a city street",
+          "score": 0.3514
+        },
+        {
+          "label": "a protest",
+          "score": 0.3503
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3472
+        },
+        {
+          "label": "汽车",
+          "score": 0.3449
+        },
+        {
+          "label": "a map",
+          "score": 0.3425
+        },
+        {
+          "label": "running",
+          "score": 0.3418
+        },
+        {
+          "label": "a building",
+          "score": 0.3404
+        },
+        {
+          "label": "a horse",
+          "score": 0.3395
+        },
+        {
+          "label": "a truck",
+          "score": 0.3389
+        },
+        {
+          "label": "a forest",
+          "score": 0.3384
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3377
+        },
+        {
+          "label": "a train",
+          "score": 0.3315
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3286
+        }
+      ]
+    },
+    {
+      "id": "METROTV_20261212_013000_Metro_TV",
+      "title": "the mayor of bandar lampung, eva duyana, assessed that the collaboration between the government and banks through the interest-free loan program for msme actors has proven capable…",
+      "source": "METROTV",
+      "date": "2026-12-12T00:00:00Z",
+      "image_url": "https://archive.org/services/img/METROTV_20261212_013000_Metro_TV/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/METROTV_20261212_013000_Metro_TV",
+      "description_zh": "画面候选标签：a news studio、a sports match、a flag、a speech、military、a road、soccer、text on screen、a map、a ship、fire、an explosion",
+      "description_en": "Visual candidate labels: a news studio, a sports match, a flag, a speech, military, a road, soccer, text on screen, a map, a ship, fire, an explosion",
+      "keywords": "a news studio,a sports match,a flag,a speech,military,a road,soccer,text on screen,a map,a ship,fire,an explosion,a protest,a building,basketball,an animal,running,a mountain,an airplane,屏幕文字",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.3936
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3854
+        },
+        {
+          "label": "a flag",
+          "score": 0.379
+        },
+        {
+          "label": "a speech",
+          "score": 0.3717
+        },
+        {
+          "label": "military",
+          "score": 0.3701
+        },
+        {
+          "label": "a road",
+          "score": 0.3656
+        },
+        {
+          "label": "soccer",
+          "score": 0.3605
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3584
+        },
+        {
+          "label": "a map",
+          "score": 0.3555
         },
         {
           "label": "a ship",
-          "score": 0.3166
+          "score": 0.3533
+        },
+        {
+          "label": "fire",
+          "score": 0.353
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3513
+        },
+        {
+          "label": "a protest",
+          "score": 0.3505
+        },
+        {
+          "label": "a building",
+          "score": 0.3501
+        },
+        {
+          "label": "basketball",
+          "score": 0.3494
+        },
+        {
+          "label": "an animal",
+          "score": 0.3483
+        },
+        {
+          "label": "running",
+          "score": 0.3415
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3404
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3389
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3375
         }
       ]
     }
