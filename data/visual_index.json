@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T13:24:00+00:00",
+  "generated_at": "2026-12-14T05:02:05+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "JORDANTV_20261213_054500_Jordan_With_Water_Purity",
-      "title": "it is possible that here the error occurs, and one of them interacts, and consequently, it increases and the response occurs and attacks, attacks attacks the self, this is actually…",
-      "source": "JORDANTV",
-      "date": "2026-12-13T00:00:00Z",
-      "image_url": "https://archive.org/services/img/JORDANTV_20261213_054500_Jordan_With_Water_Purity/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/JORDANTV_20261213_054500_Jordan_With_Water_Purity",
-      "description_zh": "画面候选标签：a news studio、a flag、text on screen、a protest、police、a building、a speech、soccer、新闻演播室、a car、a road、basketball",
-      "description_en": "Visual candidate labels: a news studio, a flag, text on screen, a protest, police, a building, a speech, soccer, 新闻演播室, a car, a road, basketball",
-      "keywords": "a news studio,a flag,text on screen,a protest,police,a building,a speech,soccer,新闻演播室,a car,a road,basketball,fire,a sports match,抗议活动,屏幕文字,an explosion,a truck,a ship,military",
+      "id": "MSNOW_20261214_000000_The_Weekend",
+      "title": "MSNOW｜The Weekend",
+      "source": "MSNOW",
+      "date": "2026-12-14T00:00:00Z",
+      "image_url": "https://archive.org/services/img/MSNOW_20261214_000000_The_Weekend/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/MSNOW_20261214_000000_The_Weekend",
+      "description_zh": "画面候选标签：text on screen、flooding、屏幕文字、a news studio、fire、a flag、an explosion、烟雾、a building、地图、a river、旗帜",
+      "description_en": "Visual candidate labels: text on screen, flooding, 屏幕文字, a news studio, fire, a flag, an explosion, 烟雾, a building, 地图, a river, 旗帜",
+      "keywords": "text on screen,flooding,屏幕文字,a news studio,fire,a flag,an explosion,烟雾,a building,地图,a river,旗帜,a speech,a sports match,a protest,a beach,a map,洪水,an animal,running",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4383
-        },
-        {
-          "label": "a flag",
-          "score": 0.389
-        },
-        {
           "label": "text on screen",
-          "score": 0.3768
+          "score": 0.402
         },
         {
-          "label": "a protest",
-          "score": 0.3715
-        },
-        {
-          "label": "police",
-          "score": 0.3674
-        },
-        {
-          "label": "a building",
-          "score": 0.3669
-        },
-        {
-          "label": "a speech",
-          "score": 0.3587
-        },
-        {
-          "label": "soccer",
-          "score": 0.3552
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3546
-        },
-        {
-          "label": "a car",
-          "score": 0.3535
-        },
-        {
-          "label": "a road",
-          "score": 0.3524
-        },
-        {
-          "label": "basketball",
-          "score": 0.3513
-        },
-        {
-          "label": "fire",
-          "score": 0.3511
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3475
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3474
+          "label": "flooding",
+          "score": 0.3743
         },
         {
           "label": "屏幕文字",
-          "score": 0.3455
+          "score": 0.3686
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3671
+        },
+        {
+          "label": "fire",
+          "score": 0.3622
+        },
+        {
+          "label": "a flag",
+          "score": 0.3465
         },
         {
           "label": "an explosion",
-          "score": 0.3447
+          "score": 0.3448
         },
         {
-          "label": "a truck",
-          "score": 0.3442
+          "label": "烟雾",
+          "score": 0.342
         },
         {
-          "label": "a ship",
-          "score": 0.3429
+          "label": "a building",
+          "score": 0.3415
         },
         {
-          "label": "military",
-          "score": 0.34
+          "label": "地图",
+          "score": 0.3406
+        },
+        {
+          "label": "a river",
+          "score": 0.3399
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3352
+        },
+        {
+          "label": "a speech",
+          "score": 0.3328
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3312
+        },
+        {
+          "label": "a protest",
+          "score": 0.3309
+        },
+        {
+          "label": "a beach",
+          "score": 0.3304
+        },
+        {
+          "label": "a map",
+          "score": 0.3281
+        },
+        {
+          "label": "洪水",
+          "score": 0.3255
+        },
+        {
+          "label": "an animal",
+          "score": 0.3251
+        },
+        {
+          "label": "running",
+          "score": 0.324
         }
       ]
     },
     {
-      "id": "KBS1_20261213_033000",
-      "title": "with the us and china locked in a so-called prisoner's dilemma over ai competition, attention is drawn to whether an agreement can be reached through the us-china summit to be held…",
-      "source": "KBS1",
-      "date": "2026-12-13T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KBS1_20261213_033000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KBS1_20261213_033000",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、屏幕文字、烟雾、a map、an explosion、fire、a sports match、爆炸、抗议活动、a road",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, 屏幕文字, 烟雾, a map, an explosion, fire, a sports match, 爆炸, 抗议活动, a road",
-      "keywords": "a news studio,新闻演播室,text on screen,屏幕文字,烟雾,a map,an explosion,fire,a sports match,爆炸,抗议活动,a road,flooding,a protest,soccer,running,a building,地图,演讲,旗帜",
+      "id": "KGO_20261214_010000_ABC7_Eyewitness_News_500PM",
+      "title": ">> i'm cornell bernard in the north bay, where emergency shelters are opening ahead of another freezing cold night.",
+      "source": "KGO",
+      "date": "2026-12-14T00:00:00Z",
+      "image_url": "https://archive.org/services/img/KGO_20261214_010000_ABC7_Eyewitness_News_500PM/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KGO_20261214_010000_ABC7_Eyewitness_News_500PM",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、a sports match、a protest、text on screen、屏幕文字、fire、soccer、basketball、演讲、an explosion",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, a sports match, a protest, text on screen, 屏幕文字, fire, soccer, basketball, 演讲, an explosion",
+      "keywords": "a news studio,新闻演播室,a speech,a sports match,a protest,text on screen,屏幕文字,fire,soccer,basketball,演讲,an explosion,体育比赛,running,a building,抗议活动,a horse,a flag,a road,旗帜",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.398
+          "score": 0.4143
         },
         {
           "label": "新闻演播室",
-          "score": 0.3838
+          "score": 0.3747
         },
         {
-          "label": "text on screen",
-          "score": 0.3726
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3634
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3587
-        },
-        {
-          "label": "a map",
-          "score": 0.3573
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3545
-        },
-        {
-          "label": "fire",
-          "score": 0.352
+          "label": "a speech",
+          "score": 0.3649
         },
         {
           "label": "a sports match",
-          "score": 0.3516
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3497
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3494
-        },
-        {
-          "label": "a road",
-          "score": 0.3483
-        },
-        {
-          "label": "flooding",
-          "score": 0.3436
+          "score": 0.3586
         },
         {
           "label": "a protest",
-          "score": 0.3434
+          "score": 0.3581
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3498
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3493
+        },
+        {
+          "label": "fire",
+          "score": 0.3465
         },
         {
           "label": "soccer",
-          "score": 0.3428
+          "score": 0.3447
         },
         {
-          "label": "running",
-          "score": 0.3414
-        },
-        {
-          "label": "a building",
-          "score": 0.3411
-        },
-        {
-          "label": "地图",
+          "label": "basketball",
           "score": 0.3394
         },
         {
           "label": "演讲",
-          "score": 0.3379
+          "score": 0.339
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3366
+        },
+        {
+          "label": "体育比赛",
+          "score": 0.3365
+        },
+        {
+          "label": "running",
+          "score": 0.3335
+        },
+        {
+          "label": "a building",
+          "score": 0.3329
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3323
+        },
+        {
+          "label": "a horse",
+          "score": 0.3312
+        },
+        {
+          "label": "a flag",
+          "score": 0.3308
+        },
+        {
+          "label": "a road",
+          "score": 0.3275
         },
         {
           "label": "旗帜",
-          "score": 0.3367
+          "score": 0.326
         }
       ]
     },
     {
-      "id": "CSPAN3_20261213_000100_Sherry_Turkle_Artificial_Intimacy_-_Who_We_Become_When_We_Talk_to...",
-      "title": "it's a pleasure to welcome all of you to the fritz digital ethics forum, a special panel discussion with sherry turkle on artificial intelligence, intimacy hosted by the center for…",
-      "source": "CSPAN3",
-      "date": "2026-12-13T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN3_20261213_000100_Sherry_Turkle_Artificial_Intimacy_-_Who_We_Become_When_We_Talk_to.../full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN3_20261213_000100_Sherry_Turkle_Artificial_Intimacy_-_Who_We_Become_When_We_Talk_to...",
-      "description_zh": "画面候选标签：a news studio、text on screen、a sports match、a speech、a protest、新闻演播室、an explosion、a train、a building、a map、flooding、basketball",
-      "description_en": "Visual candidate labels: a news studio, text on screen, a sports match, a speech, a protest, 新闻演播室, an explosion, a train, a building, a map, flooding, basketball",
-      "keywords": "a news studio,text on screen,a sports match,a speech,a protest,新闻演播室,an explosion,a train,a building,a map,flooding,basketball,a road,a city street,smoke,a crowd,fire,a truck,soccer,police",
+      "id": "FOXNEWSW_20261214_010000_Life_Liberty__Levin",
+      "title": "please check it out on youtube we appreciate and sincerely appreciate all of you at home for joining us this saturday and sunday print spending your night with us we've got a lot o…",
+      "source": "FOXNEWSW",
+      "date": "2026-12-14T00:00:00Z",
+      "image_url": "https://archive.org/services/img/FOXNEWSW_20261214_010000_Life_Liberty__Levin/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/FOXNEWSW_20261214_010000_Life_Liberty__Levin",
+      "description_zh": "画面候选标签：text on screen、an explosion、a protest、a news studio、抗议活动、新闻演播室、flooding、fire、烟雾、屏幕文字、a sports match、爆炸",
+      "description_en": "Visual candidate labels: text on screen, an explosion, a protest, a news studio, 抗议活动, 新闻演播室, flooding, fire, 烟雾, 屏幕文字, a sports match, 爆炸",
+      "keywords": "text on screen,an explosion,a protest,a news studio,抗议活动,新闻演播室,flooding,fire,烟雾,屏幕文字,a sports match,爆炸,a mountain,running,a forest,basketball,smoke,an animal,a train,a horse",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4544
-        },
-        {
           "label": "text on screen",
-          "score": 0.4028
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3986
-        },
-        {
-          "label": "a speech",
-          "score": 0.3976
-        },
-        {
-          "label": "a protest",
-          "score": 0.3967
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.392
+          "score": 0.4143
         },
         {
           "label": "an explosion",
-          "score": 0.3865
+          "score": 0.4055
         },
         {
-          "label": "a train",
-          "score": 0.3856
+          "label": "a protest",
+          "score": 0.3999
         },
         {
-          "label": "a building",
+          "label": "a news studio",
+          "score": 0.3965
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3939
+        },
+        {
+          "label": "新闻演播室",
           "score": 0.3821
         },
         {
-          "label": "a map",
-          "score": 0.381
-        },
-        {
           "label": "flooding",
-          "score": 0.3733
-        },
-        {
-          "label": "basketball",
-          "score": 0.3716
-        },
-        {
-          "label": "a road",
-          "score": 0.3705
-        },
-        {
-          "label": "a city street",
-          "score": 0.3702
-        },
-        {
-          "label": "smoke",
-          "score": 0.3692
-        },
-        {
-          "label": "a crowd",
-          "score": 0.367
+          "score": 0.3803
         },
         {
           "label": "fire",
-          "score": 0.3642
+          "score": 0.3783
         },
         {
-          "label": "a truck",
-          "score": 0.3574
+          "label": "烟雾",
+          "score": 0.3723
         },
         {
-          "label": "soccer",
-          "score": 0.3571
+          "label": "屏幕文字",
+          "score": 0.3719
         },
         {
-          "label": "police",
-          "score": 0.3565
+          "label": "a sports match",
+          "score": 0.3602
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3586
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3578
+        },
+        {
+          "label": "running",
+          "score": 0.3548
+        },
+        {
+          "label": "a forest",
+          "score": 0.3547
+        },
+        {
+          "label": "basketball",
+          "score": 0.3539
+        },
+        {
+          "label": "smoke",
+          "score": 0.3528
+        },
+        {
+          "label": "an animal",
+          "score": 0.3516
+        },
+        {
+          "label": "a train",
+          "score": 0.3512
+        },
+        {
+          "label": "a horse",
+          "score": 0.3489
         }
       ]
     }
