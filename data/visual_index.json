@@ -1,9 +1,102 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T05:02:05+00:00",
+  "generated_at": "2026-12-14T22:32:19+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
+    {
+      "id": "DW_20261214_060000_DW_News",
+      "title": "israel's daddy eyes and caught as expected to launch a formal inquiry into security failures that proceeded the october 7th terror attacks in 2023.",
+      "source": "DW",
+      "date": "2026-12-14T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DW_20261214_060000_DW_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20261214_060000_DW_News",
+      "description_zh": "画面候选标签：text on screen、a protest、屏幕文字、抗议活动、an explosion、a news studio、a city street、fire、basketball、soccer、a map、a crowd",
+      "description_en": "Visual candidate labels: text on screen, a protest, 屏幕文字, 抗议活动, an explosion, a news studio, a city street, fire, basketball, soccer, a map, a crowd",
+      "keywords": "text on screen,a protest,屏幕文字,抗议活动,an explosion,a news studio,a city street,fire,basketball,soccer,a map,a crowd,a speech,城市街道,police,running,a road,新闻演播室,人,flooding",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.3731
+        },
+        {
+          "label": "a protest",
+          "score": 0.3725
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3676
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3663
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3631
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3604
+        },
+        {
+          "label": "a city street",
+          "score": 0.3573
+        },
+        {
+          "label": "fire",
+          "score": 0.3573
+        },
+        {
+          "label": "basketball",
+          "score": 0.3546
+        },
+        {
+          "label": "soccer",
+          "score": 0.3544
+        },
+        {
+          "label": "a map",
+          "score": 0.3538
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3518
+        },
+        {
+          "label": "a speech",
+          "score": 0.3516
+        },
+        {
+          "label": "城市街道",
+          "score": 0.3484
+        },
+        {
+          "label": "police",
+          "score": 0.3451
+        },
+        {
+          "label": "running",
+          "score": 0.3437
+        },
+        {
+          "label": "a road",
+          "score": 0.3432
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3399
+        },
+        {
+          "label": "人",
+          "score": 0.3396
+        },
+        {
+          "label": "flooding",
+          "score": 0.3394
+        }
+      ]
+    },
     {
       "id": "MSNOW_20261214_000000_The_Weekend",
       "title": "MSNOW｜The Weekend",
@@ -187,99 +280,6 @@
         {
           "label": "旗帜",
           "score": 0.326
-        }
-      ]
-    },
-    {
-      "id": "FOXNEWSW_20261214_010000_Life_Liberty__Levin",
-      "title": "please check it out on youtube we appreciate and sincerely appreciate all of you at home for joining us this saturday and sunday print spending your night with us we've got a lot o…",
-      "source": "FOXNEWSW",
-      "date": "2026-12-14T00:00:00Z",
-      "image_url": "https://archive.org/services/img/FOXNEWSW_20261214_010000_Life_Liberty__Levin/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/FOXNEWSW_20261214_010000_Life_Liberty__Levin",
-      "description_zh": "画面候选标签：text on screen、an explosion、a protest、a news studio、抗议活动、新闻演播室、flooding、fire、烟雾、屏幕文字、a sports match、爆炸",
-      "description_en": "Visual candidate labels: text on screen, an explosion, a protest, a news studio, 抗议活动, 新闻演播室, flooding, fire, 烟雾, 屏幕文字, a sports match, 爆炸",
-      "keywords": "text on screen,an explosion,a protest,a news studio,抗议活动,新闻演播室,flooding,fire,烟雾,屏幕文字,a sports match,爆炸,a mountain,running,a forest,basketball,smoke,an animal,a train,a horse",
-      "visual_labels": [
-        {
-          "label": "text on screen",
-          "score": 0.4143
-        },
-        {
-          "label": "an explosion",
-          "score": 0.4055
-        },
-        {
-          "label": "a protest",
-          "score": 0.3999
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3965
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3939
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3821
-        },
-        {
-          "label": "flooding",
-          "score": 0.3803
-        },
-        {
-          "label": "fire",
-          "score": 0.3783
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3723
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3719
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3602
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3586
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3578
-        },
-        {
-          "label": "running",
-          "score": 0.3548
-        },
-        {
-          "label": "a forest",
-          "score": 0.3547
-        },
-        {
-          "label": "basketball",
-          "score": 0.3539
-        },
-        {
-          "label": "smoke",
-          "score": 0.3528
-        },
-        {
-          "label": "an animal",
-          "score": 0.3516
-        },
-        {
-          "label": "a train",
-          "score": 0.3512
-        },
-        {
-          "label": "a horse",
-          "score": 0.3489
         }
       ]
     }
