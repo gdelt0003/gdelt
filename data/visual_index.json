@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T22:32:19+00:00",
+  "generated_at": "2026-12-16T08:02:55+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "DW_20261214_060000_DW_News",
-      "title": "israel's daddy eyes and caught as expected to launch a formal inquiry into security failures that proceeded the october 7th terror attacks in 2023.",
-      "source": "DW",
-      "date": "2026-12-14T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20261214_060000_DW_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20261214_060000_DW_News",
-      "description_zh": "画面候选标签：text on screen、a protest、屏幕文字、抗议活动、an explosion、a news studio、a city street、fire、basketball、soccer、a map、a crowd",
-      "description_en": "Visual candidate labels: text on screen, a protest, 屏幕文字, 抗议活动, an explosion, a news studio, a city street, fire, basketball, soccer, a map, a crowd",
-      "keywords": "text on screen,a protest,屏幕文字,抗议活动,an explosion,a news studio,a city street,fire,basketball,soccer,a map,a crowd,a speech,城市街道,police,running,a road,新闻演播室,人,flooding",
+      "id": "RUSSIA24_20261216_033900_Pogoda_24",
+      "title": "on thursday, under the influence of a warm atmospheric front, light snowfalls will begin in the capital in the second half of the day, possibly with rain.",
+      "source": "RUSSIA24",
+      "date": "2026-12-16T00:00:00Z",
+      "image_url": "https://archive.org/services/img/RUSSIA24_20261216_033900_Pogoda_24/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/RUSSIA24_20261216_033900_Pogoda_24",
+      "description_zh": "画面候选标签：text on screen、新闻演播室、a news studio、a map、a speech、flooding、an explosion、屏幕文字、地图、a protest、a river、an airplane",
+      "description_en": "Visual candidate labels: text on screen, 新闻演播室, a news studio, a map, a speech, flooding, an explosion, 屏幕文字, 地图, a protest, a river, an airplane",
+      "keywords": "text on screen,新闻演播室,a news studio,a map,a speech,flooding,an explosion,屏幕文字,地图,a protest,a river,an airplane,抗议活动,演讲,a mountain,a forest,a road,police,fire,洪水",
       "visual_labels": [
         {
           "label": "text on screen",
-          "score": 0.3731
-        },
-        {
-          "label": "a protest",
-          "score": 0.3725
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3676
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3663
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3631
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3604
-        },
-        {
-          "label": "a city street",
-          "score": 0.3573
-        },
-        {
-          "label": "fire",
-          "score": 0.3573
-        },
-        {
-          "label": "basketball",
-          "score": 0.3546
-        },
-        {
-          "label": "soccer",
-          "score": 0.3544
-        },
-        {
-          "label": "a map",
-          "score": 0.3538
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3518
-        },
-        {
-          "label": "a speech",
-          "score": 0.3516
-        },
-        {
-          "label": "城市街道",
-          "score": 0.3484
-        },
-        {
-          "label": "police",
-          "score": 0.3451
-        },
-        {
-          "label": "running",
-          "score": 0.3437
-        },
-        {
-          "label": "a road",
-          "score": 0.3432
+          "score": 0.4236
         },
         {
           "label": "新闻演播室",
-          "score": 0.3399
-        },
-        {
-          "label": "人",
-          "score": 0.3396
-        },
-        {
-          "label": "flooding",
-          "score": 0.3394
-        }
-      ]
-    },
-    {
-      "id": "MSNOW_20261214_000000_The_Weekend",
-      "title": "MSNOW｜The Weekend",
-      "source": "MSNOW",
-      "date": "2026-12-14T00:00:00Z",
-      "image_url": "https://archive.org/services/img/MSNOW_20261214_000000_The_Weekend/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/MSNOW_20261214_000000_The_Weekend",
-      "description_zh": "画面候选标签：text on screen、flooding、屏幕文字、a news studio、fire、a flag、an explosion、烟雾、a building、地图、a river、旗帜",
-      "description_en": "Visual candidate labels: text on screen, flooding, 屏幕文字, a news studio, fire, a flag, an explosion, 烟雾, a building, 地图, a river, 旗帜",
-      "keywords": "text on screen,flooding,屏幕文字,a news studio,fire,a flag,an explosion,烟雾,a building,地图,a river,旗帜,a speech,a sports match,a protest,a beach,a map,洪水,an animal,running",
-      "visual_labels": [
-        {
-          "label": "text on screen",
-          "score": 0.402
-        },
-        {
-          "label": "flooding",
-          "score": 0.3743
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3686
+          "score": 0.4227
         },
         {
           "label": "a news studio",
-          "score": 0.3671
+          "score": 0.4192
         },
         {
-          "label": "fire",
-          "score": 0.3622
+          "label": "a map",
+          "score": 0.4166
         },
         {
-          "label": "a flag",
-          "score": 0.3465
+          "label": "a speech",
+          "score": 0.3967
+        },
+        {
+          "label": "flooding",
+          "score": 0.3932
         },
         {
           "label": "an explosion",
-          "score": 0.3448
+          "score": 0.3897
         },
         {
-          "label": "烟雾",
-          "score": 0.342
-        },
-        {
-          "label": "a building",
-          "score": 0.3415
+          "label": "屏幕文字",
+          "score": 0.3869
         },
         {
           "label": "地图",
-          "score": 0.3406
-        },
-        {
-          "label": "a river",
-          "score": 0.3399
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3352
-        },
-        {
-          "label": "a speech",
-          "score": 0.3328
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3312
+          "score": 0.3843
         },
         {
           "label": "a protest",
-          "score": 0.3309
+          "score": 0.3831
         },
         {
-          "label": "a beach",
-          "score": 0.3304
+          "label": "a river",
+          "score": 0.3777
         },
         {
-          "label": "a map",
-          "score": 0.3281
+          "label": "an airplane",
+          "score": 0.3696
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3632
+        },
+        {
+          "label": "演讲",
+          "score": 0.3606
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3591
+        },
+        {
+          "label": "a forest",
+          "score": 0.3564
+        },
+        {
+          "label": "a road",
+          "score": 0.3548
+        },
+        {
+          "label": "police",
+          "score": 0.3525
+        },
+        {
+          "label": "fire",
+          "score": 0.3505
         },
         {
           "label": "洪水",
-          "score": 0.3255
-        },
-        {
-          "label": "an animal",
-          "score": 0.3251
-        },
-        {
-          "label": "running",
-          "score": 0.324
+          "score": 0.3494
         }
       ]
     },
     {
-      "id": "KGO_20261214_010000_ABC7_Eyewitness_News_500PM",
-      "title": ">> i'm cornell bernard in the north bay, where emergency shelters are opening ahead of another freezing cold night.",
-      "source": "KGO",
-      "date": "2026-12-14T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KGO_20261214_010000_ABC7_Eyewitness_News_500PM/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KGO_20261214_010000_ABC7_Eyewitness_News_500PM",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、a sports match、a protest、text on screen、屏幕文字、fire、soccer、basketball、演讲、an explosion",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, a sports match, a protest, text on screen, 屏幕文字, fire, soccer, basketball, 演讲, an explosion",
-      "keywords": "a news studio,新闻演播室,a speech,a sports match,a protest,text on screen,屏幕文字,fire,soccer,basketball,演讲,an explosion,体育比赛,running,a building,抗议活动,a horse,a flag,a road,旗帜",
+      "id": "ALJAZ_20261216_020000",
+      "title": "the g 20 expose as a deep divisions on ukraine, us, the summit's final declaration makes no mention of the war.",
+      "source": "ALJAZ",
+      "date": "2026-12-16T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261216_020000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261216_020000",
+      "description_zh": "画面候选标签：flooding、an airplane、a mountain、an explosion、fire、a map、text on screen、a horse、smoke、a river、屏幕文字、a beach",
+      "description_en": "Visual candidate labels: flooding, an airplane, a mountain, an explosion, fire, a map, text on screen, a horse, smoke, a river, 屏幕文字, a beach",
+      "keywords": "flooding,an airplane,a mountain,an explosion,fire,a map,text on screen,a horse,smoke,a river,屏幕文字,a beach,a ship,running,a news studio,洪水,military,抗议活动,旗帜,a flag",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4143
+          "label": "flooding",
+          "score": 0.3755
         },
         {
-          "label": "新闻演播室",
-          "score": 0.3747
+          "label": "an airplane",
+          "score": 0.3738
         },
         {
-          "label": "a speech",
-          "score": 0.3649
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3586
-        },
-        {
-          "label": "a protest",
-          "score": 0.3581
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3498
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3493
-        },
-        {
-          "label": "fire",
-          "score": 0.3465
-        },
-        {
-          "label": "soccer",
-          "score": 0.3447
-        },
-        {
-          "label": "basketball",
-          "score": 0.3394
-        },
-        {
-          "label": "演讲",
-          "score": 0.339
+          "label": "a mountain",
+          "score": 0.3686
         },
         {
           "label": "an explosion",
-          "score": 0.3366
+          "score": 0.3678
         },
         {
-          "label": "体育比赛",
-          "score": 0.3365
+          "label": "fire",
+          "score": 0.3654
         },
         {
-          "label": "running",
-          "score": 0.3335
+          "label": "a map",
+          "score": 0.3587
         },
         {
-          "label": "a building",
-          "score": 0.3329
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3323
+          "label": "text on screen",
+          "score": 0.3572
         },
         {
           "label": "a horse",
-          "score": 0.3312
+          "score": 0.3554
         },
         {
-          "label": "a flag",
-          "score": 0.3308
+          "label": "smoke",
+          "score": 0.3536
         },
         {
-          "label": "a road",
-          "score": 0.3275
+          "label": "a river",
+          "score": 0.3533
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3511
+        },
+        {
+          "label": "a beach",
+          "score": 0.3486
+        },
+        {
+          "label": "a ship",
+          "score": 0.3473
+        },
+        {
+          "label": "running",
+          "score": 0.3471
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3469
+        },
+        {
+          "label": "洪水",
+          "score": 0.344
+        },
+        {
+          "label": "military",
+          "score": 0.3438
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3424
         },
         {
           "label": "旗帜",
-          "score": 0.326
+          "score": 0.3409
+        },
+        {
+          "label": "a flag",
+          "score": 0.3407
+        }
+      ]
+    },
+    {
+      "id": "N1HRV_20261216_040000",
+      "title": "N1HRV｜N1HRV电视节目",
+      "source": "N1HRV",
+      "date": "2026-12-16T00:00:00Z",
+      "image_url": "https://archive.org/services/img/N1HRV_20261216_040000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/N1HRV_20261216_040000",
+      "description_zh": "画面候选标签：a news studio、an explosion、text on screen、a road、a protest、a river、a mountain、a building、flooding、an animal、a flag、a map",
+      "description_en": "Visual candidate labels: a news studio, an explosion, text on screen, a road, a protest, a river, a mountain, a building, flooding, an animal, a flag, a map",
+      "keywords": "a news studio,an explosion,text on screen,a road,a protest,a river,a mountain,a building,flooding,an animal,a flag,a map,新闻演播室,a beach,police,a ship,an airplane,a horse,a sports match,屏幕文字",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4317
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3982
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3927
+        },
+        {
+          "label": "a road",
+          "score": 0.3666
+        },
+        {
+          "label": "a protest",
+          "score": 0.3641
+        },
+        {
+          "label": "a river",
+          "score": 0.3634
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3621
+        },
+        {
+          "label": "a building",
+          "score": 0.3616
+        },
+        {
+          "label": "flooding",
+          "score": 0.3613
+        },
+        {
+          "label": "an animal",
+          "score": 0.3609
+        },
+        {
+          "label": "a flag",
+          "score": 0.3609
+        },
+        {
+          "label": "a map",
+          "score": 0.3595
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3578
+        },
+        {
+          "label": "a beach",
+          "score": 0.3554
+        },
+        {
+          "label": "police",
+          "score": 0.3545
+        },
+        {
+          "label": "a ship",
+          "score": 0.3537
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3524
+        },
+        {
+          "label": "a horse",
+          "score": 0.3521
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3486
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3479
         }
       ]
     }
