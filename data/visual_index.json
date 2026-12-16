@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T08:02:55+00:00",
+  "generated_at": "2026-12-16T18:55:33+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "RUSSIA24_20261216_033900_Pogoda_24",
-      "title": "on thursday, under the influence of a warm atmospheric front, light snowfalls will begin in the capital in the second half of the day, possibly with rain.",
-      "source": "RUSSIA24",
+      "id": "FRANCE24_20261216_063000",
+      "title": "and after nearly 5 years of conflict between ukraine and russia, another war is unfolding with mistrust, caution, provocation, a hybrid war, computer hacking, drone attacks or over…",
+      "source": "FRANCE24",
       "date": "2026-12-16T00:00:00Z",
-      "image_url": "https://archive.org/services/img/RUSSIA24_20261216_033900_Pogoda_24/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/RUSSIA24_20261216_033900_Pogoda_24",
-      "description_zh": "画面候选标签：text on screen、新闻演播室、a news studio、a map、a speech、flooding、an explosion、屏幕文字、地图、a protest、a river、an airplane",
-      "description_en": "Visual candidate labels: text on screen, 新闻演播室, a news studio, a map, a speech, flooding, an explosion, 屏幕文字, 地图, a protest, a river, an airplane",
-      "keywords": "text on screen,新闻演播室,a news studio,a map,a speech,flooding,an explosion,屏幕文字,地图,a protest,a river,an airplane,抗议活动,演讲,a mountain,a forest,a road,police,fire,洪水",
+      "image_url": "https://archive.org/services/img/FRANCE24_20261216_063000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/FRANCE24_20261216_063000",
+      "description_zh": "画面候选标签：a news studio、a flag、text on screen、an airplane、a building、a speech、新闻演播室、a road、a protest、police、a ship、旗帜",
+      "description_en": "Visual candidate labels: a news studio, a flag, text on screen, an airplane, a building, a speech, 新闻演播室, a road, a protest, police, a ship, 旗帜",
+      "keywords": "a news studio,a flag,text on screen,an airplane,a building,a speech,新闻演播室,a road,a protest,police,a ship,旗帜,a map,a sports match,basketball,a river,a city street,抗议活动,a train,屏幕文字",
       "visual_labels": [
         {
-          "label": "text on screen",
-          "score": 0.4236
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4227
-        },
-        {
           "label": "a news studio",
-          "score": 0.4192
-        },
-        {
-          "label": "a map",
-          "score": 0.4166
-        },
-        {
-          "label": "a speech",
-          "score": 0.3967
-        },
-        {
-          "label": "flooding",
-          "score": 0.3932
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3897
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3869
-        },
-        {
-          "label": "地图",
-          "score": 0.3843
-        },
-        {
-          "label": "a protest",
-          "score": 0.3831
-        },
-        {
-          "label": "a river",
-          "score": 0.3777
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3696
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3632
-        },
-        {
-          "label": "演讲",
-          "score": 0.3606
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3591
-        },
-        {
-          "label": "a forest",
-          "score": 0.3564
-        },
-        {
-          "label": "a road",
-          "score": 0.3548
-        },
-        {
-          "label": "police",
-          "score": 0.3525
-        },
-        {
-          "label": "fire",
-          "score": 0.3505
-        },
-        {
-          "label": "洪水",
-          "score": 0.3494
-        }
-      ]
-    },
-    {
-      "id": "ALJAZ_20261216_020000",
-      "title": "the g 20 expose as a deep divisions on ukraine, us, the summit's final declaration makes no mention of the war.",
-      "source": "ALJAZ",
-      "date": "2026-12-16T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261216_020000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261216_020000",
-      "description_zh": "画面候选标签：flooding、an airplane、a mountain、an explosion、fire、a map、text on screen、a horse、smoke、a river、屏幕文字、a beach",
-      "description_en": "Visual candidate labels: flooding, an airplane, a mountain, an explosion, fire, a map, text on screen, a horse, smoke, a river, 屏幕文字, a beach",
-      "keywords": "flooding,an airplane,a mountain,an explosion,fire,a map,text on screen,a horse,smoke,a river,屏幕文字,a beach,a ship,running,a news studio,洪水,military,抗议活动,旗帜,a flag",
-      "visual_labels": [
-        {
-          "label": "flooding",
-          "score": 0.3755
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3738
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3686
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3678
-        },
-        {
-          "label": "fire",
-          "score": 0.3654
-        },
-        {
-          "label": "a map",
-          "score": 0.3587
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3572
-        },
-        {
-          "label": "a horse",
-          "score": 0.3554
-        },
-        {
-          "label": "smoke",
-          "score": 0.3536
-        },
-        {
-          "label": "a river",
-          "score": 0.3533
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3511
-        },
-        {
-          "label": "a beach",
-          "score": 0.3486
-        },
-        {
-          "label": "a ship",
-          "score": 0.3473
-        },
-        {
-          "label": "running",
-          "score": 0.3471
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3469
-        },
-        {
-          "label": "洪水",
-          "score": 0.344
-        },
-        {
-          "label": "military",
-          "score": 0.3438
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3424
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3409
+          "score": 0.444
         },
         {
           "label": "a flag",
-          "score": 0.3407
-        }
-      ]
-    },
-    {
-      "id": "N1HRV_20261216_040000",
-      "title": "N1HRV｜N1HRV电视节目",
-      "source": "N1HRV",
-      "date": "2026-12-16T00:00:00Z",
-      "image_url": "https://archive.org/services/img/N1HRV_20261216_040000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/N1HRV_20261216_040000",
-      "description_zh": "画面候选标签：a news studio、an explosion、text on screen、a road、a protest、a river、a mountain、a building、flooding、an animal、a flag、a map",
-      "description_en": "Visual candidate labels: a news studio, an explosion, text on screen, a road, a protest, a river, a mountain, a building, flooding, an animal, a flag, a map",
-      "keywords": "a news studio,an explosion,text on screen,a road,a protest,a river,a mountain,a building,flooding,an animal,a flag,a map,新闻演播室,a beach,police,a ship,an airplane,a horse,a sports match,屏幕文字",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4317
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3982
+          "score": 0.3983
         },
         {
           "label": "text on screen",
-          "score": 0.3927
+          "score": 0.3978
         },
         {
-          "label": "a road",
-          "score": 0.3666
-        },
-        {
-          "label": "a protest",
-          "score": 0.3641
-        },
-        {
-          "label": "a river",
-          "score": 0.3634
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3621
+          "label": "an airplane",
+          "score": 0.3896
         },
         {
           "label": "a building",
-          "score": 0.3616
+          "score": 0.3891
         },
         {
-          "label": "flooding",
-          "score": 0.3613
-        },
-        {
-          "label": "an animal",
-          "score": 0.3609
-        },
-        {
-          "label": "a flag",
-          "score": 0.3609
-        },
-        {
-          "label": "a map",
-          "score": 0.3595
+          "label": "a speech",
+          "score": 0.3862
         },
         {
           "label": "新闻演播室",
-          "score": 0.3578
+          "score": 0.3844
         },
         {
-          "label": "a beach",
-          "score": 0.3554
+          "label": "a road",
+          "score": 0.3811
+        },
+        {
+          "label": "a protest",
+          "score": 0.3801
         },
         {
           "label": "police",
-          "score": 0.3545
+          "score": 0.3785
         },
         {
           "label": "a ship",
-          "score": 0.3537
+          "score": 0.3766
         },
         {
-          "label": "an airplane",
-          "score": 0.3524
+          "label": "旗帜",
+          "score": 0.3726
         },
         {
-          "label": "a horse",
-          "score": 0.3521
+          "label": "a map",
+          "score": 0.3723
         },
         {
           "label": "a sports match",
-          "score": 0.3486
+          "score": 0.3719
+        },
+        {
+          "label": "basketball",
+          "score": 0.3679
+        },
+        {
+          "label": "a river",
+          "score": 0.3652
+        },
+        {
+          "label": "a city street",
+          "score": 0.3649
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.364
+        },
+        {
+          "label": "a train",
+          "score": 0.364
         },
         {
           "label": "屏幕文字",
-          "score": 0.3479
+          "score": 0.3637
+        }
+      ]
+    },
+    {
+      "id": "FRANCE24_20261216_050000",
+      "title": "while donald trump expressed doubts about the goodwill of volodymyr zelensky, russian missiles afd, the far-right party, the were falling on kyiv that tuesday evening.",
+      "source": "FRANCE24",
+      "date": "2026-12-16T00:00:00Z",
+      "image_url": "https://archive.org/services/img/FRANCE24_20261216_050000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/FRANCE24_20261216_050000",
+      "description_zh": "画面候选标签：a news studio、a flag、text on screen、police、flooding、新闻演播室、a building、a ship、a protest、a road、a speech、an airplane",
+      "description_en": "Visual candidate labels: a news studio, a flag, text on screen, police, flooding, 新闻演播室, a building, a ship, a protest, a road, a speech, an airplane",
+      "keywords": "a news studio,a flag,text on screen,police,flooding,新闻演播室,a building,a ship,a protest,a road,a speech,an airplane,basketball,旗帜,抗议活动,running,a map,a river,a sports match,a city street",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4401
+        },
+        {
+          "label": "a flag",
+          "score": 0.4114
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3999
+        },
+        {
+          "label": "police",
+          "score": 0.3959
+        },
+        {
+          "label": "flooding",
+          "score": 0.395
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.389
+        },
+        {
+          "label": "a building",
+          "score": 0.3888
+        },
+        {
+          "label": "a ship",
+          "score": 0.3837
+        },
+        {
+          "label": "a protest",
+          "score": 0.3793
+        },
+        {
+          "label": "a road",
+          "score": 0.3773
+        },
+        {
+          "label": "a speech",
+          "score": 0.3771
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3768
+        },
+        {
+          "label": "basketball",
+          "score": 0.3765
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3757
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3727
+        },
+        {
+          "label": "running",
+          "score": 0.3719
+        },
+        {
+          "label": "a map",
+          "score": 0.3711
+        },
+        {
+          "label": "a river",
+          "score": 0.371
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3697
+        },
+        {
+          "label": "a city street",
+          "score": 0.3691
+        }
+      ]
+    },
+    {
+      "id": "TVPINFO_20261216_054200_Info_Poranek",
+      "title": "the trump administration seems to be doing everything to restore russia to the forefront, and it is succeeding, but europe does not necessarily support it, and i think this summit…",
+      "source": "TVPINFO",
+      "date": "2026-12-16T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TVPINFO_20261216_054200_Info_Poranek/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TVPINFO_20261216_054200_Info_Poranek",
+      "description_zh": "画面候选标签：a news studio、a protest、新闻演播室、an explosion、text on screen、police、a speech、抗议活动、a flag、屏幕文字、flooding、a building",
+      "description_en": "Visual candidate labels: a news studio, a protest, 新闻演播室, an explosion, text on screen, police, a speech, 抗议活动, a flag, 屏幕文字, flooding, a building",
+      "keywords": "a news studio,a protest,新闻演播室,an explosion,text on screen,police,a speech,抗议活动,a flag,屏幕文字,flooding,a building,a river,a map,a road,a crowd,fire,演讲,smoke,running",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4296
+        },
+        {
+          "label": "a protest",
+          "score": 0.4168
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.4006
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3936
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3871
+        },
+        {
+          "label": "police",
+          "score": 0.3784
+        },
+        {
+          "label": "a speech",
+          "score": 0.3758
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3708
+        },
+        {
+          "label": "a flag",
+          "score": 0.3656
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3645
+        },
+        {
+          "label": "flooding",
+          "score": 0.3592
+        },
+        {
+          "label": "a building",
+          "score": 0.3588
+        },
+        {
+          "label": "a river",
+          "score": 0.358
+        },
+        {
+          "label": "a map",
+          "score": 0.3529
+        },
+        {
+          "label": "a road",
+          "score": 0.3528
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3518
+        },
+        {
+          "label": "fire",
+          "score": 0.3518
+        },
+        {
+          "label": "演讲",
+          "score": 0.3515
+        },
+        {
+          "label": "smoke",
+          "score": 0.3511
+        },
+        {
+          "label": "running",
+          "score": 0.3505
         }
       ]
     }
