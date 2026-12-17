@@ -1,285 +1,99 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T18:55:33+00:00",
+  "generated_at": "2026-12-17T00:55:45+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 3,
+  "records": 1,
   "items": [
     {
-      "id": "FRANCE24_20261216_063000",
-      "title": "and after nearly 5 years of conflict between ukraine and russia, another war is unfolding with mistrust, caution, provocation, a hybrid war, computer hacking, drone attacks or over…",
-      "source": "FRANCE24",
-      "date": "2026-12-16T00:00:00Z",
-      "image_url": "https://archive.org/services/img/FRANCE24_20261216_063000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/FRANCE24_20261216_063000",
-      "description_zh": "画面候选标签：a news studio、a flag、text on screen、an airplane、a building、a speech、新闻演播室、a road、a protest、police、a ship、旗帜",
-      "description_en": "Visual candidate labels: a news studio, a flag, text on screen, an airplane, a building, a speech, 新闻演播室, a road, a protest, police, a ship, 旗帜",
-      "keywords": "a news studio,a flag,text on screen,an airplane,a building,a speech,新闻演播室,a road,a protest,police,a ship,旗帜,a map,a sports match,basketball,a river,a city street,抗议活动,a train,屏幕文字",
+      "id": "DW_20261217_000000_DW_News",
+      "title": "indian companies will get improved access to the market and return the deal took nearly 2 decades to negotiate ukraine and rochelle have released hundreds of war prisoners in the 2…",
+      "source": "DW",
+      "date": "2026-12-17T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DW_20261217_000000_DW_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20261217_000000_DW_News",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、text on screen、演讲、屏幕文字、basketball、a flag、fire、a sports match、抗议活动、爆炸",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, text on screen, 演讲, 屏幕文字, basketball, a flag, fire, a sports match, 抗议活动, 爆炸",
+      "keywords": "a news studio,新闻演播室,a speech,text on screen,演讲,屏幕文字,basketball,a flag,fire,a sports match,抗议活动,爆炸,a protest,soccer,an explosion,a road,smoke,a map,a building,police",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.444
-        },
-        {
-          "label": "a flag",
-          "score": 0.3983
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3978
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3896
-        },
-        {
-          "label": "a building",
-          "score": 0.3891
-        },
-        {
-          "label": "a speech",
-          "score": 0.3862
+          "score": 0.4082
         },
         {
           "label": "新闻演播室",
-          "score": 0.3844
-        },
-        {
-          "label": "a road",
-          "score": 0.3811
-        },
-        {
-          "label": "a protest",
-          "score": 0.3801
-        },
-        {
-          "label": "police",
-          "score": 0.3785
-        },
-        {
-          "label": "a ship",
-          "score": 0.3766
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3726
-        },
-        {
-          "label": "a map",
-          "score": 0.3723
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3719
-        },
-        {
-          "label": "basketball",
-          "score": 0.3679
-        },
-        {
-          "label": "a river",
-          "score": 0.3652
-        },
-        {
-          "label": "a city street",
-          "score": 0.3649
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.364
-        },
-        {
-          "label": "a train",
-          "score": 0.364
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3637
-        }
-      ]
-    },
-    {
-      "id": "FRANCE24_20261216_050000",
-      "title": "while donald trump expressed doubts about the goodwill of volodymyr zelensky, russian missiles afd, the far-right party, the were falling on kyiv that tuesday evening.",
-      "source": "FRANCE24",
-      "date": "2026-12-16T00:00:00Z",
-      "image_url": "https://archive.org/services/img/FRANCE24_20261216_050000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/FRANCE24_20261216_050000",
-      "description_zh": "画面候选标签：a news studio、a flag、text on screen、police、flooding、新闻演播室、a building、a ship、a protest、a road、a speech、an airplane",
-      "description_en": "Visual candidate labels: a news studio, a flag, text on screen, police, flooding, 新闻演播室, a building, a ship, a protest, a road, a speech, an airplane",
-      "keywords": "a news studio,a flag,text on screen,police,flooding,新闻演播室,a building,a ship,a protest,a road,a speech,an airplane,basketball,旗帜,抗议活动,running,a map,a river,a sports match,a city street",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4401
-        },
-        {
-          "label": "a flag",
-          "score": 0.4114
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3999
-        },
-        {
-          "label": "police",
-          "score": 0.3959
-        },
-        {
-          "label": "flooding",
-          "score": 0.395
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.389
-        },
-        {
-          "label": "a building",
-          "score": 0.3888
-        },
-        {
-          "label": "a ship",
-          "score": 0.3837
-        },
-        {
-          "label": "a protest",
-          "score": 0.3793
-        },
-        {
-          "label": "a road",
-          "score": 0.3773
+          "score": 0.3963
         },
         {
           "label": "a speech",
-          "score": 0.3771
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3768
-        },
-        {
-          "label": "basketball",
-          "score": 0.3765
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3757
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3727
-        },
-        {
-          "label": "running",
-          "score": 0.3719
-        },
-        {
-          "label": "a map",
-          "score": 0.3711
-        },
-        {
-          "label": "a river",
-          "score": 0.371
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3697
-        },
-        {
-          "label": "a city street",
-          "score": 0.3691
-        }
-      ]
-    },
-    {
-      "id": "TVPINFO_20261216_054200_Info_Poranek",
-      "title": "the trump administration seems to be doing everything to restore russia to the forefront, and it is succeeding, but europe does not necessarily support it, and i think this summit…",
-      "source": "TVPINFO",
-      "date": "2026-12-16T00:00:00Z",
-      "image_url": "https://archive.org/services/img/TVPINFO_20261216_054200_Info_Poranek/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/TVPINFO_20261216_054200_Info_Poranek",
-      "description_zh": "画面候选标签：a news studio、a protest、新闻演播室、an explosion、text on screen、police、a speech、抗议活动、a flag、屏幕文字、flooding、a building",
-      "description_en": "Visual candidate labels: a news studio, a protest, 新闻演播室, an explosion, text on screen, police, a speech, 抗议活动, a flag, 屏幕文字, flooding, a building",
-      "keywords": "a news studio,a protest,新闻演播室,an explosion,text on screen,police,a speech,抗议活动,a flag,屏幕文字,flooding,a building,a river,a map,a road,a crowd,fire,演讲,smoke,running",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4296
-        },
-        {
-          "label": "a protest",
-          "score": 0.4168
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4006
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3936
+          "score": 0.3943
         },
         {
           "label": "text on screen",
-          "score": 0.3871
-        },
-        {
-          "label": "police",
-          "score": 0.3784
-        },
-        {
-          "label": "a speech",
-          "score": 0.3758
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3708
-        },
-        {
-          "label": "a flag",
-          "score": 0.3656
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3645
-        },
-        {
-          "label": "flooding",
-          "score": 0.3592
-        },
-        {
-          "label": "a building",
-          "score": 0.3588
-        },
-        {
-          "label": "a river",
-          "score": 0.358
-        },
-        {
-          "label": "a map",
-          "score": 0.3529
-        },
-        {
-          "label": "a road",
-          "score": 0.3528
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3518
-        },
-        {
-          "label": "fire",
-          "score": 0.3518
+          "score": 0.3923
         },
         {
           "label": "演讲",
-          "score": 0.3515
+          "score": 0.3707
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3705
+        },
+        {
+          "label": "basketball",
+          "score": 0.3692
+        },
+        {
+          "label": "a flag",
+          "score": 0.365
+        },
+        {
+          "label": "fire",
+          "score": 0.3634
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3631
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3611
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3608
+        },
+        {
+          "label": "a protest",
+          "score": 0.3595
+        },
+        {
+          "label": "soccer",
+          "score": 0.3553
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3552
+        },
+        {
+          "label": "a road",
+          "score": 0.3534
         },
         {
           "label": "smoke",
-          "score": 0.3511
+          "score": 0.3508
         },
         {
-          "label": "running",
-          "score": 0.3505
+          "label": "a map",
+          "score": 0.3455
+        },
+        {
+          "label": "a building",
+          "score": 0.3398
+        },
+        {
+          "label": "police",
+          "score": 0.3385
         }
       ]
     }
