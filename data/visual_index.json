@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T07:15:29+00:00",
+  "generated_at": "2026-12-17T19:43:58+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
@@ -191,95 +191,95 @@
       ]
     },
     {
-      "id": "PAKISTANTV_20261217_020000",
-      "title": "deputy prime minister senator mohammad is said to of participate of in the r4 and e4 ministerial meetings in berlin focusing on the evolving situation in the middle east and ways t…",
-      "source": "PAKISTANTV",
+      "id": "CL24_20261217_010000",
+      "title": "this has as a consequence, as you anticipated, the presence of several metals, seven specifically, which this latest study from lo barnechea shows in the waters of the mapocho rive…",
+      "source": "CL24",
       "date": "2026-12-17T00:00:00Z",
-      "image_url": "https://archive.org/services/img/PAKISTANTV_20261217_020000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/PAKISTANTV_20261217_020000",
-      "description_zh": "画面候选标签：a news studio、an explosion、a map、a sports match、soccer、text on screen、a ship、新闻演播室、a forest、an airplane、a train、a flag",
-      "description_en": "Visual candidate labels: a news studio, an explosion, a map, a sports match, soccer, text on screen, a ship, 新闻演播室, a forest, an airplane, a train, a flag",
-      "keywords": "a news studio,an explosion,a map,a sports match,soccer,text on screen,a ship,新闻演播室,a forest,an airplane,a train,a flag,an animal,basketball,military,police,running,a building,a river,a protest",
+      "image_url": "https://archive.org/services/img/CL24_20261217_010000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CL24_20261217_010000",
+      "description_zh": "画面候选标签：新闻演播室、a news studio、text on screen、police、an explosion、a protest、soccer、fire、a speech、屏幕文字、抗议活动、a river",
+      "description_en": "Visual candidate labels: 新闻演播室, a news studio, text on screen, police, an explosion, a protest, soccer, fire, a speech, 屏幕文字, 抗议活动, a river",
+      "keywords": "新闻演播室,a news studio,text on screen,police,an explosion,a protest,soccer,fire,a speech,屏幕文字,抗议活动,a river,basketball,a building,smoke,a road,a flag,flooding,a sports match,running",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4129
+          "label": "新闻演播室",
+          "score": 0.4092
         },
         {
-          "label": "an explosion",
+          "label": "a news studio",
           "score": 0.409
         },
         {
-          "label": "a map",
-          "score": 0.3935
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3934
-        },
-        {
-          "label": "soccer",
-          "score": 0.3895
-        },
-        {
           "label": "text on screen",
-          "score": 0.3891
-        },
-        {
-          "label": "a ship",
-          "score": 0.3848
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3807
-        },
-        {
-          "label": "a forest",
-          "score": 0.369
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3676
-        },
-        {
-          "label": "a train",
-          "score": 0.3673
-        },
-        {
-          "label": "a flag",
-          "score": 0.3659
-        },
-        {
-          "label": "an animal",
-          "score": 0.3645
-        },
-        {
-          "label": "basketball",
-          "score": 0.3633
-        },
-        {
-          "label": "military",
-          "score": 0.363
+          "score": 0.3833
         },
         {
           "label": "police",
-          "score": 0.3616
+          "score": 0.3718
         },
         {
-          "label": "running",
-          "score": 0.3604
-        },
-        {
-          "label": "a building",
-          "score": 0.3597
-        },
-        {
-          "label": "a river",
-          "score": 0.3587
+          "label": "an explosion",
+          "score": 0.3691
         },
         {
           "label": "a protest",
-          "score": 0.3575
+          "score": 0.3613
+        },
+        {
+          "label": "soccer",
+          "score": 0.3555
+        },
+        {
+          "label": "fire",
+          "score": 0.3537
+        },
+        {
+          "label": "a speech",
+          "score": 0.351
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3503
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.35
+        },
+        {
+          "label": "a river",
+          "score": 0.3496
+        },
+        {
+          "label": "basketball",
+          "score": 0.343
+        },
+        {
+          "label": "a building",
+          "score": 0.3429
+        },
+        {
+          "label": "smoke",
+          "score": 0.3422
+        },
+        {
+          "label": "a road",
+          "score": 0.3419
+        },
+        {
+          "label": "a flag",
+          "score": 0.3415
+        },
+        {
+          "label": "flooding",
+          "score": 0.3406
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3392
+        },
+        {
+          "label": "running",
+          "score": 0.338
         }
       ]
     }
