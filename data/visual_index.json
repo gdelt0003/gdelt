@@ -1,99 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T00:55:45+00:00",
+  "generated_at": "2026-12-17T07:15:29+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 1,
+  "records": 3,
   "items": [
     {
-      "id": "DW_20261217_000000_DW_News",
-      "title": "indian companies will get improved access to the market and return the deal took nearly 2 decades to negotiate ukraine and rochelle have released hundreds of war prisoners in the 2…",
-      "source": "DW",
+      "id": "CNNW_20261217_000000_Erin_Burnett_OutFront",
+      "title": "supreme court agreeing to wade into the years long legal fight between president trump and magazine columnist e.",
+      "source": "CNNW",
       "date": "2026-12-17T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20261217_000000_DW_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20261217_000000_DW_News",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、text on screen、演讲、屏幕文字、basketball、a flag、fire、a sports match、抗议活动、爆炸",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, text on screen, 演讲, 屏幕文字, basketball, a flag, fire, a sports match, 抗议活动, 爆炸",
-      "keywords": "a news studio,新闻演播室,a speech,text on screen,演讲,屏幕文字,basketball,a flag,fire,a sports match,抗议活动,爆炸,a protest,soccer,an explosion,a road,smoke,a map,a building,police",
+      "image_url": "https://archive.org/services/img/CNNW_20261217_000000_Erin_Burnett_OutFront/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CNNW_20261217_000000_Erin_Burnett_OutFront",
+      "description_zh": "画面候选标签：a news studio、a protest、text on screen、新闻演播室、a mountain、flooding、抗议活动、an explosion、屏幕文字、a city street、a crowd、basketball",
+      "description_en": "Visual candidate labels: a news studio, a protest, text on screen, 新闻演播室, a mountain, flooding, 抗议活动, an explosion, 屏幕文字, a city street, a crowd, basketball",
+      "keywords": "a news studio,a protest,text on screen,新闻演播室,a mountain,flooding,抗议活动,an explosion,屏幕文字,a city street,a crowd,basketball,a speech,a building,a river,military,演讲,a sports match,a map,running",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4082
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3963
-        },
-        {
-          "label": "a speech",
-          "score": 0.3943
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3923
-        },
-        {
-          "label": "演讲",
-          "score": 0.3707
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3705
-        },
-        {
-          "label": "basketball",
-          "score": 0.3692
-        },
-        {
-          "label": "a flag",
-          "score": 0.365
-        },
-        {
-          "label": "fire",
-          "score": 0.3634
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3631
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3611
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3608
+          "score": 0.4045
         },
         {
           "label": "a protest",
-          "score": 0.3595
+          "score": 0.3772
         },
         {
-          "label": "soccer",
-          "score": 0.3553
+          "label": "text on screen",
+          "score": 0.3642
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3637
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3588
+        },
+        {
+          "label": "flooding",
+          "score": 0.357
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3555
         },
         {
           "label": "an explosion",
-          "score": 0.3552
+          "score": 0.3509
         },
         {
-          "label": "a road",
-          "score": 0.3534
+          "label": "屏幕文字",
+          "score": 0.3465
         },
         {
-          "label": "smoke",
-          "score": 0.3508
+          "label": "a city street",
+          "score": 0.3439
         },
         {
-          "label": "a map",
-          "score": 0.3455
+          "label": "a crowd",
+          "score": 0.3413
+        },
+        {
+          "label": "basketball",
+          "score": 0.3386
+        },
+        {
+          "label": "a speech",
+          "score": 0.338
         },
         {
           "label": "a building",
-          "score": 0.3398
+          "score": 0.3357
+        },
+        {
+          "label": "a river",
+          "score": 0.3333
+        },
+        {
+          "label": "military",
+          "score": 0.3308
+        },
+        {
+          "label": "演讲",
+          "score": 0.3294
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3285
+        },
+        {
+          "label": "a map",
+          "score": 0.3279
+        },
+        {
+          "label": "running",
+          "score": 0.3255
+        }
+      ]
+    },
+    {
+      "id": "CSPAN3_20261217_010000_Interview_With_Retiring_Rep._Chip_Roy_R-TX_on_Career_in_Congress",
+      "title": "navy band will host its annual holiday concert at constitution hall featuring the navy band, doors, the cruisers, and country current.",
+      "source": "CSPAN3",
+      "date": "2026-12-17T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261217_010000_Interview_With_Retiring_Rep._Chip_Roy_R-TX_on_Career_in_Congress/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261217_010000_Interview_With_Retiring_Rep._Chip_Roy_R-TX_on_Career_in_Congress",
+      "description_zh": "画面候选标签：a news studio、text on screen、a speech、a map、a beach、a flag、military、新闻演播室、an explosion、a ship、a sports match、a protest",
+      "description_en": "Visual candidate labels: a news studio, text on screen, a speech, a map, a beach, a flag, military, 新闻演播室, an explosion, a ship, a sports match, a protest",
+      "keywords": "a news studio,text on screen,a speech,a map,a beach,a flag,military,新闻演播室,an explosion,a ship,a sports match,a protest,a river,a crowd,basketball,屏幕文字,a road,a building,police,a mountain",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.415
+        },
+        {
+          "label": "text on screen",
+          "score": 0.4014
+        },
+        {
+          "label": "a speech",
+          "score": 0.4003
+        },
+        {
+          "label": "a map",
+          "score": 0.3986
+        },
+        {
+          "label": "a beach",
+          "score": 0.3966
+        },
+        {
+          "label": "a flag",
+          "score": 0.3958
+        },
+        {
+          "label": "military",
+          "score": 0.3894
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3798
+        },
+        {
+          "label": "an explosion",
+          "score": 0.379
+        },
+        {
+          "label": "a ship",
+          "score": 0.3789
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3662
+        },
+        {
+          "label": "a protest",
+          "score": 0.3635
+        },
+        {
+          "label": "a river",
+          "score": 0.3592
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3581
+        },
+        {
+          "label": "basketball",
+          "score": 0.3573
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.356
+        },
+        {
+          "label": "a road",
+          "score": 0.3557
+        },
+        {
+          "label": "a building",
+          "score": 0.3542
         },
         {
           "label": "police",
-          "score": 0.3385
+          "score": 0.354
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3519
+        }
+      ]
+    },
+    {
+      "id": "PAKISTANTV_20261217_020000",
+      "title": "deputy prime minister senator mohammad is said to of participate of in the r4 and e4 ministerial meetings in berlin focusing on the evolving situation in the middle east and ways t…",
+      "source": "PAKISTANTV",
+      "date": "2026-12-17T00:00:00Z",
+      "image_url": "https://archive.org/services/img/PAKISTANTV_20261217_020000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/PAKISTANTV_20261217_020000",
+      "description_zh": "画面候选标签：a news studio、an explosion、a map、a sports match、soccer、text on screen、a ship、新闻演播室、a forest、an airplane、a train、a flag",
+      "description_en": "Visual candidate labels: a news studio, an explosion, a map, a sports match, soccer, text on screen, a ship, 新闻演播室, a forest, an airplane, a train, a flag",
+      "keywords": "a news studio,an explosion,a map,a sports match,soccer,text on screen,a ship,新闻演播室,a forest,an airplane,a train,a flag,an animal,basketball,military,police,running,a building,a river,a protest",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4129
+        },
+        {
+          "label": "an explosion",
+          "score": 0.409
+        },
+        {
+          "label": "a map",
+          "score": 0.3935
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3934
+        },
+        {
+          "label": "soccer",
+          "score": 0.3895
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3891
+        },
+        {
+          "label": "a ship",
+          "score": 0.3848
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3807
+        },
+        {
+          "label": "a forest",
+          "score": 0.369
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3676
+        },
+        {
+          "label": "a train",
+          "score": 0.3673
+        },
+        {
+          "label": "a flag",
+          "score": 0.3659
+        },
+        {
+          "label": "an animal",
+          "score": 0.3645
+        },
+        {
+          "label": "basketball",
+          "score": 0.3633
+        },
+        {
+          "label": "military",
+          "score": 0.363
+        },
+        {
+          "label": "police",
+          "score": 0.3616
+        },
+        {
+          "label": "running",
+          "score": 0.3604
+        },
+        {
+          "label": "a building",
+          "score": 0.3597
+        },
+        {
+          "label": "a river",
+          "score": 0.3587
+        },
+        {
+          "label": "a protest",
+          "score": 0.3575
         }
       ]
     }
