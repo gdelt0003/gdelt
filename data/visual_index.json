@@ -1,192 +1,99 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T05:16:40+00:00",
+  "generated_at": "2026-12-18T11:23:21+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "CNNW_20261218_000000_Erin_Burnett_OutFront",
-      "title": "an unprecedented rebuke of president trump and now his attorney general vowing to fight the epstein bill that is now law.",
-      "source": "CNNW",
+      "id": "CBCNEWS_20261218_060000_Live_The_National",
+      "title": "howard lutnick testified in his role in the nvidia chip scandal.",
+      "source": "CBCNEWS",
       "date": "2026-12-18T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CNNW_20261218_000000_Erin_Burnett_OutFront/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CNNW_20261218_000000_Erin_Burnett_OutFront",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、a protest、an explosion、a speech、flooding、military、police、抗议活动、a river、屏幕文字",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, a protest, an explosion, a speech, flooding, military, police, 抗议活动, a river, 屏幕文字",
-      "keywords": "a news studio,新闻演播室,text on screen,a protest,an explosion,a speech,flooding,military,police,抗议活动,a river,屏幕文字,a crowd,a building,a sports match,a ship,a map,smoke,a horse,a mountain",
+      "image_url": "https://archive.org/services/img/CBCNEWS_20261218_060000_Live_The_National/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CBCNEWS_20261218_060000_Live_The_National",
+      "description_zh": "画面候选标签：a news studio、text on screen、新闻演播室、屏幕文字、a building、a crowd、an explosion、fire、a protest、抗议活动、a map、smoke",
+      "description_en": "Visual candidate labels: a news studio, text on screen, 新闻演播室, 屏幕文字, a building, a crowd, an explosion, fire, a protest, 抗议活动, a map, smoke",
+      "keywords": "a news studio,text on screen,新闻演播室,屏幕文字,a building,a crowd,an explosion,fire,a protest,抗议活动,a map,smoke,the countryside,a city street,a speech,a forest,a road,a sports match,a river,flooding",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4611
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4099
+          "score": 0.4242
         },
         {
           "label": "text on screen",
-          "score": 0.4077
+          "score": 0.4154
         },
         {
-          "label": "a protest",
-          "score": 0.3957
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3865
-        },
-        {
-          "label": "a speech",
-          "score": 0.3771
-        },
-        {
-          "label": "flooding",
-          "score": 0.3727
-        },
-        {
-          "label": "military",
-          "score": 0.3727
-        },
-        {
-          "label": "police",
-          "score": 0.3697
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3689
-        },
-        {
-          "label": "a river",
-          "score": 0.3652
+          "label": "新闻演播室",
+          "score": 0.3929
         },
         {
           "label": "屏幕文字",
-          "score": 0.3602
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3596
+          "score": 0.3712
         },
         {
           "label": "a building",
-          "score": 0.3594
+          "score": 0.3612
         },
         {
-          "label": "a sports match",
-          "score": 0.3565
-        },
-        {
-          "label": "a ship",
-          "score": 0.3561
-        },
-        {
-          "label": "a map",
-          "score": 0.3555
-        },
-        {
-          "label": "smoke",
-          "score": 0.3537
-        },
-        {
-          "label": "a horse",
-          "score": 0.3527
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3512
-        }
-      ]
-    },
-    {
-      "id": "CSPAN3_20261218_022000_Representatives_Speak_to_Reporters_Amid_House_Override_of_Trumps_Epstein...",
-      "title": ">> do you think that the president has learn it would lessons of november midterm elections?",
-      "source": "CSPAN3",
-      "date": "2026-12-18T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN3_20261218_022000_Representatives_Speak_to_Reporters_Amid_House_Override_of_Trumps_Epstein.../full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN3_20261218_022000_Representatives_Speak_to_Reporters_Amid_House_Override_of_Trumps_Epstein...",
-      "description_zh": "画面候选标签：a protest、a news studio、an explosion、text on screen、police、抗议活动、a flag、military、a crowd、a building、an airplane、新闻演播室",
-      "description_en": "Visual candidate labels: a protest, a news studio, an explosion, text on screen, police, 抗议活动, a flag, military, a crowd, a building, an airplane, 新闻演播室",
-      "keywords": "a protest,a news studio,an explosion,text on screen,police,抗议活动,a flag,military,a crowd,a building,an airplane,新闻演播室,a map,fire,a car,a road,a speech,a ship,屏幕文字,flooding",
-      "visual_labels": [
-        {
-          "label": "a protest",
-          "score": 0.4244
-        },
-        {
-          "label": "a news studio",
-          "score": 0.4241
+          "label": "a crowd",
+          "score": 0.3601
         },
         {
           "label": "an explosion",
-          "score": 0.412
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4119
-        },
-        {
-          "label": "police",
-          "score": 0.3975
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3966
-        },
-        {
-          "label": "a flag",
-          "score": 0.392
-        },
-        {
-          "label": "military",
-          "score": 0.3911
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3811
-        },
-        {
-          "label": "a building",
-          "score": 0.3783
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3767
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3721
-        },
-        {
-          "label": "a map",
-          "score": 0.3654
+          "score": 0.3576
         },
         {
           "label": "fire",
-          "score": 0.3631
+          "score": 0.3565
         },
         {
-          "label": "a car",
-          "score": 0.3599
+          "label": "a protest",
+          "score": 0.3482
         },
         {
-          "label": "a road",
-          "score": 0.3581
+          "label": "抗议活动",
+          "score": 0.3472
+        },
+        {
+          "label": "a map",
+          "score": 0.3463
+        },
+        {
+          "label": "smoke",
+          "score": 0.3418
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3417
+        },
+        {
+          "label": "a city street",
+          "score": 0.3413
         },
         {
           "label": "a speech",
-          "score": 0.3566
+          "score": 0.3392
         },
         {
-          "label": "a ship",
-          "score": 0.3559
+          "label": "a forest",
+          "score": 0.3384
         },
         {
-          "label": "屏幕文字",
-          "score": 0.3556
+          "label": "a road",
+          "score": 0.3362
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3324
+        },
+        {
+          "label": "a river",
+          "score": 0.3321
         },
         {
           "label": "flooding",
-          "score": 0.3527
+          "score": 0.3301
         }
       ]
     },
@@ -280,6 +187,99 @@
         {
           "label": "an explosion",
           "score": 0.3447
+        }
+      ]
+    },
+    {
+      "id": "DR1_20261218_013000",
+      "title": "remember that far back, that is the last time that a presidential veto has been overturned by congress, and that has happened here, and we will not accept, and that is that also me…",
+      "source": "DR1",
+      "date": "2026-12-18T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DR1_20261218_013000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DR1_20261218_013000",
+      "description_zh": "画面候选标签：a news studio、text on screen、a protest、新闻演播室、a speech、a flag、an explosion、抗议活动、a river、屏幕文字、smoke、a truck",
+      "description_en": "Visual candidate labels: a news studio, text on screen, a protest, 新闻演播室, a speech, a flag, an explosion, 抗议活动, a river, 屏幕文字, smoke, a truck",
+      "keywords": "a news studio,text on screen,a protest,新闻演播室,a speech,a flag,an explosion,抗议活动,a river,屏幕文字,smoke,a truck,a road,an animal,flooding,an airplane,a car,police,a mountain,a train",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4238
+        },
+        {
+          "label": "text on screen",
+          "score": 0.4043
+        },
+        {
+          "label": "a protest",
+          "score": 0.4012
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3776
+        },
+        {
+          "label": "a speech",
+          "score": 0.3712
+        },
+        {
+          "label": "a flag",
+          "score": 0.3652
+        },
+        {
+          "label": "an explosion",
+          "score": 0.365
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3598
+        },
+        {
+          "label": "a river",
+          "score": 0.355
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3539
+        },
+        {
+          "label": "smoke",
+          "score": 0.3514
+        },
+        {
+          "label": "a truck",
+          "score": 0.3485
+        },
+        {
+          "label": "a road",
+          "score": 0.343
+        },
+        {
+          "label": "an animal",
+          "score": 0.3426
+        },
+        {
+          "label": "flooding",
+          "score": 0.3415
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3395
+        },
+        {
+          "label": "a car",
+          "score": 0.3387
+        },
+        {
+          "label": "police",
+          "score": 0.3384
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3376
+        },
+        {
+          "label": "a train",
+          "score": 0.3371
         }
       ]
     }
