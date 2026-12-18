@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T19:43:58+00:00",
+  "generated_at": "2026-12-18T05:16:40+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "CNNW_20261217_000000_Erin_Burnett_OutFront",
-      "title": "supreme court agreeing to wade into the years long legal fight between president trump and magazine columnist e.",
+      "id": "CNNW_20261218_000000_Erin_Burnett_OutFront",
+      "title": "an unprecedented rebuke of president trump and now his attorney general vowing to fight the epstein bill that is now law.",
       "source": "CNNW",
-      "date": "2026-12-17T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CNNW_20261217_000000_Erin_Burnett_OutFront/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CNNW_20261217_000000_Erin_Burnett_OutFront",
-      "description_zh": "画面候选标签：a news studio、a protest、text on screen、新闻演播室、a mountain、flooding、抗议活动、an explosion、屏幕文字、a city street、a crowd、basketball",
-      "description_en": "Visual candidate labels: a news studio, a protest, text on screen, 新闻演播室, a mountain, flooding, 抗议活动, an explosion, 屏幕文字, a city street, a crowd, basketball",
-      "keywords": "a news studio,a protest,text on screen,新闻演播室,a mountain,flooding,抗议活动,an explosion,屏幕文字,a city street,a crowd,basketball,a speech,a building,a river,military,演讲,a sports match,a map,running",
+      "date": "2026-12-18T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CNNW_20261218_000000_Erin_Burnett_OutFront/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CNNW_20261218_000000_Erin_Burnett_OutFront",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、a protest、an explosion、a speech、flooding、military、police、抗议活动、a river、屏幕文字",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, a protest, an explosion, a speech, flooding, military, police, 抗议活动, a river, 屏幕文字",
+      "keywords": "a news studio,新闻演播室,text on screen,a protest,an explosion,a speech,flooding,military,police,抗议活动,a river,屏幕文字,a crowd,a building,a sports match,a ship,a map,smoke,a horse,a mountain",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4045
-        },
-        {
-          "label": "a protest",
-          "score": 0.3772
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3642
+          "score": 0.4611
         },
         {
           "label": "新闻演播室",
-          "score": 0.3637
+          "score": 0.4099
         },
         {
-          "label": "a mountain",
-          "score": 0.3588
+          "label": "text on screen",
+          "score": 0.4077
         },
         {
-          "label": "flooding",
-          "score": 0.357
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3555
+          "label": "a protest",
+          "score": 0.3957
         },
         {
           "label": "an explosion",
-          "score": 0.3509
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3465
-        },
-        {
-          "label": "a city street",
-          "score": 0.3439
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3413
-        },
-        {
-          "label": "basketball",
-          "score": 0.3386
+          "score": 0.3865
         },
         {
           "label": "a speech",
-          "score": 0.338
+          "score": 0.3771
         },
         {
-          "label": "a building",
-          "score": 0.3357
-        },
-        {
-          "label": "a river",
-          "score": 0.3333
+          "label": "flooding",
+          "score": 0.3727
         },
         {
           "label": "military",
-          "score": 0.3308
+          "score": 0.3727
         },
         {
-          "label": "演讲",
-          "score": 0.3294
+          "label": "police",
+          "score": 0.3697
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3689
+        },
+        {
+          "label": "a river",
+          "score": 0.3652
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3602
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3596
+        },
+        {
+          "label": "a building",
+          "score": 0.3594
         },
         {
           "label": "a sports match",
-          "score": 0.3285
+          "score": 0.3565
+        },
+        {
+          "label": "a ship",
+          "score": 0.3561
         },
         {
           "label": "a map",
-          "score": 0.3279
+          "score": 0.3555
         },
         {
-          "label": "running",
-          "score": 0.3255
+          "label": "smoke",
+          "score": 0.3537
+        },
+        {
+          "label": "a horse",
+          "score": 0.3527
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3512
         }
       ]
     },
     {
-      "id": "CSPAN3_20261217_010000_Interview_With_Retiring_Rep._Chip_Roy_R-TX_on_Career_in_Congress",
-      "title": "navy band will host its annual holiday concert at constitution hall featuring the navy band, doors, the cruisers, and country current.",
+      "id": "CSPAN3_20261218_022000_Representatives_Speak_to_Reporters_Amid_House_Override_of_Trumps_Epstein...",
+      "title": ">> do you think that the president has learn it would lessons of november midterm elections?",
       "source": "CSPAN3",
-      "date": "2026-12-17T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN3_20261217_010000_Interview_With_Retiring_Rep._Chip_Roy_R-TX_on_Career_in_Congress/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN3_20261217_010000_Interview_With_Retiring_Rep._Chip_Roy_R-TX_on_Career_in_Congress",
-      "description_zh": "画面候选标签：a news studio、text on screen、a speech、a map、a beach、a flag、military、新闻演播室、an explosion、a ship、a sports match、a protest",
-      "description_en": "Visual candidate labels: a news studio, text on screen, a speech, a map, a beach, a flag, military, 新闻演播室, an explosion, a ship, a sports match, a protest",
-      "keywords": "a news studio,text on screen,a speech,a map,a beach,a flag,military,新闻演播室,an explosion,a ship,a sports match,a protest,a river,a crowd,basketball,屏幕文字,a road,a building,police,a mountain",
+      "date": "2026-12-18T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261218_022000_Representatives_Speak_to_Reporters_Amid_House_Override_of_Trumps_Epstein.../full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261218_022000_Representatives_Speak_to_Reporters_Amid_House_Override_of_Trumps_Epstein...",
+      "description_zh": "画面候选标签：a protest、a news studio、an explosion、text on screen、police、抗议活动、a flag、military、a crowd、a building、an airplane、新闻演播室",
+      "description_en": "Visual candidate labels: a protest, a news studio, an explosion, text on screen, police, 抗议活动, a flag, military, a crowd, a building, an airplane, 新闻演播室",
+      "keywords": "a protest,a news studio,an explosion,text on screen,police,抗议活动,a flag,military,a crowd,a building,an airplane,新闻演播室,a map,fire,a car,a road,a speech,a ship,屏幕文字,flooding",
       "visual_labels": [
         {
+          "label": "a protest",
+          "score": 0.4244
+        },
+        {
           "label": "a news studio",
-          "score": 0.415
+          "score": 0.4241
+        },
+        {
+          "label": "an explosion",
+          "score": 0.412
         },
         {
           "label": "text on screen",
-          "score": 0.4014
+          "score": 0.4119
         },
         {
-          "label": "a speech",
-          "score": 0.4003
+          "label": "police",
+          "score": 0.3975
         },
         {
-          "label": "a map",
-          "score": 0.3986
-        },
-        {
-          "label": "a beach",
+          "label": "抗议活动",
           "score": 0.3966
         },
         {
           "label": "a flag",
-          "score": 0.3958
+          "score": 0.392
         },
         {
           "label": "military",
-          "score": 0.3894
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3798
-        },
-        {
-          "label": "an explosion",
-          "score": 0.379
-        },
-        {
-          "label": "a ship",
-          "score": 0.3789
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3662
-        },
-        {
-          "label": "a protest",
-          "score": 0.3635
-        },
-        {
-          "label": "a river",
-          "score": 0.3592
+          "score": 0.3911
         },
         {
           "label": "a crowd",
-          "score": 0.3581
-        },
-        {
-          "label": "basketball",
-          "score": 0.3573
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.356
-        },
-        {
-          "label": "a road",
-          "score": 0.3557
+          "score": 0.3811
         },
         {
           "label": "a building",
-          "score": 0.3542
+          "score": 0.3783
         },
         {
-          "label": "police",
-          "score": 0.354
+          "label": "an airplane",
+          "score": 0.3767
         },
         {
-          "label": "a mountain",
-          "score": 0.3519
+          "label": "新闻演播室",
+          "score": 0.3721
+        },
+        {
+          "label": "a map",
+          "score": 0.3654
+        },
+        {
+          "label": "fire",
+          "score": 0.3631
+        },
+        {
+          "label": "a car",
+          "score": 0.3599
+        },
+        {
+          "label": "a road",
+          "score": 0.3581
+        },
+        {
+          "label": "a speech",
+          "score": 0.3566
+        },
+        {
+          "label": "a ship",
+          "score": 0.3559
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3556
+        },
+        {
+          "label": "flooding",
+          "score": 0.3527
         }
       ]
     },
     {
-      "id": "CL24_20261217_010000",
-      "title": "this has as a consequence, as you anticipated, the presence of several metals, seven specifically, which this latest study from lo barnechea shows in the waters of the mapocho rive…",
-      "source": "CL24",
-      "date": "2026-12-17T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CL24_20261217_010000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CL24_20261217_010000",
-      "description_zh": "画面候选标签：新闻演播室、a news studio、text on screen、police、an explosion、a protest、soccer、fire、a speech、屏幕文字、抗议活动、a river",
-      "description_en": "Visual candidate labels: 新闻演播室, a news studio, text on screen, police, an explosion, a protest, soccer, fire, a speech, 屏幕文字, 抗议活动, a river",
-      "keywords": "新闻演播室,a news studio,text on screen,police,an explosion,a protest,soccer,fire,a speech,屏幕文字,抗议活动,a river,basketball,a building,smoke,a road,a flag,flooding,a sports match,running",
+      "id": "ALJAZ_20261218_040000",
+      "title": "the bill and reconsideration is past the republican controlled congress overrides us president donald trump's veto, to release more files on the late sex offender jeffrey epstein.",
+      "source": "ALJAZ",
+      "date": "2026-12-18T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261218_040000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261218_040000",
+      "description_zh": "画面候选标签：河流、海滩、船、a river、a beach、烟雾、屏幕文字、人群、洪水、text on screen、flooding、旗帜",
+      "description_en": "Visual candidate labels: 河流, 海滩, 船, a river, a beach, 烟雾, 屏幕文字, 人群, 洪水, text on screen, flooding, 旗帜",
+      "keywords": "河流,海滩,船,a river,a beach,烟雾,屏幕文字,人群,洪水,text on screen,flooding,旗帜,乡村,动物,奔跑,山,树林,森林,爆炸,an explosion",
       "visual_labels": [
         {
-          "label": "新闻演播室",
-          "score": 0.4092
+          "label": "河流",
+          "score": 0.3963
         },
         {
-          "label": "a news studio",
-          "score": 0.409
+          "label": "海滩",
+          "score": 0.3882
         },
         {
-          "label": "text on screen",
-          "score": 0.3833
-        },
-        {
-          "label": "police",
-          "score": 0.3718
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3691
-        },
-        {
-          "label": "a protest",
-          "score": 0.3613
-        },
-        {
-          "label": "soccer",
-          "score": 0.3555
-        },
-        {
-          "label": "fire",
-          "score": 0.3537
-        },
-        {
-          "label": "a speech",
-          "score": 0.351
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3503
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.35
+          "label": "船",
+          "score": 0.3809
         },
         {
           "label": "a river",
-          "score": 0.3496
+          "score": 0.3779
         },
         {
-          "label": "basketball",
-          "score": 0.343
+          "label": "a beach",
+          "score": 0.3746
         },
         {
-          "label": "a building",
-          "score": 0.3429
+          "label": "烟雾",
+          "score": 0.3735
         },
         {
-          "label": "smoke",
-          "score": 0.3422
+          "label": "屏幕文字",
+          "score": 0.3718
         },
         {
-          "label": "a road",
-          "score": 0.3419
+          "label": "人群",
+          "score": 0.3698
         },
         {
-          "label": "a flag",
-          "score": 0.3415
+          "label": "洪水",
+          "score": 0.3681
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3639
         },
         {
           "label": "flooding",
-          "score": 0.3406
+          "score": 0.3625
         },
         {
-          "label": "a sports match",
-          "score": 0.3392
+          "label": "旗帜",
+          "score": 0.3598
         },
         {
-          "label": "running",
-          "score": 0.338
+          "label": "乡村",
+          "score": 0.3591
+        },
+        {
+          "label": "动物",
+          "score": 0.3584
+        },
+        {
+          "label": "奔跑",
+          "score": 0.3576
+        },
+        {
+          "label": "山",
+          "score": 0.3571
+        },
+        {
+          "label": "树林",
+          "score": 0.3567
+        },
+        {
+          "label": "森林",
+          "score": 0.3524
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3498
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3447
         }
       ]
     }
