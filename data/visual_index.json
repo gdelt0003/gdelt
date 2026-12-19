@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T01:16:00+00:00",
+  "generated_at": "2026-12-19T12:12:22+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "BBCNEWS_20261219_000000_BBC_News",
-      "title": "the family of the late late unitedhealthcare ceo brian thompson thompson says it's deeply disappointed disappointed in the length of the the sentence handed to luigi mangione, mang…",
-      "source": "BBCNEWS",
+      "id": "KGO_20261219_013000_ABC_World_News_Tonight_With_David_Muir",
+      "title": "the judge decided the courtroom silent as luigi mangione spoke.",
+      "source": "KGO",
       "date": "2026-12-19T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261219_000000_BBC_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261219_000000_BBC_News",
-      "description_zh": "画面候选标签：a news studio、a building、新闻演播室、a city street、text on screen、an explosion、城市街道、烟雾、fire、建筑物、a protest、爆炸",
-      "description_en": "Visual candidate labels: a news studio, a building, 新闻演播室, a city street, text on screen, an explosion, 城市街道, 烟雾, fire, 建筑物, a protest, 爆炸",
-      "keywords": "a news studio,a building,新闻演播室,a city street,text on screen,an explosion,城市街道,烟雾,fire,建筑物,a protest,爆炸,police,抗议活动,屏幕文字,a road,a flag,a map,演讲,a speech",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4864
-        },
-        {
-          "label": "a building",
-          "score": 0.4242
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4228
-        },
-        {
-          "label": "a city street",
-          "score": 0.3894
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3833
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3816
-        },
-        {
-          "label": "城市街道",
-          "score": 0.3793
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3747
-        },
-        {
-          "label": "fire",
-          "score": 0.3738
-        },
-        {
-          "label": "建筑物",
-          "score": 0.3714
-        },
-        {
-          "label": "a protest",
-          "score": 0.3708
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3687
-        },
-        {
-          "label": "police",
-          "score": 0.3657
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3652
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3646
-        },
-        {
-          "label": "a road",
-          "score": 0.3558
-        },
-        {
-          "label": "a flag",
-          "score": 0.3512
-        },
-        {
-          "label": "a map",
-          "score": 0.3494
-        },
-        {
-          "label": "演讲",
-          "score": 0.3493
-        },
-        {
-          "label": "a speech",
-          "score": 0.3488
-        }
-      ]
-    },
-    {
-      "id": "RT_20261219_000000_America_Now",
-      "title": "and the many questions surrounding is program the and finally a massive national security breach prostitute or say government employees were selling top secret security clearances…",
-      "source": "RT",
-      "date": "2026-12-19T00:00:00Z",
-      "image_url": "https://archive.org/services/img/RT_20261219_000000_America_Now/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/RT_20261219_000000_America_Now",
-      "description_zh": "画面候选标签：an explosion、a news studio、text on screen、a speech、a protest、a building、a flag、a road、a crowd、a map、a ship、an airplane",
-      "description_en": "Visual candidate labels: an explosion, a news studio, text on screen, a speech, a protest, a building, a flag, a road, a crowd, a map, a ship, an airplane",
-      "keywords": "an explosion,a news studio,text on screen,a speech,a protest,a building,a flag,a road,a crowd,a map,a ship,an airplane,a train,a sports match,an animal,屏幕文字,a river,smoke,flooding,a forest",
+      "image_url": "https://archive.org/services/img/KGO_20261219_013000_ABC_World_News_Tonight_With_David_Muir/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KGO_20261219_013000_ABC_World_News_Tonight_With_David_Muir",
+      "description_zh": "画面候选标签：an explosion、smoke、a news studio、a flag、fire、text on screen、an animal、人、屏幕文字、flooding、新闻演播室、a river",
+      "description_en": "Visual candidate labels: an explosion, smoke, a news studio, a flag, fire, text on screen, an animal, 人, 屏幕文字, flooding, 新闻演播室, a river",
+      "keywords": "an explosion,smoke,a news studio,a flag,fire,text on screen,an animal,人,屏幕文字,flooding,新闻演播室,a river,a mountain,a speech,a train,a horse,soccer,烟雾,抗议活动,a forest",
       "visual_labels": [
         {
           "label": "an explosion",
-          "score": 0.4195
-        },
-        {
-          "label": "a news studio",
-          "score": 0.4165
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4107
-        },
-        {
-          "label": "a speech",
-          "score": 0.395
-        },
-        {
-          "label": "a protest",
-          "score": 0.3915
-        },
-        {
-          "label": "a building",
-          "score": 0.3906
-        },
-        {
-          "label": "a flag",
-          "score": 0.3892
-        },
-        {
-          "label": "a road",
-          "score": 0.3805
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3718
-        },
-        {
-          "label": "a map",
-          "score": 0.3716
-        },
-        {
-          "label": "a ship",
-          "score": 0.3666
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3662
-        },
-        {
-          "label": "a train",
-          "score": 0.3653
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3649
-        },
-        {
-          "label": "an animal",
-          "score": 0.3598
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3591
-        },
-        {
-          "label": "a river",
-          "score": 0.3585
+          "score": 0.382
         },
         {
           "label": "smoke",
-          "score": 0.3585
+          "score": 0.3721
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3719
+        },
+        {
+          "label": "a flag",
+          "score": 0.3682
+        },
+        {
+          "label": "fire",
+          "score": 0.3646
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3578
+        },
+        {
+          "label": "an animal",
+          "score": 0.3565
+        },
+        {
+          "label": "人",
+          "score": 0.3527
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3502
         },
         {
           "label": "flooding",
-          "score": 0.3582
+          "score": 0.3499
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3487
+        },
+        {
+          "label": "a river",
+          "score": 0.347
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3445
+        },
+        {
+          "label": "a speech",
+          "score": 0.3443
+        },
+        {
+          "label": "a train",
+          "score": 0.3442
+        },
+        {
+          "label": "a horse",
+          "score": 0.344
+        },
+        {
+          "label": "soccer",
+          "score": 0.3407
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3406
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.34
         },
         {
           "label": "a forest",
-          "score": 0.358
+          "score": 0.3362
         }
       ]
     },
     {
-      "id": "ALJAZ_20261219_000000",
-      "title": "un security council adults, a resolution regulation withdrew unit phil peacekeepers from southern lebanon by the end of december piles and piles of rubbish on the streets of lebano…",
-      "source": "ALJAZ",
+      "id": "DW_20261219_033000_Berlin_Briefing",
+      "title": "the, the, the coding conflict, documentary series and you to the europe and india, call it the mother of all trade agreements, induced prime minister now render, embody, just signe…",
+      "source": "DW",
       "date": "2026-12-19T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261219_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261219_000000",
-      "description_zh": "画面候选标签：人群、旗帜、an animal、动物、a forest、a news studio、烟雾、fire、text on screen、屏幕文字、a flag、爆炸",
-      "description_en": "Visual candidate labels: 人群, 旗帜, an animal, 动物, a forest, a news studio, 烟雾, fire, text on screen, 屏幕文字, a flag, 爆炸",
-      "keywords": "人群,旗帜,an animal,动物,a forest,a news studio,烟雾,fire,text on screen,屏幕文字,a flag,爆炸,an explosion,a speech,奔跑,抗议活动,河流,a river,演讲,森林",
+      "image_url": "https://archive.org/services/img/DW_20261219_033000_Berlin_Briefing/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20261219_033000_Berlin_Briefing",
+      "description_zh": "画面候选标签：fire、an explosion、爆炸、a news studio、an airplane、text on screen、military、屏幕文字、a ship、新闻演播室、烟雾、a flag",
+      "description_en": "Visual candidate labels: fire, an explosion, 爆炸, a news studio, an airplane, text on screen, military, 屏幕文字, a ship, 新闻演播室, 烟雾, a flag",
+      "keywords": "fire,an explosion,爆炸,a news studio,an airplane,text on screen,military,屏幕文字,a ship,新闻演播室,烟雾,a flag,a protest,smoke,飞机,抗议活动,军队,火车,火灾,旗帜",
       "visual_labels": [
         {
-          "label": "人群",
-          "score": 0.3615
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3579
-        },
-        {
-          "label": "an animal",
-          "score": 0.3573
-        },
-        {
-          "label": "动物",
-          "score": 0.3572
-        },
-        {
-          "label": "a forest",
-          "score": 0.3557
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3548
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3547
-        },
-        {
           "label": "fire",
-          "score": 0.3533
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3532
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3509
-        },
-        {
-          "label": "a flag",
-          "score": 0.3507
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3505
+          "score": 0.3771
         },
         {
           "label": "an explosion",
-          "score": 0.3471
+          "score": 0.3748
         },
         {
-          "label": "a speech",
-          "score": 0.3445
+          "label": "爆炸",
+          "score": 0.3628
         },
         {
-          "label": "奔跑",
-          "score": 0.3428
+          "label": "a news studio",
+          "score": 0.3589
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3559
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3554
+        },
+        {
+          "label": "military",
+          "score": 0.3551
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.353
+        },
+        {
+          "label": "a ship",
+          "score": 0.3509
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3507
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3467
+        },
+        {
+          "label": "a flag",
+          "score": 0.3447
+        },
+        {
+          "label": "a protest",
+          "score": 0.3431
+        },
+        {
+          "label": "smoke",
+          "score": 0.3424
+        },
+        {
+          "label": "飞机",
+          "score": 0.3382
         },
         {
           "label": "抗议活动",
+          "score": 0.3374
+        },
+        {
+          "label": "军队",
+          "score": 0.3355
+        },
+        {
+          "label": "火车",
+          "score": 0.3349
+        },
+        {
+          "label": "火灾",
+          "score": 0.3337
+        },
+        {
+          "label": "旗帜",
+          "score": 0.331
+        }
+      ]
+    },
+    {
+      "id": "KRON_20261219_020000_KRON_4_News_at_6pm",
+      "title": ">> new information and a looming lawsuit after this road rage encounter ended with the death of a san francisco educate.",
+      "source": "KRON",
+      "date": "2026-12-19T00:00:00Z",
+      "image_url": "https://archive.org/services/img/KRON_20261219_020000_KRON_4_News_at_6pm/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KRON_20261219_020000_KRON_4_News_at_6pm",
+      "description_zh": "画面候选标签：a protest、an explosion、a speech、a news studio、text on screen、fire、抗议活动、屏幕文字、smoke、a sports match、flooding、a crowd",
+      "description_en": "Visual candidate labels: a protest, an explosion, a speech, a news studio, text on screen, fire, 抗议活动, 屏幕文字, smoke, a sports match, flooding, a crowd",
+      "keywords": "a protest,an explosion,a speech,a news studio,text on screen,fire,抗议活动,屏幕文字,smoke,a sports match,flooding,a crowd,a train,basketball,running,人,soccer,police,an animal,the countryside",
+      "visual_labels": [
+        {
+          "label": "a protest",
+          "score": 0.4007
+        },
+        {
+          "label": "an explosion",
+          "score": 0.388
+        },
+        {
+          "label": "a speech",
+          "score": 0.3719
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3709
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3646
+        },
+        {
+          "label": "fire",
+          "score": 0.3628
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3573
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3477
+        },
+        {
+          "label": "smoke",
+          "score": 0.3466
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3466
+        },
+        {
+          "label": "flooding",
+          "score": 0.3447
+        },
+        {
+          "label": "a crowd",
           "score": 0.3419
         },
         {
-          "label": "河流",
-          "score": 0.3413
+          "label": "a train",
+          "score": 0.3393
         },
         {
-          "label": "a river",
-          "score": 0.3378
+          "label": "basketball",
+          "score": 0.3382
         },
         {
-          "label": "演讲",
-          "score": 0.3363
+          "label": "running",
+          "score": 0.3348
         },
         {
-          "label": "森林",
-          "score": 0.3352
+          "label": "人",
+          "score": 0.3338
+        },
+        {
+          "label": "soccer",
+          "score": 0.3336
+        },
+        {
+          "label": "police",
+          "score": 0.333
+        },
+        {
+          "label": "an animal",
+          "score": 0.3313
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3299
         }
       ]
     }
