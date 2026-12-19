@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T17:00:01+00:00",
+  "generated_at": "2026-12-19T20:15:11+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
@@ -191,95 +191,95 @@
       ]
     },
     {
-      "id": "BBCNEWS_20261219_050000_BBC_News",
-      "title": "the family of unitedhealth unitedhealth ceo brian thompson condemned condemned the 35 year sentence handed handed to his killer luigi mangione, mangione, saying it fails to reflect…",
-      "source": "BBCNEWS",
+      "id": "PAKISTANTV_20261219_000000",
+      "title": "of of foreign ministers of pakistan, saudi arabia, egypt, turkey and four european countries called for middle east deescalation, safe marigation, an end to attacks in civilian inf…",
+      "source": "PAKISTANTV",
       "date": "2026-12-19T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261219_050000_BBC_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261219_050000_BBC_News",
-      "description_zh": "画面候选标签：a news studio、a building、新闻演播室、a city street、an explosion、text on screen、城市街道、fire、police、建筑物、a protest、烟雾",
-      "description_en": "Visual candidate labels: a news studio, a building, 新闻演播室, a city street, an explosion, text on screen, 城市街道, fire, police, 建筑物, a protest, 烟雾",
-      "keywords": "a news studio,a building,新闻演播室,a city street,an explosion,text on screen,城市街道,fire,police,建筑物,a protest,烟雾,爆炸,抗议活动,屏幕文字,a road,a speech,a map,a river,basketball",
+      "image_url": "https://archive.org/services/img/PAKISTANTV_20261219_000000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/PAKISTANTV_20261219_000000",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a sports match、text on screen、soccer、an explosion、police、military、a map、a protest、a ship、a speech",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a sports match, text on screen, soccer, an explosion, police, military, a map, a protest, a ship, a speech",
+      "keywords": "a news studio,新闻演播室,a sports match,text on screen,soccer,an explosion,police,military,a map,a protest,a ship,a speech,a road,basketball,flooding,an animal,a building,fire,the countryside,a mountain",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.485
-        },
-        {
-          "label": "a building",
-          "score": 0.4245
+          "score": 0.4727
         },
         {
           "label": "新闻演播室",
-          "score": 0.4199
+          "score": 0.4338
         },
         {
-          "label": "a city street",
-          "score": 0.3865
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3829
+          "label": "a sports match",
+          "score": 0.4144
         },
         {
           "label": "text on screen",
-          "score": 0.3824
+          "score": 0.4113
         },
         {
-          "label": "城市街道",
-          "score": 0.3723
+          "label": "soccer",
+          "score": 0.4063
         },
         {
-          "label": "fire",
-          "score": 0.3714
+          "label": "an explosion",
+          "score": 0.4004
         },
         {
           "label": "police",
-          "score": 0.3679
+          "score": 0.3932
         },
         {
-          "label": "建筑物",
-          "score": 0.3678
-        },
-        {
-          "label": "a protest",
-          "score": 0.3639
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3628
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3611
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3597
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3573
-        },
-        {
-          "label": "a road",
-          "score": 0.3527
-        },
-        {
-          "label": "a speech",
-          "score": 0.3486
+          "label": "military",
+          "score": 0.3914
         },
         {
           "label": "a map",
-          "score": 0.3467
+          "score": 0.3909
         },
         {
-          "label": "a river",
-          "score": 0.3464
+          "label": "a protest",
+          "score": 0.389
+        },
+        {
+          "label": "a ship",
+          "score": 0.3758
+        },
+        {
+          "label": "a speech",
+          "score": 0.3751
+        },
+        {
+          "label": "a road",
+          "score": 0.3741
         },
         {
           "label": "basketball",
-          "score": 0.3464
+          "score": 0.3727
+        },
+        {
+          "label": "flooding",
+          "score": 0.3724
+        },
+        {
+          "label": "an animal",
+          "score": 0.37
+        },
+        {
+          "label": "a building",
+          "score": 0.3694
+        },
+        {
+          "label": "fire",
+          "score": 0.3683
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3677
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3669
         }
       ]
     }
