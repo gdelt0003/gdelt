@@ -1,192 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T01:54:25+00:00",
+  "generated_at": "2026-12-20T08:05:05+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 2,
+  "records": 3,
   "items": [
     {
-      "id": "DW_20261220_010000_DW_News",
-      "title": "in paris, police dispersed a group of protesters who had gathered in the cities more modern district officials and bundle of dash say several people have been killed and dozens mor…",
-      "source": "DW",
+      "id": "BBCPERSIAN_20261220_020000",
+      "title": "\"war of narratives\" is a new investigative documentary from bbc persian that explores the behind-the-scenes information warfare between iran, israel, and some opposition groups aga…",
+      "source": "BBCPERSIAN",
       "date": "2026-12-20T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20261220_010000_DW_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20261220_010000_DW_News",
-      "description_zh": "画面候选标签：running、text on screen、奔跑、a news studio、a map、新闻演播室、屏幕文字、fire、人、抗议活动、a road、a city street",
-      "description_en": "Visual candidate labels: running, text on screen, 奔跑, a news studio, a map, 新闻演播室, 屏幕文字, fire, 人, 抗议活动, a road, a city street",
-      "keywords": "running,text on screen,奔跑,a news studio,a map,新闻演播室,屏幕文字,fire,人,抗议活动,a road,a city street,a building,人群,城市街道,旗帜,演讲,地图,a flag,建筑物",
+      "image_url": "https://archive.org/services/img/BBCPERSIAN_20261220_020000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/BBCPERSIAN_20261220_020000",
+      "description_zh": "画面候选标签：a news studio、a protest、新闻演播室、text on screen、a speech、演讲、屏幕文字、抗议活动、fire、a sports match、a flag、a map",
+      "description_en": "Visual candidate labels: a news studio, a protest, 新闻演播室, text on screen, a speech, 演讲, 屏幕文字, 抗议活动, fire, a sports match, a flag, a map",
+      "keywords": "a news studio,a protest,新闻演播室,text on screen,a speech,演讲,屏幕文字,抗议活动,fire,a sports match,a flag,a map,a river,an explosion,a building,a road,police,smoke,a train,an animal",
       "visual_labels": [
         {
-          "label": "running",
-          "score": 0.3678
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3576
-        },
-        {
-          "label": "奔跑",
-          "score": 0.3515
-        },
-        {
           "label": "a news studio",
-          "score": 0.3452
+          "score": 0.4833
         },
         {
-          "label": "a map",
-          "score": 0.3444
+          "label": "a protest",
+          "score": 0.4243
         },
         {
           "label": "新闻演播室",
-          "score": 0.344
+          "score": 0.4207
         },
         {
-          "label": "屏幕文字",
-          "score": 0.3431
+          "label": "text on screen",
+          "score": 0.4182
         },
         {
-          "label": "fire",
-          "score": 0.342
-        },
-        {
-          "label": "人",
-          "score": 0.3373
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3352
-        },
-        {
-          "label": "a road",
-          "score": 0.3344
-        },
-        {
-          "label": "a city street",
-          "score": 0.332
-        },
-        {
-          "label": "a building",
-          "score": 0.331
-        },
-        {
-          "label": "人群",
-          "score": 0.3299
-        },
-        {
-          "label": "城市街道",
-          "score": 0.3297
-        },
-        {
-          "label": "旗帜",
-          "score": 0.3269
+          "label": "a speech",
+          "score": 0.4116
         },
         {
           "label": "演讲",
-          "score": 0.3252
+          "score": 0.3988
         },
         {
-          "label": "地图",
-          "score": 0.3252
+          "label": "屏幕文字",
+          "score": 0.3957
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3909
+        },
+        {
+          "label": "fire",
+          "score": 0.3893
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3879
         },
         {
           "label": "a flag",
-          "score": 0.3251
+          "score": 0.3822
         },
         {
-          "label": "建筑物",
-          "score": 0.3241
+          "label": "a map",
+          "score": 0.3768
+        },
+        {
+          "label": "a river",
+          "score": 0.3762
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3762
+        },
+        {
+          "label": "a building",
+          "score": 0.374
+        },
+        {
+          "label": "a road",
+          "score": 0.3711
+        },
+        {
+          "label": "police",
+          "score": 0.3691
+        },
+        {
+          "label": "smoke",
+          "score": 0.3686
+        },
+        {
+          "label": "a train",
+          "score": 0.3661
+        },
+        {
+          "label": "an animal",
+          "score": 0.3594
         }
       ]
     },
     {
-      "id": "DW_20261220_003000_In_Good_Shape",
-      "title": "this time it's all about the liver and dw, so i'll show you that got this letter became so damage that she now lives with someone else's.",
-      "source": "DW",
+      "id": "DDNEWS_20261220_013000_Vaartavali_Sanskrit",
+      "title": "on sunday, 33,8000 employment we will have experts who will talk about respiratory infections that occur in winter.",
+      "source": "DDNEWS",
       "date": "2026-12-20T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20261220_003000_In_Good_Shape/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20261220_003000_In_Good_Shape",
-      "description_zh": "画面候选标签：a news studio、a protest、an explosion、text on screen、a crowd、fire、a train、a flag、a speech、an animal、抗议活动、a map",
-      "description_en": "Visual candidate labels: a news studio, a protest, an explosion, text on screen, a crowd, fire, a train, a flag, a speech, an animal, 抗议活动, a map",
-      "keywords": "a news studio,a protest,an explosion,text on screen,a crowd,fire,a train,a flag,a speech,an animal,抗议活动,a map,a road,a river,military,running,a mountain,屏幕文字,a building,a forest",
+      "image_url": "https://archive.org/services/img/DDNEWS_20261220_013000_Vaartavali_Sanskrit/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DDNEWS_20261220_013000_Vaartavali_Sanskrit",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、an explosion、a protest、a road、text on screen、a train、a car、a truck、a building、a sports match、an animal",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, an explosion, a protest, a road, text on screen, a train, a car, a truck, a building, a sports match, an animal",
+      "keywords": "a news studio,新闻演播室,an explosion,a protest,a road,text on screen,a train,a car,a truck,a building,a sports match,an animal,a map,a river,抗议活动,a crowd,flooding,running,military,police",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4444
+          "score": 0.4351
         },
         {
-          "label": "a protest",
-          "score": 0.4318
+          "label": "新闻演播室",
+          "score": 0.4213
         },
         {
           "label": "an explosion",
-          "score": 0.4266
+          "score": 0.4061
         },
         {
-          "label": "text on screen",
-          "score": 0.4262
-        },
-        {
-          "label": "a crowd",
-          "score": 0.4212
-        },
-        {
-          "label": "fire",
-          "score": 0.4048
-        },
-        {
-          "label": "a train",
-          "score": 0.3983
-        },
-        {
-          "label": "a flag",
-          "score": 0.3979
-        },
-        {
-          "label": "a speech",
-          "score": 0.3952
-        },
-        {
-          "label": "an animal",
-          "score": 0.3912
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.391
-        },
-        {
-          "label": "a map",
-          "score": 0.3849
+          "label": "a protest",
+          "score": 0.4061
         },
         {
           "label": "a road",
-          "score": 0.3837
+          "score": 0.4002
         },
         {
-          "label": "a river",
-          "score": 0.3813
+          "label": "text on screen",
+          "score": 0.3992
         },
         {
-          "label": "military",
-          "score": 0.3807
+          "label": "a train",
+          "score": 0.3966
         },
         {
-          "label": "running",
-          "score": 0.3798
+          "label": "a car",
+          "score": 0.3896
         },
         {
-          "label": "a mountain",
-          "score": 0.3797
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3793
+          "label": "a truck",
+          "score": 0.3867
         },
         {
           "label": "a building",
-          "score": 0.3793
+          "score": 0.3857
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3824
+        },
+        {
+          "label": "an animal",
+          "score": 0.3787
+        },
+        {
+          "label": "a map",
+          "score": 0.3773
+        },
+        {
+          "label": "a river",
+          "score": 0.3746
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3739
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3728
+        },
+        {
+          "label": "flooding",
+          "score": 0.3704
+        },
+        {
+          "label": "running",
+          "score": 0.3695
+        },
+        {
+          "label": "military",
+          "score": 0.3679
+        },
+        {
+          "label": "police",
+          "score": 0.3674
+        }
+      ]
+    },
+    {
+      "id": "TRTWORLD_20261220_023000_Money_Talks",
+      "title": "days or even weeks, of it's of taken months upon months, no stone has been left unturned, information has been forced from the darkest corners, the truth is coming to of light, thi…",
+      "source": "TRTWORLD",
+      "date": "2026-12-20T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TRTWORLD_20261220_023000_Money_Talks/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TRTWORLD_20261220_023000_Money_Talks",
+      "description_zh": "画面候选标签：flooding、a news studio、an explosion、a protest、text on screen、a river、a building、police、抗议活动、fire、an animal、洪水",
+      "description_en": "Visual candidate labels: flooding, a news studio, an explosion, a protest, text on screen, a river, a building, police, 抗议活动, fire, an animal, 洪水",
+      "keywords": "flooding,a news studio,an explosion,a protest,text on screen,a river,a building,police,抗议活动,fire,an animal,洪水,新闻演播室,a speech,running,a beach,a map,a forest,屏幕文字,a mountain",
+      "visual_labels": [
+        {
+          "label": "flooding",
+          "score": 0.4624
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4579
+        },
+        {
+          "label": "an explosion",
+          "score": 0.4337
+        },
+        {
+          "label": "a protest",
+          "score": 0.421
+        },
+        {
+          "label": "text on screen",
+          "score": 0.4047
+        },
+        {
+          "label": "a river",
+          "score": 0.3937
+        },
+        {
+          "label": "a building",
+          "score": 0.3932
+        },
+        {
+          "label": "police",
+          "score": 0.3904
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3849
+        },
+        {
+          "label": "fire",
+          "score": 0.377
+        },
+        {
+          "label": "an animal",
+          "score": 0.3741
+        },
+        {
+          "label": "洪水",
+          "score": 0.3721
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3705
+        },
+        {
+          "label": "a speech",
+          "score": 0.3704
+        },
+        {
+          "label": "running",
+          "score": 0.3641
+        },
+        {
+          "label": "a beach",
+          "score": 0.3591
+        },
+        {
+          "label": "a map",
+          "score": 0.3591
         },
         {
           "label": "a forest",
-          "score": 0.379
+          "score": 0.3581
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3578
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3574
         }
       ]
     }
