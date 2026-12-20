@@ -30651,11 +30651,41 @@
         }
       },
       "timeline_points": 3
+    },
+    {
+      "id": "2026-12-20T14-37-45+00-00",
+      "generated_at": "2026-12-20T14:37:45+00:00",
+      "current_day": "2026-12-20",
+      "file": "archive/2026-12-20T14-37-45+00-00.json",
+      "datasets": {
+        "events": {
+          "records": 787,
+          "time_points": 5,
+          "date_start": "20161222",
+          "date_end": "20261220",
+          "current_records": 757
+        },
+        "gkg": {
+          "records": 644,
+          "time_points": 1,
+          "date_start": "20261220",
+          "date_end": "20261220",
+          "current_records": 644
+        },
+        "mentions": {
+          "records": 2686,
+          "time_points": 1,
+          "date_start": "20261220",
+          "date_end": "20261220",
+          "current_records": 2686
+        }
+      },
+      "timeline_points": 5
     }
   ],
   "totals": {
-    "events": 1040432,
-    "gkg": 970963,
-    "mentions": 2914371
+    "events": 1041219,
+    "gkg": 971607,
+    "mentions": 2917057
   }
 }
