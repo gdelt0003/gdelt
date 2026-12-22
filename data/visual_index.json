@@ -1,9 +1,102 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T11:31:41+00:00",
+  "generated_at": "2026-12-22T19:16:45+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
+    {
+      "id": "CSPAN3_20261222_015200_POTUS",
+      "title": "after that, we'll hear from president trump at the july 4th salute to america on the national mall, and later, the rescheduled white house correspondents dinner, coming after the f…",
+      "source": "CSPAN3",
+      "date": "2026-12-22T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261222_015200_POTUS/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261222_015200_POTUS",
+      "description_zh": "画面候选标签：a protest、a news studio、an explosion、text on screen、a speech、a car、新闻演播室、police、a road、a ship、a horse、flooding",
+      "description_en": "Visual candidate labels: a protest, a news studio, an explosion, text on screen, a speech, a car, 新闻演播室, police, a road, a ship, a horse, flooding",
+      "keywords": "a protest,a news studio,an explosion,text on screen,a speech,a car,新闻演播室,police,a road,a ship,a horse,flooding,a building,military,a train,a crowd,an animal,抗议活动,a river,a truck",
+      "visual_labels": [
+        {
+          "label": "a protest",
+          "score": 0.4253
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4154
+        },
+        {
+          "label": "an explosion",
+          "score": 0.4037
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3915
+        },
+        {
+          "label": "a speech",
+          "score": 0.3908
+        },
+        {
+          "label": "a car",
+          "score": 0.3857
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3688
+        },
+        {
+          "label": "police",
+          "score": 0.3654
+        },
+        {
+          "label": "a road",
+          "score": 0.3604
+        },
+        {
+          "label": "a ship",
+          "score": 0.3568
+        },
+        {
+          "label": "a horse",
+          "score": 0.3552
+        },
+        {
+          "label": "flooding",
+          "score": 0.3533
+        },
+        {
+          "label": "a building",
+          "score": 0.3529
+        },
+        {
+          "label": "military",
+          "score": 0.3527
+        },
+        {
+          "label": "a train",
+          "score": 0.3518
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3506
+        },
+        {
+          "label": "an animal",
+          "score": 0.3495
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3487
+        },
+        {
+          "label": "a river",
+          "score": 0.3487
+        },
+        {
+          "label": "a truck",
+          "score": 0.3474
+        }
+      ]
+    },
     {
       "id": "BBCNEWS_20261222_053000_Business_Today",
       "title": "balancing the books books italy's government receives receives a vote of confidence as as it looks to push through the country's country's budget and how to jazz jazz up your chris…",
@@ -187,99 +280,6 @@
         {
           "label": "police",
           "score": 0.3554
-        }
-      ]
-    },
-    {
-      "id": "ALARABIYA_20261222_043000",
-      "title": "this deal amounts to $12 billion, and here, as we mentioned, dear viewers, there is now an american approval for this potential deal for a ballistic missile warning system and comm…",
-      "source": "ALARABIYA",
-      "date": "2026-12-22T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALARABIYA_20261222_043000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALARABIYA_20261222_043000",
-      "description_zh": "画面候选标签：a news studio、text on screen、a river、a building、a sports match、running、a road、a map、a protest、flooding、新闻演播室、fire",
-      "description_en": "Visual candidate labels: a news studio, text on screen, a river, a building, a sports match, running, a road, a map, a protest, flooding, 新闻演播室, fire",
-      "keywords": "a news studio,text on screen,a river,a building,a sports match,running,a road,a map,a protest,flooding,新闻演播室,fire,抗议活动,police,soccer,屏幕文字,a car,basketball,an explosion,a forest",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4331
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4173
-        },
-        {
-          "label": "a river",
-          "score": 0.3997
-        },
-        {
-          "label": "a building",
-          "score": 0.3934
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3902
-        },
-        {
-          "label": "running",
-          "score": 0.3896
-        },
-        {
-          "label": "a road",
-          "score": 0.384
-        },
-        {
-          "label": "a map",
-          "score": 0.384
-        },
-        {
-          "label": "a protest",
-          "score": 0.3836
-        },
-        {
-          "label": "flooding",
-          "score": 0.3808
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3767
-        },
-        {
-          "label": "fire",
-          "score": 0.3728
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3727
-        },
-        {
-          "label": "police",
-          "score": 0.3714
-        },
-        {
-          "label": "soccer",
-          "score": 0.3705
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3689
-        },
-        {
-          "label": "a car",
-          "score": 0.3669
-        },
-        {
-          "label": "basketball",
-          "score": 0.3664
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3658
-        },
-        {
-          "label": "a forest",
-          "score": 0.3649
         }
       ]
     }
