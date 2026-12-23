@@ -1,99 +1,192 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T13:43:19+00:00",
+  "generated_at": "2026-12-23T19:57:37+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "BBCNEWS_20261223_020000_Newsday",
-      "title": "russia and ukraine ukraine step up attacks on bridges bridges ahead of the first christmas christmas ceasefire starting on wednesday wednesday night.",
-      "source": "BBCNEWS",
+      "id": "CSPAN3_20261223_100300_SpaceX_Starship_Reentry__Tower_Capture",
+      "title": ">> next, a space mission to develop a fully reusable rocket system designed to reduce launch costs and support future missions to the moon and mars.",
+      "source": "CSPAN3",
       "date": "2026-12-23T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261223_020000_Newsday/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261223_020000_Newsday",
-      "description_zh": "画面候选标签：a news studio、a building、新闻演播室、a city street、text on screen、an explosion、fire、城市街道、police、建筑物、烟雾、爆炸",
-      "description_en": "Visual candidate labels: a news studio, a building, 新闻演播室, a city street, text on screen, an explosion, fire, 城市街道, police, 建筑物, 烟雾, 爆炸",
-      "keywords": "a news studio,a building,新闻演播室,a city street,text on screen,an explosion,fire,城市街道,police,建筑物,烟雾,爆炸,a protest,屏幕文字,抗议活动,a road,a map,basketball,a speech,a river",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261223_100300_SpaceX_Starship_Reentry__Tower_Capture/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261223_100300_SpaceX_Starship_Reentry__Tower_Capture",
+      "description_zh": "画面候选标签：a news studio、a speech、a river、a protest、an explosion、smoke、a road、a sports match、a crowd、text on screen、a flag、a map",
+      "description_en": "Visual candidate labels: a news studio, a speech, a river, a protest, an explosion, smoke, a road, a sports match, a crowd, text on screen, a flag, a map",
+      "keywords": "a news studio,a speech,a river,a protest,an explosion,smoke,a road,a sports match,a crowd,text on screen,a flag,a map,a truck,fire,a beach,新闻演播室,an animal,a train,a building,a horse",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4795
+          "score": 0.4432
         },
         {
-          "label": "a building",
-          "score": 0.4251
+          "label": "a speech",
+          "score": 0.4422
         },
         {
-          "label": "新闻演播室",
-          "score": 0.4163
+          "label": "a river",
+          "score": 0.4222
         },
         {
-          "label": "a city street",
-          "score": 0.3851
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3828
+          "label": "a protest",
+          "score": 0.4219
         },
         {
           "label": "an explosion",
-          "score": 0.3811
+          "score": 0.4104
+        },
+        {
+          "label": "smoke",
+          "score": 0.4097
+        },
+        {
+          "label": "a road",
+          "score": 0.4095
+        },
+        {
+          "label": "a sports match",
+          "score": 0.4087
+        },
+        {
+          "label": "a crowd",
+          "score": 0.4076
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3985
+        },
+        {
+          "label": "a flag",
+          "score": 0.3967
+        },
+        {
+          "label": "a map",
+          "score": 0.3958
+        },
+        {
+          "label": "a truck",
+          "score": 0.3949
         },
         {
           "label": "fire",
-          "score": 0.3705
+          "score": 0.3949
         },
         {
-          "label": "城市街道",
-          "score": 0.3695
+          "label": "a beach",
+          "score": 0.3946
         },
         {
-          "label": "police",
-          "score": 0.3675
+          "label": "新闻演播室",
+          "score": 0.3939
         },
         {
-          "label": "建筑物",
-          "score": 0.3672
+          "label": "an animal",
+          "score": 0.3915
         },
         {
-          "label": "烟雾",
-          "score": 0.361
+          "label": "a train",
+          "score": 0.3915
         },
         {
-          "label": "爆炸",
+          "label": "a building",
+          "score": 0.3905
+        },
+        {
+          "label": "a horse",
+          "score": 0.3893
+        }
+      ]
+    },
+    {
+      "id": "DW_20261223_090000_DW_News",
+      "title": "president donald trump has said be with in israel has no immediate plan to take military action against iran.",
+      "source": "DW",
+      "date": "2026-12-23T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DW_20261223_090000_DW_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20261223_090000_DW_News",
+      "description_zh": "画面候选标签：a news studio、an explosion、fire、text on screen、屏幕文字、a protest、抗议活动、flooding、a flag、basketball、a building、a sports match",
+      "description_en": "Visual candidate labels: a news studio, an explosion, fire, text on screen, 屏幕文字, a protest, 抗议活动, flooding, a flag, basketball, a building, a sports match",
+      "keywords": "a news studio,an explosion,fire,text on screen,屏幕文字,a protest,抗议活动,flooding,a flag,basketball,a building,a sports match,a train,a map,新闻演播室,soccer,人,a road,smoke,running",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.3872
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3681
+        },
+        {
+          "label": "fire",
+          "score": 0.3671
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3661
+        },
+        {
+          "label": "屏幕文字",
           "score": 0.3605
         },
         {
           "label": "a protest",
-          "score": 0.36
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3571
+          "score": 0.3525
         },
         {
           "label": "抗议活动",
-          "score": 0.3556
+          "score": 0.3511
         },
         {
-          "label": "a road",
-          "score": 0.3522
+          "label": "flooding",
+          "score": 0.3511
         },
         {
-          "label": "a map",
-          "score": 0.3473
+          "label": "a flag",
+          "score": 0.3506
         },
         {
           "label": "basketball",
-          "score": 0.3466
+          "score": 0.348
         },
         {
-          "label": "a speech",
-          "score": 0.3455
+          "label": "a building",
+          "score": 0.347
         },
         {
-          "label": "a river",
-          "score": 0.3445
+          "label": "a sports match",
+          "score": 0.3429
+        },
+        {
+          "label": "a train",
+          "score": 0.3415
+        },
+        {
+          "label": "a map",
+          "score": 0.3415
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3406
+        },
+        {
+          "label": "soccer",
+          "score": 0.3404
+        },
+        {
+          "label": "人",
+          "score": 0.3377
+        },
+        {
+          "label": "a road",
+          "score": 0.3363
+        },
+        {
+          "label": "smoke",
+          "score": 0.3363
+        },
+        {
+          "label": "running",
+          "score": 0.3344
         }
       ]
     },
@@ -187,99 +280,6 @@
         {
           "label": "a train",
           "score": 0.3512
-        }
-      ]
-    },
-    {
-      "id": "CANALCARIBE_20261223_030000",
-      "title": "the 2026 national artistic teaching award was presented to educator and academic director marta ulloa lamelas in homage for the day of the",
-      "source": "CANALCARIBE",
-      "date": "2026-12-23T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CANALCARIBE_20261223_030000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CANALCARIBE_20261223_030000",
-      "description_zh": "画面候选标签：a news studio、text on screen、新闻演播室、a protest、an explosion、a map、a flag、a building、soccer、a speech、a river、military",
-      "description_en": "Visual candidate labels: a news studio, text on screen, 新闻演播室, a protest, an explosion, a map, a flag, a building, soccer, a speech, a river, military",
-      "keywords": "a news studio,text on screen,新闻演播室,a protest,an explosion,a map,a flag,a building,soccer,a speech,a river,military,a road,a sports match,police,a city street,smoke,抗议活动,a crowd,屏幕文字",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4528
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4307
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4152
-        },
-        {
-          "label": "a protest",
-          "score": 0.4022
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3979
-        },
-        {
-          "label": "a map",
-          "score": 0.3962
-        },
-        {
-          "label": "a flag",
-          "score": 0.3959
-        },
-        {
-          "label": "a building",
-          "score": 0.3933
-        },
-        {
-          "label": "soccer",
-          "score": 0.3909
-        },
-        {
-          "label": "a speech",
-          "score": 0.39
-        },
-        {
-          "label": "a river",
-          "score": 0.3887
-        },
-        {
-          "label": "military",
-          "score": 0.3886
-        },
-        {
-          "label": "a road",
-          "score": 0.3881
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3869
-        },
-        {
-          "label": "police",
-          "score": 0.3857
-        },
-        {
-          "label": "a city street",
-          "score": 0.3848
-        },
-        {
-          "label": "smoke",
-          "score": 0.3831
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3784
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3765
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3759
         }
       ]
     }
