@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T19:16:45+00:00",
+  "generated_at": "2026-12-23T05:56:57+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "CSPAN3_20261222_015200_POTUS",
-      "title": "after that, we'll hear from president trump at the july 4th salute to america on the national mall, and later, the rescheduled white house correspondents dinner, coming after the f…",
-      "source": "CSPAN3",
-      "date": "2026-12-22T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN3_20261222_015200_POTUS/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN3_20261222_015200_POTUS",
-      "description_zh": "画面候选标签：a protest、a news studio、an explosion、text on screen、a speech、a car、新闻演播室、police、a road、a ship、a horse、flooding",
-      "description_en": "Visual candidate labels: a protest, a news studio, an explosion, text on screen, a speech, a car, 新闻演播室, police, a road, a ship, a horse, flooding",
-      "keywords": "a protest,a news studio,an explosion,text on screen,a speech,a car,新闻演播室,police,a road,a ship,a horse,flooding,a building,military,a train,a crowd,an animal,抗议活动,a river,a truck",
-      "visual_labels": [
-        {
-          "label": "a protest",
-          "score": 0.4253
-        },
-        {
-          "label": "a news studio",
-          "score": 0.4154
-        },
-        {
-          "label": "an explosion",
-          "score": 0.4037
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3915
-        },
-        {
-          "label": "a speech",
-          "score": 0.3908
-        },
-        {
-          "label": "a car",
-          "score": 0.3857
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3688
-        },
-        {
-          "label": "police",
-          "score": 0.3654
-        },
-        {
-          "label": "a road",
-          "score": 0.3604
-        },
-        {
-          "label": "a ship",
-          "score": 0.3568
-        },
-        {
-          "label": "a horse",
-          "score": 0.3552
-        },
-        {
-          "label": "flooding",
-          "score": 0.3533
-        },
-        {
-          "label": "a building",
-          "score": 0.3529
-        },
-        {
-          "label": "military",
-          "score": 0.3527
-        },
-        {
-          "label": "a train",
-          "score": 0.3518
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3506
-        },
-        {
-          "label": "an animal",
-          "score": 0.3495
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3487
-        },
-        {
-          "label": "a river",
-          "score": 0.3487
-        },
-        {
-          "label": "a truck",
-          "score": 0.3474
-        }
-      ]
-    },
-    {
-      "id": "BBCNEWS_20261222_053000_Business_Today",
-      "title": "balancing the books books italy's government receives receives a vote of confidence as as it looks to push through the country's country's budget and how to jazz jazz up your chris…",
+      "id": "BBCNEWS_20261223_020000_Newsday",
+      "title": "russia and ukraine ukraine step up attacks on bridges bridges ahead of the first christmas christmas ceasefire starting on wednesday wednesday night.",
       "source": "BBCNEWS",
-      "date": "2026-12-22T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261222_053000_Business_Today/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261222_053000_Business_Today",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、a building、text on screen、an explosion、屏幕文字、a protest、a crowd、an animal、a car、fire",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, a building, text on screen, an explosion, 屏幕文字, a protest, a crowd, an animal, a car, fire",
-      "keywords": "a news studio,新闻演播室,a speech,a building,text on screen,an explosion,屏幕文字,a protest,a crowd,an animal,a car,fire,an airplane,basketball,a city street,a river,抗议活动,police,a road,smoke",
+      "date": "2026-12-23T00:00:00Z",
+      "image_url": "https://archive.org/services/img/BBCNEWS_20261223_020000_Newsday/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/BBCNEWS_20261223_020000_Newsday",
+      "description_zh": "画面候选标签：a news studio、a building、新闻演播室、a city street、text on screen、an explosion、fire、城市街道、police、建筑物、烟雾、爆炸",
+      "description_en": "Visual candidate labels: a news studio, a building, 新闻演播室, a city street, text on screen, an explosion, fire, 城市街道, police, 建筑物, 烟雾, 爆炸",
+      "keywords": "a news studio,a building,新闻演播室,a city street,text on screen,an explosion,fire,城市街道,police,建筑物,烟雾,爆炸,a protest,屏幕文字,抗议活动,a road,a map,basketball,a speech,a river",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4834
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4009
-        },
-        {
-          "label": "a speech",
-          "score": 0.389
+          "score": 0.4795
         },
         {
           "label": "a building",
-          "score": 0.3888
+          "score": 0.4251
         },
         {
-          "label": "text on screen",
-          "score": 0.3845
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3834
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3702
-        },
-        {
-          "label": "a protest",
-          "score": 0.3675
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3658
-        },
-        {
-          "label": "an animal",
-          "score": 0.3642
-        },
-        {
-          "label": "a car",
-          "score": 0.3642
-        },
-        {
-          "label": "fire",
-          "score": 0.3641
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3628
-        },
-        {
-          "label": "basketball",
-          "score": 0.36
+          "label": "新闻演播室",
+          "score": 0.4163
         },
         {
           "label": "a city street",
-          "score": 0.3571
+          "score": 0.3851
         },
         {
-          "label": "a river",
-          "score": 0.3566
+          "label": "text on screen",
+          "score": 0.3828
         },
         {
-          "label": "抗议活动",
-          "score": 0.3563
+          "label": "an explosion",
+          "score": 0.3811
+        },
+        {
+          "label": "fire",
+          "score": 0.3705
+        },
+        {
+          "label": "城市街道",
+          "score": 0.3695
         },
         {
           "label": "police",
-          "score": 0.3555
+          "score": 0.3675
+        },
+        {
+          "label": "建筑物",
+          "score": 0.3672
+        },
+        {
+          "label": "烟雾",
+          "score": 0.361
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3605
+        },
+        {
+          "label": "a protest",
+          "score": 0.36
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3571
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3556
         },
         {
           "label": "a road",
-          "score": 0.3554
+          "score": 0.3522
         },
         {
-          "label": "smoke",
-          "score": 0.3543
+          "label": "a map",
+          "score": 0.3473
+        },
+        {
+          "label": "basketball",
+          "score": 0.3466
+        },
+        {
+          "label": "a speech",
+          "score": 0.3455
+        },
+        {
+          "label": "a river",
+          "score": 0.3445
         }
       ]
     },
     {
-      "id": "SYRIATV_20261222_043000",
-      "title": "if this dialogue say yes, this exists in is still ongoing now and has included a set of, i mean, one of from the smallest village in syria to the capital damascus, my personal opin…",
-      "source": "SYRIATV",
-      "date": "2026-12-22T00:00:00Z",
-      "image_url": "https://archive.org/services/img/SYRIATV_20261222_043000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/SYRIATV_20261222_043000",
-      "description_zh": "画面候选标签：a protest、a news studio、a speech、text on screen、a flag、an explosion、a building、抗议活动、a sports match、演讲、a crowd、a river",
-      "description_en": "Visual candidate labels: a protest, a news studio, a speech, text on screen, a flag, an explosion, a building, 抗议活动, a sports match, 演讲, a crowd, a river",
-      "keywords": "a protest,a news studio,a speech,text on screen,a flag,an explosion,a building,抗议活动,a sports match,演讲,a crowd,a river,a ship,flooding,fire,屏幕文字,a map,a road,a car,police",
+      "id": "TRTWORLD_20261223_010000_News",
+      "title": "the un appeals for billions of dollars to help with gaza's humanitarian crisis as israeli drone attacks kill five people and when backed report projects famon will hit three areas…",
+      "source": "TRTWORLD",
+      "date": "2026-12-23T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TRTWORLD_20261223_010000_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TRTWORLD_20261223_010000_News",
+      "description_zh": "画面候选标签：a news studio、a city street、a building、text on screen、新闻演播室、城市街道、建筑物、an explosion、running、抗议活动、a road、a ship",
+      "description_en": "Visual candidate labels: a news studio, a city street, a building, text on screen, 新闻演播室, 城市街道, 建筑物, an explosion, running, 抗议活动, a road, a ship",
+      "keywords": "a news studio,a city street,a building,text on screen,新闻演播室,城市街道,建筑物,an explosion,running,抗议活动,a road,a ship,a beach,fire,a crowd,smoke,烟雾,屏幕文字,the countryside,a mountain",
       "visual_labels": [
         {
-          "label": "a protest",
-          "score": 0.4405
-        },
-        {
           "label": "a news studio",
-          "score": 0.4294
+          "score": 0.4023
         },
         {
-          "label": "a speech",
-          "score": 0.3903
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3878
-        },
-        {
-          "label": "a flag",
-          "score": 0.3869
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3749
+          "label": "a city street",
+          "score": 0.3942
         },
         {
           "label": "a building",
-          "score": 0.3714
+          "score": 0.3876
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3755
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3686
+        },
+        {
+          "label": "城市街道",
+          "score": 0.3616
+        },
+        {
+          "label": "建筑物",
+          "score": 0.3602
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3514
+        },
+        {
+          "label": "running",
+          "score": 0.3502
         },
         {
           "label": "抗议活动",
-          "score": 0.371
-        },
-        {
-          "label": "a sports match",
-          "score": 0.365
-        },
-        {
-          "label": "演讲",
-          "score": 0.3625
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3613
-        },
-        {
-          "label": "a river",
-          "score": 0.361
-        },
-        {
-          "label": "a ship",
-          "score": 0.3592
-        },
-        {
-          "label": "flooding",
-          "score": 0.3592
-        },
-        {
-          "label": "fire",
-          "score": 0.3575
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3574
-        },
-        {
-          "label": "a map",
-          "score": 0.3561
+          "score": 0.3497
         },
         {
           "label": "a road",
-          "score": 0.3559
+          "score": 0.3497
         },
         {
-          "label": "a car",
-          "score": 0.3555
+          "label": "a ship",
+          "score": 0.3495
         },
         {
-          "label": "police",
-          "score": 0.3554
+          "label": "a beach",
+          "score": 0.3488
+        },
+        {
+          "label": "fire",
+          "score": 0.3473
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3472
+        },
+        {
+          "label": "smoke",
+          "score": 0.347
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3457
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3457
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3455
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3449
+        }
+      ]
+    },
+    {
+      "id": "MSNOW_20261223_030000_The_Last_Word_With_Lawrence_ODonnell",
+      "title": "you know, two of the movies that won he was in, and one, he was in and directed that are my, my, one of my favorite movies, in the line of fire.",
+      "source": "MSNOW",
+      "date": "2026-12-23T00:00:00Z",
+      "image_url": "https://archive.org/services/img/MSNOW_20261223_030000_The_Last_Word_With_Lawrence_ODonnell/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/MSNOW_20261223_030000_The_Last_Word_With_Lawrence_ODonnell",
+      "description_zh": "画面候选标签：a news studio、a protest、an explosion、新闻演播室、a speech、text on screen、fire、a building、a forest、flooding、the countryside、抗议活动",
+      "description_en": "Visual candidate labels: a news studio, a protest, an explosion, 新闻演播室, a speech, text on screen, fire, a building, a forest, flooding, the countryside, 抗议活动",
+      "keywords": "a news studio,a protest,an explosion,新闻演播室,a speech,text on screen,fire,a building,a forest,flooding,the countryside,抗议活动,smoke,a truck,a city street,a mountain,a road,a train,a ship,a river",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4404
+        },
+        {
+          "label": "a protest",
+          "score": 0.4122
+        },
+        {
+          "label": "an explosion",
+          "score": 0.407
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3996
+        },
+        {
+          "label": "a speech",
+          "score": 0.3928
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3868
+        },
+        {
+          "label": "fire",
+          "score": 0.3845
+        },
+        {
+          "label": "a building",
+          "score": 0.3766
+        },
+        {
+          "label": "a forest",
+          "score": 0.3747
+        },
+        {
+          "label": "flooding",
+          "score": 0.3697
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3695
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3685
+        },
+        {
+          "label": "smoke",
+          "score": 0.368
+        },
+        {
+          "label": "a truck",
+          "score": 0.367
+        },
+        {
+          "label": "a city street",
+          "score": 0.3603
+        },
+        {
+          "label": "a mountain",
+          "score": 0.359
+        },
+        {
+          "label": "a road",
+          "score": 0.3565
+        },
+        {
+          "label": "a train",
+          "score": 0.3549
+        },
+        {
+          "label": "a ship",
+          "score": 0.3541
+        },
+        {
+          "label": "a river",
+          "score": 0.35
         }
       ]
     }
