@@ -1,7 +1,287 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T00:19:03+00:00",
+  "generated_at": "2026-12-24T07:24:45+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 0,
-  "items": []
+  "records": 3,
+  "items": [
+    {
+      "id": "CSPAN3_20261224_002000_America_250_Author_Louisa_Thomas_on_Louisa_Adams",
+      "title": "president woodrow wilson outlined his 14 points for international relations, centering around the concept of self-determination, which adams had championed in his july 4th speech.",
+      "source": "CSPAN3",
+      "date": "2026-12-24T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261224_002000_America_250_Author_Louisa_Thomas_on_Louisa_Adams/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261224_002000_America_250_Author_Louisa_Thomas_on_Louisa_Adams",
+      "description_zh": "画面候选标签：a mountain、a forest、a building、a map、the countryside、a news studio、an explosion、a road、a river、military、a ship、smoke",
+      "description_en": "Visual candidate labels: a mountain, a forest, a building, a map, the countryside, a news studio, an explosion, a road, a river, military, a ship, smoke",
+      "keywords": "a mountain,a forest,a building,a map,the countryside,a news studio,an explosion,a road,a river,military,a ship,smoke,an airplane,a city street,a horse,a truck,a train,a beach,an animal,a crowd",
+      "visual_labels": [
+        {
+          "label": "a mountain",
+          "score": 0.4376
+        },
+        {
+          "label": "a forest",
+          "score": 0.4213
+        },
+        {
+          "label": "a building",
+          "score": 0.4093
+        },
+        {
+          "label": "a map",
+          "score": 0.4028
+        },
+        {
+          "label": "the countryside",
+          "score": 0.4025
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4014
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3986
+        },
+        {
+          "label": "a road",
+          "score": 0.3979
+        },
+        {
+          "label": "a river",
+          "score": 0.3971
+        },
+        {
+          "label": "military",
+          "score": 0.3969
+        },
+        {
+          "label": "a ship",
+          "score": 0.3925
+        },
+        {
+          "label": "smoke",
+          "score": 0.3906
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3887
+        },
+        {
+          "label": "a city street",
+          "score": 0.3833
+        },
+        {
+          "label": "a horse",
+          "score": 0.3821
+        },
+        {
+          "label": "a truck",
+          "score": 0.3821
+        },
+        {
+          "label": "a train",
+          "score": 0.3819
+        },
+        {
+          "label": "a beach",
+          "score": 0.381
+        },
+        {
+          "label": "an animal",
+          "score": 0.3809
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3809
+        }
+      ]
+    },
+    {
+      "id": "ALJAZ_20261224_000000",
+      "title": "depriving people to start life, covering up the truth, taking matters into their own people in power and covers the use and abuse of power around the world on that and just the the…",
+      "source": "ALJAZ",
+      "date": "2026-12-24T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261224_000000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261224_000000",
+      "description_zh": "画面候选标签：a road、running、fire、a forest、the countryside、text on screen、flooding、a map、a river、an animal、an explosion、a mountain",
+      "description_en": "Visual candidate labels: a road, running, fire, a forest, the countryside, text on screen, flooding, a map, a river, an animal, an explosion, a mountain",
+      "keywords": "a road,running,fire,a forest,the countryside,text on screen,flooding,a map,a river,an animal,an explosion,a mountain,a city street,smoke,屏幕文字,烟雾,森林,乡村,奔跑,police",
+      "visual_labels": [
+        {
+          "label": "a road",
+          "score": 0.4234
+        },
+        {
+          "label": "running",
+          "score": 0.4195
+        },
+        {
+          "label": "fire",
+          "score": 0.4144
+        },
+        {
+          "label": "a forest",
+          "score": 0.4111
+        },
+        {
+          "label": "the countryside",
+          "score": 0.4019
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3971
+        },
+        {
+          "label": "flooding",
+          "score": 0.3942
+        },
+        {
+          "label": "a map",
+          "score": 0.389
+        },
+        {
+          "label": "a river",
+          "score": 0.3859
+        },
+        {
+          "label": "an animal",
+          "score": 0.3833
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3831
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3812
+        },
+        {
+          "label": "a city street",
+          "score": 0.3801
+        },
+        {
+          "label": "smoke",
+          "score": 0.3797
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3772
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3769
+        },
+        {
+          "label": "森林",
+          "score": 0.374
+        },
+        {
+          "label": "乡村",
+          "score": 0.3732
+        },
+        {
+          "label": "奔跑",
+          "score": 0.3728
+        },
+        {
+          "label": "police",
+          "score": 0.3705
+        }
+      ]
+    },
+    {
+      "id": "PHOENIXTV_20261224_000000",
+      "title": "starting from macro policies , we conduct in-depth exploration , and then from an industry perspective , micro-decode and grasp the overall situation of china's financial economy .",
+      "source": "PHOENIXTV",
+      "date": "2026-12-24T00:00:00Z",
+      "image_url": "https://archive.org/services/img/PHOENIXTV_20261224_000000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/PHOENIXTV_20261224_000000",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、an explosion、a train、屏幕文字、演讲、烟雾、抗议活动、体育比赛、a sports match、爆炸",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, an explosion, a train, 屏幕文字, 演讲, 烟雾, 抗议活动, 体育比赛, a sports match, 爆炸",
+      "keywords": "a news studio,新闻演播室,text on screen,an explosion,a train,屏幕文字,演讲,烟雾,抗议活动,体育比赛,a sports match,爆炸,a protest,an airplane,police,a ship,running,a map,人群,a speech",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4139
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.4127
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3918
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3886
+        },
+        {
+          "label": "a train",
+          "score": 0.3691
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3673
+        },
+        {
+          "label": "演讲",
+          "score": 0.3571
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3527
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3526
+        },
+        {
+          "label": "体育比赛",
+          "score": 0.3526
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3507
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3504
+        },
+        {
+          "label": "a protest",
+          "score": 0.3492
+        },
+        {
+          "label": "an airplane",
+          "score": 0.349
+        },
+        {
+          "label": "police",
+          "score": 0.349
+        },
+        {
+          "label": "a ship",
+          "score": 0.3488
+        },
+        {
+          "label": "running",
+          "score": 0.3459
+        },
+        {
+          "label": "a map",
+          "score": 0.3449
+        },
+        {
+          "label": "人群",
+          "score": 0.3441
+        },
+        {
+          "label": "a speech",
+          "score": 0.3439
+        }
+      ]
+    }
+  ]
 }
