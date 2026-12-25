@@ -1,192 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T01:24:02+00:00",
+  "generated_at": "2026-12-25T16:33:10+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 2,
+  "records": 3,
   "items": [
     {
-      "id": "ALJAZ_20261225_000000",
-      "title": "if this is a game changer form allows that summarize campaigners are concerned about the environmental impact of unregulated mining for now the rashes on as thousands choose what t…",
-      "source": "ALJAZ",
+      "id": "BBCNEWS_20261225_083000_Review_2026",
+      "title": "a two-day ceasefire ceasefire between ukraine and russia russia continues to hold as both both sides report some violations violations along the front line.",
+      "source": "BBCNEWS",
       "date": "2026-12-25T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261225_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261225_000000",
-      "description_zh": "画面候选标签：flooding、a crowd、a protest、text on screen、an explosion、a river、a news studio、a beach、a speech、a building、police、a map",
-      "description_en": "Visual candidate labels: flooding, a crowd, a protest, text on screen, an explosion, a river, a news studio, a beach, a speech, a building, police, a map",
-      "keywords": "flooding,a crowd,a protest,text on screen,an explosion,a river,a news studio,a beach,a speech,a building,police,a map,a train,a road,洪水,a ship,a truck,抗议活动,fire,running",
+      "image_url": "https://archive.org/services/img/BBCNEWS_20261225_083000_Review_2026/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/BBCNEWS_20261225_083000_Review_2026",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a city street、a building、text on screen、a protest、a road、an explosion、屏幕文字、城市街道、a flag、a crowd",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a city street, a building, text on screen, a protest, a road, an explosion, 屏幕文字, 城市街道, a flag, a crowd",
+      "keywords": "a news studio,新闻演播室,a city street,a building,text on screen,a protest,a road,an explosion,屏幕文字,城市街道,a flag,a crowd,a sports match,a speech,抗议活动,police,a car,the countryside,a map,basketball",
       "visual_labels": [
         {
-          "label": "flooding",
-          "score": 0.4505
-        },
-        {
-          "label": "a crowd",
-          "score": 0.4048
-        },
-        {
-          "label": "a protest",
-          "score": 0.4046
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3964
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3946
-        },
-        {
-          "label": "a river",
-          "score": 0.3871
-        },
-        {
           "label": "a news studio",
-          "score": 0.3742
+          "score": 0.4748
         },
         {
-          "label": "a beach",
-          "score": 0.374
+          "label": "新闻演播室",
+          "score": 0.4119
         },
         {
-          "label": "a speech",
-          "score": 0.373
+          "label": "a city street",
+          "score": 0.4114
         },
         {
           "label": "a building",
-          "score": 0.3712
+          "score": 0.4078
         },
         {
-          "label": "police",
-          "score": 0.3679
+          "label": "text on screen",
+          "score": 0.4039
         },
         {
-          "label": "a map",
-          "score": 0.3677
-        },
-        {
-          "label": "a train",
-          "score": 0.3659
+          "label": "a protest",
+          "score": 0.4003
         },
         {
           "label": "a road",
-          "score": 0.3631
+          "score": 0.3932
         },
         {
-          "label": "洪水",
-          "score": 0.3623
+          "label": "an explosion",
+          "score": 0.3857
         },
         {
-          "label": "a ship",
-          "score": 0.3616
+          "label": "屏幕文字",
+          "score": 0.3731
         },
         {
-          "label": "a truck",
-          "score": 0.3607
+          "label": "城市街道",
+          "score": 0.3727
+        },
+        {
+          "label": "a flag",
+          "score": 0.3727
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3725
+        },
+        {
+          "label": "a sports match",
+          "score": 0.369
+        },
+        {
+          "label": "a speech",
+          "score": 0.3687
         },
         {
           "label": "抗议活动",
-          "score": 0.3586
+          "score": 0.3641
         },
         {
-          "label": "fire",
-          "score": 0.3573
+          "label": "police",
+          "score": 0.3635
         },
         {
-          "label": "running",
-          "score": 0.3545
+          "label": "a car",
+          "score": 0.3608
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3608
+        },
+        {
+          "label": "a map",
+          "score": 0.3587
+        },
+        {
+          "label": "basketball",
+          "score": 0.3584
         }
       ]
     },
     {
-      "id": "KNTV_20261225_000000_NBC_Nightly_News_With_Tom_Llamas",
-      "title": "jet going off the taxiway in heavy snow with nearly 200 people aboard.",
-      "source": "KNTV",
+      "id": "CSPAN3_20261225_020200_Annie_Jacobsen_Biological_War_-_A_Scenario",
+      "title": "c-span brought millions of americans closer to the work of their government, deepening their engagement with the democratic process.",
+      "source": "CSPAN3",
       "date": "2026-12-25T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KNTV_20261225_000000_NBC_Nightly_News_With_Tom_Llamas/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KNTV_20261225_000000_NBC_Nightly_News_With_Tom_Llamas",
-      "description_zh": "画面候选标签：text on screen、a news studio、an explosion、屏幕文字、a building、a speech、fire、新闻演播室、the countryside、flooding、a sports match、smoke",
-      "description_en": "Visual candidate labels: text on screen, a news studio, an explosion, 屏幕文字, a building, a speech, fire, 新闻演播室, the countryside, flooding, a sports match, smoke",
-      "keywords": "text on screen,a news studio,an explosion,屏幕文字,a building,a speech,fire,新闻演播室,the countryside,flooding,a sports match,smoke,an airplane,人,a horse,演讲,running,火灾,an animal,人群",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261225_020200_Annie_Jacobsen_Biological_War_-_A_Scenario/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261225_020200_Annie_Jacobsen_Biological_War_-_A_Scenario",
+      "description_zh": "画面候选标签：a news studio、a speech、a protest、an explosion、新闻演播室、a building、a mountain、smoke、text on screen、a crowd、an animal、flooding",
+      "description_en": "Visual candidate labels: a news studio, a speech, a protest, an explosion, 新闻演播室, a building, a mountain, smoke, text on screen, a crowd, an animal, flooding",
+      "keywords": "a news studio,a speech,a protest,an explosion,新闻演播室,a building,a mountain,smoke,text on screen,a crowd,an animal,flooding,抗议活动,a river,a beach,a ship,演讲,a train,a truck,屏幕文字",
       "visual_labels": [
         {
-          "label": "text on screen",
-          "score": 0.387
-        },
-        {
           "label": "a news studio",
-          "score": 0.3739
-        },
-        {
-          "label": "an explosion",
-          "score": 0.372
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3708
-        },
-        {
-          "label": "a building",
-          "score": 0.3659
+          "score": 0.4516
         },
         {
           "label": "a speech",
-          "score": 0.3536
+          "score": 0.4224
         },
         {
-          "label": "fire",
-          "score": 0.3524
+          "label": "a protest",
+          "score": 0.4135
+        },
+        {
+          "label": "an explosion",
+          "score": 0.4076
         },
         {
           "label": "新闻演播室",
-          "score": 0.3463
+          "score": 0.3856
         },
         {
-          "label": "the countryside",
-          "score": 0.3413
+          "label": "a building",
+          "score": 0.3703
         },
         {
-          "label": "flooding",
-          "score": 0.3413
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3404
+          "label": "a mountain",
+          "score": 0.3679
         },
         {
           "label": "smoke",
-          "score": 0.3325
+          "score": 0.3668
         },
         {
-          "label": "an airplane",
-          "score": 0.3316
+          "label": "text on screen",
+          "score": 0.3649
         },
         {
-          "label": "人",
-          "score": 0.3292
-        },
-        {
-          "label": "a horse",
-          "score": 0.3286
-        },
-        {
-          "label": "演讲",
-          "score": 0.3254
-        },
-        {
-          "label": "running",
-          "score": 0.3248
-        },
-        {
-          "label": "火灾",
-          "score": 0.3247
+          "label": "a crowd",
+          "score": 0.3599
         },
         {
           "label": "an animal",
-          "score": 0.3237
+          "score": 0.3589
         },
         {
-          "label": "人群",
-          "score": 0.3231
+          "label": "flooding",
+          "score": 0.3563
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.356
+        },
+        {
+          "label": "a river",
+          "score": 0.3539
+        },
+        {
+          "label": "a beach",
+          "score": 0.3517
+        },
+        {
+          "label": "a ship",
+          "score": 0.3515
+        },
+        {
+          "label": "演讲",
+          "score": 0.3483
+        },
+        {
+          "label": "a train",
+          "score": 0.3476
+        },
+        {
+          "label": "a truck",
+          "score": 0.3469
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.346
+        }
+      ]
+    },
+    {
+      "id": "ALJAZ_20261225_030000",
+      "title": "people are killed and 7 injured officer cox place and the syrian capital of damascus.",
+      "source": "ALJAZ",
+      "date": "2026-12-25T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261225_030000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261225_030000",
+      "description_zh": "画面候选标签：an explosion、a building、flooding、a news studio、fire、a protest、police、抗议活动、running、text on screen、a city street、a speech",
+      "description_en": "Visual candidate labels: an explosion, a building, flooding, a news studio, fire, a protest, police, 抗议活动, running, text on screen, a city street, a speech",
+      "keywords": "an explosion,a building,flooding,a news studio,fire,a protest,police,抗议活动,running,text on screen,a city street,a speech,smoke,a road,爆炸,洪水,a map,soccer,警察,military",
+      "visual_labels": [
+        {
+          "label": "an explosion",
+          "score": 0.4314
+        },
+        {
+          "label": "a building",
+          "score": 0.4032
+        },
+        {
+          "label": "flooding",
+          "score": 0.3931
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3924
+        },
+        {
+          "label": "fire",
+          "score": 0.375
+        },
+        {
+          "label": "a protest",
+          "score": 0.3739
+        },
+        {
+          "label": "police",
+          "score": 0.3732
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.369
+        },
+        {
+          "label": "running",
+          "score": 0.3659
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3653
+        },
+        {
+          "label": "a city street",
+          "score": 0.3614
+        },
+        {
+          "label": "a speech",
+          "score": 0.3614
+        },
+        {
+          "label": "smoke",
+          "score": 0.3565
+        },
+        {
+          "label": "a road",
+          "score": 0.3552
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3535
+        },
+        {
+          "label": "洪水",
+          "score": 0.3527
+        },
+        {
+          "label": "a map",
+          "score": 0.3497
+        },
+        {
+          "label": "soccer",
+          "score": 0.3414
+        },
+        {
+          "label": "警察",
+          "score": 0.3383
+        },
+        {
+          "label": "military",
+          "score": 0.3382
         }
       ]
     }
