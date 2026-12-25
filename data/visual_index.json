@@ -1,285 +1,192 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T21:17:13+00:00",
+  "generated_at": "2026-12-25T01:24:02+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 3,
+  "records": 2,
   "items": [
     {
-      "id": "CSPAN3_20261224_002000_America_250_Author_Louisa_Thomas_on_Louisa_Adams",
-      "title": "president woodrow wilson outlined his 14 points for international relations, centering around the concept of self-determination, which adams had championed in his july 4th speech.",
-      "source": "CSPAN3",
-      "date": "2026-12-24T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN3_20261224_002000_America_250_Author_Louisa_Thomas_on_Louisa_Adams/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN3_20261224_002000_America_250_Author_Louisa_Thomas_on_Louisa_Adams",
-      "description_zh": "画面候选标签：a mountain、a forest、a building、a map、the countryside、a news studio、an explosion、a road、a river、military、a ship、smoke",
-      "description_en": "Visual candidate labels: a mountain, a forest, a building, a map, the countryside, a news studio, an explosion, a road, a river, military, a ship, smoke",
-      "keywords": "a mountain,a forest,a building,a map,the countryside,a news studio,an explosion,a road,a river,military,a ship,smoke,an airplane,a city street,a horse,a truck,a train,a beach,an animal,a crowd",
+      "id": "ALJAZ_20261225_000000",
+      "title": "if this is a game changer form allows that summarize campaigners are concerned about the environmental impact of unregulated mining for now the rashes on as thousands choose what t…",
+      "source": "ALJAZ",
+      "date": "2026-12-25T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261225_000000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261225_000000",
+      "description_zh": "画面候选标签：flooding、a crowd、a protest、text on screen、an explosion、a river、a news studio、a beach、a speech、a building、police、a map",
+      "description_en": "Visual candidate labels: flooding, a crowd, a protest, text on screen, an explosion, a river, a news studio, a beach, a speech, a building, police, a map",
+      "keywords": "flooding,a crowd,a protest,text on screen,an explosion,a river,a news studio,a beach,a speech,a building,police,a map,a train,a road,洪水,a ship,a truck,抗议活动,fire,running",
       "visual_labels": [
         {
-          "label": "a mountain",
-          "score": 0.4376
-        },
-        {
-          "label": "a forest",
-          "score": 0.4213
-        },
-        {
-          "label": "a building",
-          "score": 0.4093
-        },
-        {
-          "label": "a map",
-          "score": 0.4028
-        },
-        {
-          "label": "the countryside",
-          "score": 0.4025
-        },
-        {
-          "label": "a news studio",
-          "score": 0.4014
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3986
-        },
-        {
-          "label": "a road",
-          "score": 0.3979
-        },
-        {
-          "label": "a river",
-          "score": 0.3971
-        },
-        {
-          "label": "military",
-          "score": 0.3969
-        },
-        {
-          "label": "a ship",
-          "score": 0.3925
-        },
-        {
-          "label": "smoke",
-          "score": 0.3906
-        },
-        {
-          "label": "an airplane",
-          "score": 0.3887
-        },
-        {
-          "label": "a city street",
-          "score": 0.3833
-        },
-        {
-          "label": "a horse",
-          "score": 0.3821
-        },
-        {
-          "label": "a truck",
-          "score": 0.3821
-        },
-        {
-          "label": "a train",
-          "score": 0.3819
-        },
-        {
-          "label": "a beach",
-          "score": 0.381
-        },
-        {
-          "label": "an animal",
-          "score": 0.3809
+          "label": "flooding",
+          "score": 0.4505
         },
         {
           "label": "a crowd",
-          "score": 0.3809
-        }
-      ]
-    },
-    {
-      "id": "ALJAZ_20261224_000000",
-      "title": "depriving people to start life, covering up the truth, taking matters into their own people in power and covers the use and abuse of power around the world on that and just the the…",
-      "source": "ALJAZ",
-      "date": "2026-12-24T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALJAZ_20261224_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALJAZ_20261224_000000",
-      "description_zh": "画面候选标签：a road、running、fire、a forest、the countryside、text on screen、flooding、a map、a river、an animal、an explosion、a mountain",
-      "description_en": "Visual candidate labels: a road, running, fire, a forest, the countryside, text on screen, flooding, a map, a river, an animal, an explosion, a mountain",
-      "keywords": "a road,running,fire,a forest,the countryside,text on screen,flooding,a map,a river,an animal,an explosion,a mountain,a city street,smoke,屏幕文字,烟雾,森林,乡村,奔跑,police",
-      "visual_labels": [
-        {
-          "label": "a road",
-          "score": 0.4234
-        },
-        {
-          "label": "running",
-          "score": 0.4195
-        },
-        {
-          "label": "fire",
-          "score": 0.4144
-        },
-        {
-          "label": "a forest",
-          "score": 0.4111
-        },
-        {
-          "label": "the countryside",
-          "score": 0.4019
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3971
-        },
-        {
-          "label": "flooding",
-          "score": 0.3942
-        },
-        {
-          "label": "a map",
-          "score": 0.389
-        },
-        {
-          "label": "a river",
-          "score": 0.3859
-        },
-        {
-          "label": "an animal",
-          "score": 0.3833
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3831
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3812
-        },
-        {
-          "label": "a city street",
-          "score": 0.3801
-        },
-        {
-          "label": "smoke",
-          "score": 0.3797
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3772
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3769
-        },
-        {
-          "label": "森林",
-          "score": 0.374
-        },
-        {
-          "label": "乡村",
-          "score": 0.3732
-        },
-        {
-          "label": "奔跑",
-          "score": 0.3728
-        },
-        {
-          "label": "police",
-          "score": 0.3705
-        }
-      ]
-    },
-    {
-      "id": "PHOENIXTV_20261224_000000",
-      "title": "starting from macro policies , we conduct in-depth exploration , and then from an industry perspective , micro-decode and grasp the overall situation of china's financial economy .",
-      "source": "PHOENIXTV",
-      "date": "2026-12-24T00:00:00Z",
-      "image_url": "https://archive.org/services/img/PHOENIXTV_20261224_000000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/PHOENIXTV_20261224_000000",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、an explosion、a train、屏幕文字、演讲、烟雾、抗议活动、体育比赛、a sports match、爆炸",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, an explosion, a train, 屏幕文字, 演讲, 烟雾, 抗议活动, 体育比赛, a sports match, 爆炸",
-      "keywords": "a news studio,新闻演播室,text on screen,an explosion,a train,屏幕文字,演讲,烟雾,抗议活动,体育比赛,a sports match,爆炸,a protest,an airplane,police,a ship,running,a map,人群,a speech",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4139
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4127
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3918
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3886
-        },
-        {
-          "label": "a train",
-          "score": 0.3691
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3673
-        },
-        {
-          "label": "演讲",
-          "score": 0.3571
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3527
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3526
-        },
-        {
-          "label": "体育比赛",
-          "score": 0.3526
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3507
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3504
+          "score": 0.4048
         },
         {
           "label": "a protest",
-          "score": 0.3492
+          "score": 0.4046
         },
         {
-          "label": "an airplane",
-          "score": 0.349
+          "label": "text on screen",
+          "score": 0.3964
         },
         {
-          "label": "police",
-          "score": 0.349
+          "label": "an explosion",
+          "score": 0.3946
         },
         {
-          "label": "a ship",
-          "score": 0.3488
+          "label": "a river",
+          "score": 0.3871
         },
         {
-          "label": "running",
-          "score": 0.3459
+          "label": "a news studio",
+          "score": 0.3742
         },
         {
-          "label": "a map",
-          "score": 0.3449
-        },
-        {
-          "label": "人群",
-          "score": 0.3441
+          "label": "a beach",
+          "score": 0.374
         },
         {
           "label": "a speech",
-          "score": 0.3439
+          "score": 0.373
+        },
+        {
+          "label": "a building",
+          "score": 0.3712
+        },
+        {
+          "label": "police",
+          "score": 0.3679
+        },
+        {
+          "label": "a map",
+          "score": 0.3677
+        },
+        {
+          "label": "a train",
+          "score": 0.3659
+        },
+        {
+          "label": "a road",
+          "score": 0.3631
+        },
+        {
+          "label": "洪水",
+          "score": 0.3623
+        },
+        {
+          "label": "a ship",
+          "score": 0.3616
+        },
+        {
+          "label": "a truck",
+          "score": 0.3607
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3586
+        },
+        {
+          "label": "fire",
+          "score": 0.3573
+        },
+        {
+          "label": "running",
+          "score": 0.3545
+        }
+      ]
+    },
+    {
+      "id": "KNTV_20261225_000000_NBC_Nightly_News_With_Tom_Llamas",
+      "title": "jet going off the taxiway in heavy snow with nearly 200 people aboard.",
+      "source": "KNTV",
+      "date": "2026-12-25T00:00:00Z",
+      "image_url": "https://archive.org/services/img/KNTV_20261225_000000_NBC_Nightly_News_With_Tom_Llamas/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/KNTV_20261225_000000_NBC_Nightly_News_With_Tom_Llamas",
+      "description_zh": "画面候选标签：text on screen、a news studio、an explosion、屏幕文字、a building、a speech、fire、新闻演播室、the countryside、flooding、a sports match、smoke",
+      "description_en": "Visual candidate labels: text on screen, a news studio, an explosion, 屏幕文字, a building, a speech, fire, 新闻演播室, the countryside, flooding, a sports match, smoke",
+      "keywords": "text on screen,a news studio,an explosion,屏幕文字,a building,a speech,fire,新闻演播室,the countryside,flooding,a sports match,smoke,an airplane,人,a horse,演讲,running,火灾,an animal,人群",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.387
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3739
+        },
+        {
+          "label": "an explosion",
+          "score": 0.372
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3708
+        },
+        {
+          "label": "a building",
+          "score": 0.3659
+        },
+        {
+          "label": "a speech",
+          "score": 0.3536
+        },
+        {
+          "label": "fire",
+          "score": 0.3524
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3463
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3413
+        },
+        {
+          "label": "flooding",
+          "score": 0.3413
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3404
+        },
+        {
+          "label": "smoke",
+          "score": 0.3325
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3316
+        },
+        {
+          "label": "人",
+          "score": 0.3292
+        },
+        {
+          "label": "a horse",
+          "score": 0.3286
+        },
+        {
+          "label": "演讲",
+          "score": 0.3254
+        },
+        {
+          "label": "running",
+          "score": 0.3248
+        },
+        {
+          "label": "火灾",
+          "score": 0.3247
+        },
+        {
+          "label": "an animal",
+          "score": 0.3237
+        },
+        {
+          "label": "人群",
+          "score": 0.3231
         }
       ]
     }
