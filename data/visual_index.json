@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T09:52:52+00:00",
+  "generated_at": "2026-12-26T20:51:46+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
@@ -98,188 +98,188 @@
       ]
     },
     {
-      "id": "TTV_20261226_010000",
-      "title": "。 this fire broke out on the evening of the 25th at 10:52 pm on the second floor of a residential building on zhongzhen road in luzhou district, new taipei city.",
-      "source": "TTV",
+      "id": "BBCNEWS_20261226_060000_BBC_News",
+      "title": "of explosions rock keve as the christmas ceasefire between russia and ukraine comes to an end.",
+      "source": "BBCNEWS",
       "date": "2026-12-26T00:00:00Z",
-      "image_url": "https://archive.org/services/img/TTV_20261226_010000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/TTV_20261226_010000",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、屏幕文字、text on screen、a speech、烟雾、a river、人群、抗议活动、人、演讲、a train",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, 屏幕文字, text on screen, a speech, 烟雾, a river, 人群, 抗议活动, 人, 演讲, a train",
-      "keywords": "a news studio,新闻演播室,屏幕文字,text on screen,a speech,烟雾,a river,人群,抗议活动,人,演讲,a train,a protest,a mountain,fire,乡村,城市街道,a flag,a map,动物",
+      "image_url": "https://archive.org/services/img/BBCNEWS_20261226_060000_BBC_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/BBCNEWS_20261226_060000_BBC_News",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a building、text on screen、an explosion、a flag、a protest、police、fire、a city street、屏幕文字、basketball",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a building, text on screen, an explosion, a flag, a protest, police, fire, a city street, 屏幕文字, basketball",
+      "keywords": "a news studio,新闻演播室,a building,text on screen,an explosion,a flag,a protest,police,fire,a city street,屏幕文字,basketball,烟雾,建筑物,a river,a road,抗议活动,a speech,an animal,a crowd",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.3952
+          "score": 0.4747
         },
         {
           "label": "新闻演播室",
-          "score": 0.3729
+          "score": 0.4221
         },
         {
-          "label": "屏幕文字",
-          "score": 0.3336
+          "label": "a building",
+          "score": 0.4197
         },
         {
           "label": "text on screen",
-          "score": 0.3287
+          "score": 0.3796
         },
         {
-          "label": "a speech",
-          "score": 0.3101
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3098
-        },
-        {
-          "label": "a river",
-          "score": 0.2989
-        },
-        {
-          "label": "人群",
-          "score": 0.2964
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.2944
-        },
-        {
-          "label": "人",
-          "score": 0.294
-        },
-        {
-          "label": "演讲",
-          "score": 0.2936
-        },
-        {
-          "label": "a train",
-          "score": 0.2914
-        },
-        {
-          "label": "a protest",
-          "score": 0.2871
-        },
-        {
-          "label": "a mountain",
-          "score": 0.2863
-        },
-        {
-          "label": "fire",
-          "score": 0.2852
-        },
-        {
-          "label": "乡村",
-          "score": 0.2834
-        },
-        {
-          "label": "城市街道",
-          "score": 0.2823
+          "label": "an explosion",
+          "score": 0.3787
         },
         {
           "label": "a flag",
-          "score": 0.2782
+          "score": 0.3753
         },
         {
-          "label": "a map",
-          "score": 0.2761
+          "label": "a protest",
+          "score": 0.3719
         },
         {
-          "label": "动物",
-          "score": 0.276
+          "label": "police",
+          "score": 0.3711
+        },
+        {
+          "label": "fire",
+          "score": 0.3695
+        },
+        {
+          "label": "a city street",
+          "score": 0.3685
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3653
+        },
+        {
+          "label": "basketball",
+          "score": 0.3637
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3623
+        },
+        {
+          "label": "建筑物",
+          "score": 0.3603
+        },
+        {
+          "label": "a river",
+          "score": 0.3595
+        },
+        {
+          "label": "a road",
+          "score": 0.359
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3588
+        },
+        {
+          "label": "a speech",
+          "score": 0.3557
+        },
+        {
+          "label": "an animal",
+          "score": 0.3556
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3555
         }
       ]
     },
     {
-      "id": "ALARABIYA_20261226_020000",
-      "title": "al arabiya sources reported that a high-level iraqi political and security delegation will travel of course, if a number of today to tehran on a mandate from the iraqi government t…",
-      "source": "ALARABIYA",
+      "id": "DR1_20261226_013000",
+      "title": "according to the finns, it does not seem that the russians intended to hit inside finnish territory, and the incident shows above all that the finns had the situation completely un…",
+      "source": "DR1",
       "date": "2026-12-26T00:00:00Z",
-      "image_url": "https://archive.org/services/img/ALARABIYA_20261226_020000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/ALARABIYA_20261226_020000",
-      "description_zh": "画面候选标签：a news studio、a building、text on screen、新闻演播室、a flag、running、a protest、屏幕文字、a train、fire、a crowd、military",
-      "description_en": "Visual candidate labels: a news studio, a building, text on screen, 新闻演播室, a flag, running, a protest, 屏幕文字, a train, fire, a crowd, military",
-      "keywords": "a news studio,a building,text on screen,新闻演播室,a flag,running,a protest,屏幕文字,a train,fire,a crowd,military,演讲,a map,a river,police,抗议活动,a mountain,flooding,a ship",
+      "image_url": "https://archive.org/services/img/DR1_20261226_013000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DR1_20261226_013000",
+      "description_zh": "画面候选标签：a news studio、a flag、a protest、text on screen、a speech、an explosion、抗议活动、fire、a crowd、flooding、police、屏幕文字",
+      "description_en": "Visual candidate labels: a news studio, a flag, a protest, text on screen, a speech, an explosion, 抗议活动, fire, a crowd, flooding, police, 屏幕文字",
+      "keywords": "a news studio,a flag,a protest,text on screen,a speech,an explosion,抗议活动,fire,a crowd,flooding,police,屏幕文字,a building,新闻演播室,a forest,a river,a car,a road,a ship,a mountain",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.4191
-        },
-        {
-          "label": "a building",
-          "score": 0.3956
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3927
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3811
+          "score": 0.422
         },
         {
           "label": "a flag",
-          "score": 0.3804
-        },
-        {
-          "label": "running",
-          "score": 0.378
+          "score": 0.4206
         },
         {
           "label": "a protest",
-          "score": 0.3763
+          "score": 0.4153
         },
         {
-          "label": "屏幕文字",
-          "score": 0.3751
+          "label": "text on screen",
+          "score": 0.3933
         },
         {
-          "label": "a train",
-          "score": 0.3743
+          "label": "a speech",
+          "score": 0.3929
         },
         {
-          "label": "fire",
-          "score": 0.3738
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3697
-        },
-        {
-          "label": "military",
-          "score": 0.3617
-        },
-        {
-          "label": "演讲",
-          "score": 0.3608
-        },
-        {
-          "label": "a map",
-          "score": 0.3604
-        },
-        {
-          "label": "a river",
-          "score": 0.3589
-        },
-        {
-          "label": "police",
-          "score": 0.3587
+          "label": "an explosion",
+          "score": 0.3915
         },
         {
           "label": "抗议活动",
-          "score": 0.3583
+          "score": 0.3807
         },
         {
-          "label": "a mountain",
-          "score": 0.3583
+          "label": "fire",
+          "score": 0.374
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3739
         },
         {
           "label": "flooding",
-          "score": 0.3574
+          "score": 0.3724
+        },
+        {
+          "label": "police",
+          "score": 0.364
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3626
+        },
+        {
+          "label": "a building",
+          "score": 0.3624
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3596
+        },
+        {
+          "label": "a forest",
+          "score": 0.3596
+        },
+        {
+          "label": "a river",
+          "score": 0.3579
+        },
+        {
+          "label": "a car",
+          "score": 0.3563
+        },
+        {
+          "label": "a road",
+          "score": 0.3562
         },
         {
           "label": "a ship",
-          "score": 0.3522
+          "score": 0.3559
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3495
         }
       ]
     }
