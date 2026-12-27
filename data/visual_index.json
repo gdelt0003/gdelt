@@ -1,99 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T00:42:58+00:00",
+  "generated_at": "2026-12-27T07:10:01+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 1,
+  "records": 3,
   "items": [
     {
-      "id": "DW_20261227_000000_DW_News",
-      "title": "so if the if i haven't met sandy, would probably still be a police officer the show fucking live up to my father in law's expectation.",
-      "source": "DW",
+      "id": "CSPAN3_20261227_015500_Ken_Grossinger_Art_Works_With_Actor_Jane_Fonda",
+      "title": "uh, when you look at the elected officials who are using great replacement theory to claim power or maintain power, or justify authoritarian grabs from the president of the united…",
+      "source": "CSPAN3",
       "date": "2026-12-27T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20261227_000000_DW_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20261227_000000_DW_News",
-      "description_zh": "画面候选标签：a protest、抗议活动、a crowd、a news studio、text on screen、police、an explosion、flooding、a flag、a map、a city street、屏幕文字",
-      "description_en": "Visual candidate labels: a protest, 抗议活动, a crowd, a news studio, text on screen, police, an explosion, flooding, a flag, a map, a city street, 屏幕文字",
-      "keywords": "a protest,抗议活动,a crowd,a news studio,text on screen,police,an explosion,flooding,a flag,a map,a city street,屏幕文字,人群,a road,running,a sports match,新闻演播室,basketball,soccer,a train",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261227_015500_Ken_Grossinger_Art_Works_With_Actor_Jane_Fonda/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261227_015500_Ken_Grossinger_Art_Works_With_Actor_Jane_Fonda",
+      "description_zh": "画面候选标签：a protest、a news studio、text on screen、a speech、an explosion、a crowd、a truck、抗议活动、flooding、a train、a flag、a building",
+      "description_en": "Visual candidate labels: a protest, a news studio, text on screen, a speech, an explosion, a crowd, a truck, 抗议活动, flooding, a train, a flag, a building",
+      "keywords": "a protest,a news studio,text on screen,a speech,an explosion,a crowd,a truck,抗议活动,flooding,a train,a flag,a building,basketball,新闻演播室,a ship,police,a river,military,a city street,the countryside",
       "visual_labels": [
         {
           "label": "a protest",
-          "score": 0.4476
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.436
-        },
-        {
-          "label": "a crowd",
-          "score": 0.4303
+          "score": 0.4412
         },
         {
           "label": "a news studio",
-          "score": 0.4103
+          "score": 0.4386
         },
         {
           "label": "text on screen",
-          "score": 0.3986
+          "score": 0.4179
         },
         {
-          "label": "police",
-          "score": 0.3957
+          "label": "a speech",
+          "score": 0.4141
         },
         {
           "label": "an explosion",
-          "score": 0.3951
+          "score": 0.3944
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3878
+        },
+        {
+          "label": "a truck",
+          "score": 0.3833
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3809
         },
         {
           "label": "flooding",
-          "score": 0.3847
-        },
-        {
-          "label": "a flag",
-          "score": 0.3828
-        },
-        {
-          "label": "a map",
-          "score": 0.376
-        },
-        {
-          "label": "a city street",
-          "score": 0.3758
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3748
-        },
-        {
-          "label": "人群",
-          "score": 0.3733
-        },
-        {
-          "label": "a road",
-          "score": 0.3733
-        },
-        {
-          "label": "running",
-          "score": 0.3692
-        },
-        {
-          "label": "a sports match",
-          "score": 0.362
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3591
-        },
-        {
-          "label": "basketball",
-          "score": 0.3587
-        },
-        {
-          "label": "soccer",
-          "score": 0.357
+          "score": 0.3799
         },
         {
           "label": "a train",
-          "score": 0.3552
+          "score": 0.3796
+        },
+        {
+          "label": "a flag",
+          "score": 0.3765
+        },
+        {
+          "label": "a building",
+          "score": 0.372
+        },
+        {
+          "label": "basketball",
+          "score": 0.3717
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3711
+        },
+        {
+          "label": "a ship",
+          "score": 0.3702
+        },
+        {
+          "label": "police",
+          "score": 0.3689
+        },
+        {
+          "label": "a river",
+          "score": 0.3676
+        },
+        {
+          "label": "military",
+          "score": 0.3628
+        },
+        {
+          "label": "a city street",
+          "score": 0.3618
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3589
+        }
+      ]
+    },
+    {
+      "id": "PRESSTV_20261227_013000",
+      "title": "this is lebanon, a country with a thousand-year history, a tiny country that was once part of syria and considered one of its major cities when world war.",
+      "source": "PRESSTV",
+      "date": "2026-12-27T00:00:00Z",
+      "image_url": "https://archive.org/services/img/PRESSTV_20261227_013000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/PRESSTV_20261227_013000",
+      "description_zh": "画面候选标签：a protest、a news studio、a flag、抗议活动、a ship、text on screen、an explosion、a speech、police、a road、a car、a building",
+      "description_en": "Visual candidate labels: a protest, a news studio, a flag, 抗议活动, a ship, text on screen, an explosion, a speech, police, a road, a car, a building",
+      "keywords": "a protest,a news studio,a flag,抗议活动,a ship,text on screen,an explosion,a speech,police,a road,a car,a building,military,fire,a map,a truck,a train,smoke,a horse,an animal",
+      "visual_labels": [
+        {
+          "label": "a protest",
+          "score": 0.4257
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4231
+        },
+        {
+          "label": "a flag",
+          "score": 0.4152
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3972
+        },
+        {
+          "label": "a ship",
+          "score": 0.3935
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3891
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3882
+        },
+        {
+          "label": "a speech",
+          "score": 0.3784
+        },
+        {
+          "label": "police",
+          "score": 0.3781
+        },
+        {
+          "label": "a road",
+          "score": 0.377
+        },
+        {
+          "label": "a car",
+          "score": 0.3734
+        },
+        {
+          "label": "a building",
+          "score": 0.373
+        },
+        {
+          "label": "military",
+          "score": 0.3717
+        },
+        {
+          "label": "fire",
+          "score": 0.3713
+        },
+        {
+          "label": "a map",
+          "score": 0.3695
+        },
+        {
+          "label": "a truck",
+          "score": 0.3684
+        },
+        {
+          "label": "a train",
+          "score": 0.3659
+        },
+        {
+          "label": "smoke",
+          "score": 0.3618
+        },
+        {
+          "label": "a horse",
+          "score": 0.3605
+        },
+        {
+          "label": "an animal",
+          "score": 0.36
+        }
+      ]
+    },
+    {
+      "id": "TVRI_20261227_010000",
+      "title": "thousands of homes in kyiv were left without heating after russian missile attacks.",
+      "source": "TVRI",
+      "date": "2026-12-27T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TVRI_20261227_010000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TVRI_20261227_010000",
+      "description_zh": "画面候选标签：text on screen、a news studio、新闻演播室、屏幕文字、an explosion、an animal、a protest、police、a flag、fire、an airplane、military",
+      "description_en": "Visual candidate labels: text on screen, a news studio, 新闻演播室, 屏幕文字, an explosion, an animal, a protest, police, a flag, fire, an airplane, military",
+      "keywords": "text on screen,a news studio,新闻演播室,屏幕文字,an explosion,an animal,a protest,police,a flag,fire,an airplane,military,a building,the countryside,a sports match,抗议活动,a map,a train,flooding,人群",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.428
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4229
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3942
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3777
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3625
+        },
+        {
+          "label": "an animal",
+          "score": 0.3623
+        },
+        {
+          "label": "a protest",
+          "score": 0.36
+        },
+        {
+          "label": "police",
+          "score": 0.36
+        },
+        {
+          "label": "a flag",
+          "score": 0.3576
+        },
+        {
+          "label": "fire",
+          "score": 0.3545
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3528
+        },
+        {
+          "label": "military",
+          "score": 0.3515
+        },
+        {
+          "label": "a building",
+          "score": 0.3482
+        },
+        {
+          "label": "the countryside",
+          "score": 0.348
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3427
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3422
+        },
+        {
+          "label": "a map",
+          "score": 0.3406
+        },
+        {
+          "label": "a train",
+          "score": 0.3405
+        },
+        {
+          "label": "flooding",
+          "score": 0.339
+        },
+        {
+          "label": "人群",
+          "score": 0.3378
         }
       ]
     }
