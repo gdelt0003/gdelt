@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T19:43:20+00:00",
+  "generated_at": "2026-12-28T06:20:19+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "BBCNEWS_20261227_130000_BBC_News",
-      "title": "bangladesh's chief chief prosecutor warns ousted prime prime minister sheikh hasina she'll she'll face immediate arrest if she she tries to return from exile in in india.",
-      "source": "BBCNEWS",
-      "date": "2026-12-27T00:00:00Z",
-      "image_url": "https://archive.org/services/img/BBCNEWS_20261227_130000_BBC_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/BBCNEWS_20261227_130000_BBC_News",
-      "description_zh": "画面候选标签：a news studio、a building、新闻演播室、a city street、text on screen、an explosion、城市街道、烟雾、fire、a protest、建筑物、爆炸",
-      "description_en": "Visual candidate labels: a news studio, a building, 新闻演播室, a city street, text on screen, an explosion, 城市街道, 烟雾, fire, a protest, 建筑物, 爆炸",
-      "keywords": "a news studio,a building,新闻演播室,a city street,text on screen,an explosion,城市街道,烟雾,fire,a protest,建筑物,爆炸,police,抗议活动,屏幕文字,a road,a flag,演讲,a river,a map",
+      "id": "ALJAZ_20261228_023000",
+      "title": "at least 3 explosions have been reported in the southern suburb of a root footage from the scene shows a residential block on fire.",
+      "source": "ALJAZ",
+      "date": "2026-12-28T00:00:00Z",
+      "image_url": "https://archive.org/services/img/ALJAZ_20261228_023000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/ALJAZ_20261228_023000",
+      "description_zh": "画面候选标签：屏幕文字、text on screen、演讲、旗帜、an explosion、a news studio、人群、建筑物、抗议活动、地图、烟雾、军队",
+      "description_en": "Visual candidate labels: 屏幕文字, text on screen, 演讲, 旗帜, an explosion, a news studio, 人群, 建筑物, 抗议活动, 地图, 烟雾, 军队",
+      "keywords": "屏幕文字,text on screen,演讲,旗帜,an explosion,a news studio,人群,建筑物,抗议活动,地图,烟雾,军队,a speech,人,fire,a building,a flag,飞机,汽车,新闻演播室",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4851
-        },
-        {
-          "label": "a building",
-          "score": 0.4246
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4237
-        },
-        {
-          "label": "a city street",
-          "score": 0.3931
+          "label": "屏幕文字",
+          "score": 0.3972
         },
         {
           "label": "text on screen",
-          "score": 0.3826
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3816
-        },
-        {
-          "label": "城市街道",
-          "score": 0.3812
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3771
-        },
-        {
-          "label": "fire",
-          "score": 0.3756
-        },
-        {
-          "label": "a protest",
-          "score": 0.3736
-        },
-        {
-          "label": "建筑物",
-          "score": 0.372
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3709
-        },
-        {
-          "label": "police",
-          "score": 0.3674
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3661
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3634
-        },
-        {
-          "label": "a road",
-          "score": 0.3576
-        },
-        {
-          "label": "a flag",
-          "score": 0.352
+          "score": 0.3801
         },
         {
           "label": "演讲",
-          "score": 0.3515
-        },
-        {
-          "label": "a river",
-          "score": 0.3512
-        },
-        {
-          "label": "a map",
-          "score": 0.3509
-        }
-      ]
-    },
-    {
-      "id": "DW_20261227_113000_Off_to_Scotland",
-      "title": "if i make a mistake fields, i only make it once and then from there you can go into form, always does on a small scale to show it on for come and say the",
-      "source": "DW",
-      "date": "2026-12-27T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20261227_113000_Off_to_Scotland/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20261227_113000_Off_to_Scotland",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、屏幕文字、a road、an explosion、a protest、a train、a crowd、a building、a map、a speech",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, 屏幕文字, a road, an explosion, a protest, a train, a crowd, a building, a map, a speech",
-      "keywords": "a news studio,新闻演播室,text on screen,屏幕文字,a road,an explosion,a protest,a train,a crowd,a building,a map,a speech,抗议活动,a city street,running,演讲,a river,a forest,fire,烟雾",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4929
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4363
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4166
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3928
-        },
-        {
-          "label": "a road",
-          "score": 0.3705
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3696
-        },
-        {
-          "label": "a protest",
-          "score": 0.3656
-        },
-        {
-          "label": "a train",
-          "score": 0.356
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3559
-        },
-        {
-          "label": "a building",
-          "score": 0.3545
-        },
-        {
-          "label": "a map",
-          "score": 0.3527
-        },
-        {
-          "label": "a speech",
-          "score": 0.3507
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3506
-        },
-        {
-          "label": "a city street",
-          "score": 0.3499
-        },
-        {
-          "label": "running",
-          "score": 0.3477
-        },
-        {
-          "label": "演讲",
-          "score": 0.3431
-        },
-        {
-          "label": "a river",
-          "score": 0.3426
-        },
-        {
-          "label": "a forest",
-          "score": 0.342
-        },
-        {
-          "label": "fire",
-          "score": 0.341
-        },
-        {
-          "label": "烟雾",
-          "score": 0.3377
-        }
-      ]
-    },
-    {
-      "id": "RTANEWS_20261227_100000",
-      "title": "however, due to the dangers of giving out information and the grief of understanding in afghanistan, many areas are still under attack due to past wars, and they are facing a budge…",
-      "source": "RTANEWS",
-      "date": "2026-12-27T00:00:00Z",
-      "image_url": "https://archive.org/services/img/RTANEWS_20261227_100000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/RTANEWS_20261227_100000",
-      "description_zh": "画面候选标签：a mountain、a horse、a news studio、fire、a flag、an explosion、text on screen、a protest、running、a road、an animal、a beach",
-      "description_en": "Visual candidate labels: a mountain, a horse, a news studio, fire, a flag, an explosion, text on screen, a protest, running, a road, an animal, a beach",
-      "keywords": "a mountain,a horse,a news studio,fire,a flag,an explosion,text on screen,a protest,running,a road,an animal,a beach,soccer,抗议活动,a crowd,police,a river,旗帜,an airplane,a map",
-      "visual_labels": [
-        {
-          "label": "a mountain",
-          "score": 0.3887
-        },
-        {
-          "label": "a horse",
-          "score": 0.3824
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3791
-        },
-        {
-          "label": "fire",
-          "score": 0.3761
-        },
-        {
-          "label": "a flag",
-          "score": 0.3742
-        },
-        {
-          "label": "an explosion",
-          "score": 0.374
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3733
-        },
-        {
-          "label": "a protest",
-          "score": 0.3722
-        },
-        {
-          "label": "running",
-          "score": 0.37
-        },
-        {
-          "label": "a road",
-          "score": 0.3681
-        },
-        {
-          "label": "an animal",
-          "score": 0.3668
-        },
-        {
-          "label": "a beach",
-          "score": 0.3624
-        },
-        {
-          "label": "soccer",
-          "score": 0.3603
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3578
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3568
-        },
-        {
-          "label": "police",
-          "score": 0.3568
-        },
-        {
-          "label": "a river",
-          "score": 0.3561
+          "score": 0.3739
         },
         {
           "label": "旗帜",
-          "score": 0.3558
+          "score": 0.368
         },
         {
-          "label": "an airplane",
-          "score": 0.3542
+          "label": "an explosion",
+          "score": 0.361
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3597
+        },
+        {
+          "label": "人群",
+          "score": 0.3566
+        },
+        {
+          "label": "建筑物",
+          "score": 0.3501
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.349
+        },
+        {
+          "label": "地图",
+          "score": 0.3479
+        },
+        {
+          "label": "烟雾",
+          "score": 0.346
+        },
+        {
+          "label": "军队",
+          "score": 0.346
+        },
+        {
+          "label": "a speech",
+          "score": 0.3438
+        },
+        {
+          "label": "人",
+          "score": 0.3408
+        },
+        {
+          "label": "fire",
+          "score": 0.3399
+        },
+        {
+          "label": "a building",
+          "score": 0.3396
+        },
+        {
+          "label": "a flag",
+          "score": 0.3368
+        },
+        {
+          "label": "飞机",
+          "score": 0.3352
+        },
+        {
+          "label": "汽车",
+          "score": 0.335
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.335
+        }
+      ]
+    },
+    {
+      "id": "CSPAN3_20261228_004900_America_250_Librarian_Carla_Hayden_on_First_Lady_Laura_Bush",
+      "title": "CSPAN3｜America 250 Librarian Carla Hayden on First Lady Laura Bush",
+      "source": "CSPAN3",
+      "date": "2026-12-28T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261228_004900_America_250_Librarian_Carla_Hayden_on_First_Lady_Laura_Bush/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CSPAN3_20261228_004900_America_250_Librarian_Carla_Hayden_on_First_Lady_Laura_Bush",
+      "description_zh": "画面候选标签：a protest、a flag、a speech、a news studio、an explosion、an animal、a ship、抗议活动、text on screen、a horse、flooding、a river",
+      "description_en": "Visual candidate labels: a protest, a flag, a speech, a news studio, an explosion, an animal, a ship, 抗议活动, text on screen, a horse, flooding, a river",
+      "keywords": "a protest,a flag,a speech,a news studio,an explosion,an animal,a ship,抗议活动,text on screen,a horse,flooding,a river,smoke,a train,a map,a mountain,人,the countryside,a sports match,a road",
+      "visual_labels": [
+        {
+          "label": "a protest",
+          "score": 0.3938
+        },
+        {
+          "label": "a flag",
+          "score": 0.3859
+        },
+        {
+          "label": "a speech",
+          "score": 0.3813
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3735
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3688
+        },
+        {
+          "label": "an animal",
+          "score": 0.3526
+        },
+        {
+          "label": "a ship",
+          "score": 0.3526
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3509
+        },
+        {
+          "label": "text on screen",
+          "score": 0.344
+        },
+        {
+          "label": "a horse",
+          "score": 0.3405
+        },
+        {
+          "label": "flooding",
+          "score": 0.3373
+        },
+        {
+          "label": "a river",
+          "score": 0.3366
+        },
+        {
+          "label": "smoke",
+          "score": 0.3366
+        },
+        {
+          "label": "a train",
+          "score": 0.3338
         },
         {
           "label": "a map",
-          "score": 0.3529
+          "score": 0.3299
+        },
+        {
+          "label": "a mountain",
+          "score": 0.3281
+        },
+        {
+          "label": "人",
+          "score": 0.3268
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3268
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3261
+        },
+        {
+          "label": "a road",
+          "score": 0.3249
+        }
+      ]
+    },
+    {
+      "id": "CNA_20261228_010000",
+      "title": "prime minister anwar ibrahim said to meet malaysia's king after bisan national said the coalition will honor its commitment to the government reversing its earlier withdrawal of su…",
+      "source": "CNA",
+      "date": "2026-12-28T00:00:00Z",
+      "image_url": "https://archive.org/services/img/CNA_20261228_010000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CNA_20261228_010000",
+      "description_zh": "画面候选标签：a protest、a news studio、a crowd、抗议活动、a flag、text on screen、an explosion、a city street、a building、police、a road、屏幕文字",
+      "description_en": "Visual candidate labels: a protest, a news studio, a crowd, 抗议活动, a flag, text on screen, an explosion, a city street, a building, police, a road, 屏幕文字",
+      "keywords": "a protest,a news studio,a crowd,抗议活动,a flag,text on screen,an explosion,a city street,a building,police,a road,屏幕文字,新闻演播室,a speech,人群,a sports match,a map,fire,a car,a train",
+      "visual_labels": [
+        {
+          "label": "a protest",
+          "score": 0.4502
+        },
+        {
+          "label": "a news studio",
+          "score": 0.4485
+        },
+        {
+          "label": "a crowd",
+          "score": 0.4206
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.4187
+        },
+        {
+          "label": "a flag",
+          "score": 0.3919
+        },
+        {
+          "label": "text on screen",
+          "score": 0.385
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3802
+        },
+        {
+          "label": "a city street",
+          "score": 0.3801
+        },
+        {
+          "label": "a building",
+          "score": 0.3799
+        },
+        {
+          "label": "police",
+          "score": 0.3711
+        },
+        {
+          "label": "a road",
+          "score": 0.3698
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.365
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3634
+        },
+        {
+          "label": "a speech",
+          "score": 0.3622
+        },
+        {
+          "label": "人群",
+          "score": 0.3558
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3543
+        },
+        {
+          "label": "a map",
+          "score": 0.3524
+        },
+        {
+          "label": "fire",
+          "score": 0.3506
+        },
+        {
+          "label": "a car",
+          "score": 0.3505
+        },
+        {
+          "label": "a train",
+          "score": 0.3501
         }
       ]
     }
