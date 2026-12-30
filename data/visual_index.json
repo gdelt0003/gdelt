@@ -1,285 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T06:16:09+00:00",
+  "generated_at": "2026-12-30T14:24:40+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
   "records": 3,
   "items": [
     {
-      "id": "PHOENIXTV_20261230_013000",
-      "title": "china will introduce an artificial intelligence bill to ensure ai develops in a positive direction , and mainland banks upgrade their security systems , and investment will also in…",
-      "source": "PHOENIXTV",
+      "id": "NRK1_20261230_070000",
+      "title": "at the same time, once president donald trump defended the attack last night and said that he will never apologize for using force to defend usa backed by people all across the wes…",
+      "source": "NRK1",
       "date": "2026-12-30T00:00:00Z",
-      "image_url": "https://archive.org/services/img/PHOENIXTV_20261230_013000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/PHOENIXTV_20261230_013000",
-      "description_zh": "画面候选标签：a news studio、抗议活动、屏幕文字、新闻演播室、a protest、text on screen、人群、a crowd、人、fire、演讲、a train",
-      "description_en": "Visual candidate labels: a news studio, 抗议活动, 屏幕文字, 新闻演播室, a protest, text on screen, 人群, a crowd, 人, fire, 演讲, a train",
-      "keywords": "a news studio,抗议活动,屏幕文字,新闻演播室,a protest,text on screen,人群,a crowd,人,fire,演讲,a train,an explosion,军队,警察,体育比赛,a river,a flag,a ship,a sports match",
+      "image_url": "https://archive.org/services/img/NRK1_20261230_070000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/NRK1_20261230_070000",
+      "description_zh": "画面候选标签：a news studio、新闻演播室、a speech、text on screen、演讲、屏幕文字、a protest、an explosion、a building、a map、smoke、a flag",
+      "description_en": "Visual candidate labels: a news studio, 新闻演播室, a speech, text on screen, 演讲, 屏幕文字, a protest, an explosion, a building, a map, smoke, a flag",
+      "keywords": "a news studio,新闻演播室,a speech,text on screen,演讲,屏幕文字,a protest,an explosion,a building,a map,smoke,a flag,military,a river,a road,fire,抗议活动,烟雾,an animal,flooding",
       "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.3805
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.374
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3728
+          "score": 0.4767
         },
         {
           "label": "新闻演播室",
-          "score": 0.3698
-        },
-        {
-          "label": "a protest",
-          "score": 0.3608
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3606
-        },
-        {
-          "label": "人群",
-          "score": 0.3493
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3477
-        },
-        {
-          "label": "人",
-          "score": 0.3369
-        },
-        {
-          "label": "fire",
-          "score": 0.3245
-        },
-        {
-          "label": "演讲",
-          "score": 0.3222
-        },
-        {
-          "label": "a train",
-          "score": 0.3216
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3213
-        },
-        {
-          "label": "军队",
-          "score": 0.3203
-        },
-        {
-          "label": "警察",
-          "score": 0.3146
-        },
-        {
-          "label": "体育比赛",
-          "score": 0.3137
-        },
-        {
-          "label": "a river",
-          "score": 0.3134
-        },
-        {
-          "label": "a flag",
-          "score": 0.3128
-        },
-        {
-          "label": "a ship",
-          "score": 0.3126
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3123
-        }
-      ]
-    },
-    {
-      "id": "KPIX_20261230_023000_CBS_Evening_News",
-      "title": "accusing ira of helping cuba build up an attack arsenal, vowing not to allow the cuban regime to become, quote, \"the houthis of the caribbean.\" cuba denying it posed a threat.",
-      "source": "KPIX",
-      "date": "2026-12-30T00:00:00Z",
-      "image_url": "https://archive.org/services/img/KPIX_20261230_023000_CBS_Evening_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/KPIX_20261230_023000_CBS_Evening_News",
-      "description_zh": "画面候选标签：a news studio、text on screen、an explosion、a protest、flooding、a mountain、a speech、a map、a ship、an animal、新闻演播室、a sports match",
-      "description_en": "Visual candidate labels: a news studio, text on screen, an explosion, a protest, flooding, a mountain, a speech, a map, a ship, an animal, 新闻演播室, a sports match",
-      "keywords": "a news studio,text on screen,an explosion,a protest,flooding,a mountain,a speech,a map,a ship,an animal,新闻演播室,a sports match,a building,屏幕文字,military,a river,a train,a road,police,a horse",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4352
-        },
-        {
-          "label": "text on screen",
-          "score": 0.4152
-        },
-        {
-          "label": "an explosion",
-          "score": 0.4012
-        },
-        {
-          "label": "a protest",
-          "score": 0.3972
-        },
-        {
-          "label": "flooding",
-          "score": 0.3964
-        },
-        {
-          "label": "a mountain",
-          "score": 0.3922
+          "score": 0.4587
         },
         {
           "label": "a speech",
-          "score": 0.3866
+          "score": 0.4121
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3883
+        },
+        {
+          "label": "演讲",
+          "score": 0.3881
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3819
+        },
+        {
+          "label": "a protest",
+          "score": 0.3755
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3688
+        },
+        {
+          "label": "a building",
+          "score": 0.3673
         },
         {
           "label": "a map",
-          "score": 0.3857
+          "score": 0.3655
         },
         {
-          "label": "a ship",
-          "score": 0.383
+          "label": "smoke",
+          "score": 0.3589
         },
         {
-          "label": "an animal",
-          "score": 0.3827
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.378
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3702
-        },
-        {
-          "label": "a building",
-          "score": 0.3696
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.369
+          "label": "a flag",
+          "score": 0.3579
         },
         {
           "label": "military",
-          "score": 0.3676
+          "score": 0.3576
         },
         {
           "label": "a river",
-          "score": 0.3665
-        },
-        {
-          "label": "a train",
-          "score": 0.366
+          "score": 0.3544
         },
         {
           "label": "a road",
-          "score": 0.3653
+          "score": 0.3536
         },
         {
-          "label": "police",
-          "score": 0.3614
+          "label": "fire",
+          "score": 0.3522
         },
         {
-          "label": "a horse",
-          "score": 0.3594
+          "label": "抗议活动",
+          "score": 0.3518
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3483
+        },
+        {
+          "label": "an animal",
+          "score": 0.345
+        },
+        {
+          "label": "flooding",
+          "score": 0.3437
         }
       ]
     },
     {
-      "id": "TELEARUBA_20261230_003000",
-      "title": "i would like to start by saying thank you, dunki, dunki araba, dunki national, donkey av, donkey government, thank you, thank you everyone.",
-      "source": "TELEARUBA",
+      "id": "CTV_20261230_030000",
+      "title": "or does this prove that japan is telling everyone that the two conventions do not prohibit the sentencing and execution of death row inmates?\" so does the dpp government still insi…",
+      "source": "CTV",
       "date": "2026-12-30T00:00:00Z",
-      "image_url": "https://archive.org/services/img/TELEARUBA_20261230_003000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/TELEARUBA_20261230_003000",
-      "description_zh": "画面候选标签：a news studio、a speech、a protest、an explosion、text on screen、新闻演播室、soccer、a building、a flag、fire、演讲、烟雾",
-      "description_en": "Visual candidate labels: a news studio, a speech, a protest, an explosion, text on screen, 新闻演播室, soccer, a building, a flag, fire, 演讲, 烟雾",
-      "keywords": "a news studio,a speech,a protest,an explosion,text on screen,新闻演播室,soccer,a building,a flag,fire,演讲,烟雾,人群,屏幕文字,抗议活动,basketball,a road,a river,a ship,the countryside",
+      "image_url": "https://archive.org/services/img/CTV_20261230_030000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/CTV_20261230_030000",
+      "description_zh": "画面候选标签：新闻演播室、抗议活动、text on screen、屏幕文字、a protest、a news studio、basketball、警察、旗帜、爆炸、military、演讲",
+      "description_en": "Visual candidate labels: 新闻演播室, 抗议活动, text on screen, 屏幕文字, a protest, a news studio, basketball, 警察, 旗帜, 爆炸, military, 演讲",
+      "keywords": "新闻演播室,抗议活动,text on screen,屏幕文字,a protest,a news studio,basketball,警察,旗帜,爆炸,military,演讲,police,an explosion,人,a car,军队,fire,a flag,烟雾",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.4042
-        },
-        {
-          "label": "a speech",
-          "score": 0.3954
-        },
-        {
-          "label": "a protest",
-          "score": 0.3827
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3798
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3765
-        },
-        {
           "label": "新闻演播室",
-          "score": 0.3738
-        },
-        {
-          "label": "soccer",
-          "score": 0.3684
-        },
-        {
-          "label": "a building",
-          "score": 0.3639
-        },
-        {
-          "label": "a flag",
-          "score": 0.3621
-        },
-        {
-          "label": "fire",
-          "score": 0.358
-        },
-        {
-          "label": "演讲",
-          "score": 0.3556
-        },
-        {
-          "label": "烟雾",
-          "score": 0.354
-        },
-        {
-          "label": "人群",
-          "score": 0.3531
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3531
+          "score": 0.3545
         },
         {
           "label": "抗议活动",
-          "score": 0.3528
+          "score": 0.3429
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3297
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3282
+        },
+        {
+          "label": "a protest",
+          "score": 0.3138
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3107
         },
         {
           "label": "basketball",
-          "score": 0.3507
+          "score": 0.2892
+        },
+        {
+          "label": "警察",
+          "score": 0.2842
+        },
+        {
+          "label": "旗帜",
+          "score": 0.2826
+        },
+        {
+          "label": "爆炸",
+          "score": 0.2775
+        },
+        {
+          "label": "military",
+          "score": 0.2769
+        },
+        {
+          "label": "演讲",
+          "score": 0.2753
+        },
+        {
+          "label": "police",
+          "score": 0.2749
+        },
+        {
+          "label": "an explosion",
+          "score": 0.2723
+        },
+        {
+          "label": "人",
+          "score": 0.2712
+        },
+        {
+          "label": "a car",
+          "score": 0.2708
+        },
+        {
+          "label": "军队",
+          "score": 0.2695
+        },
+        {
+          "label": "fire",
+          "score": 0.2684
+        },
+        {
+          "label": "a flag",
+          "score": 0.2672
+        },
+        {
+          "label": "烟雾",
+          "score": 0.2663
+        }
+      ]
+    },
+    {
+      "id": "TNN16_20261230_053000",
+      "title": "ค่ะ the latest satellite photos yesterday revealed the damage to the shipyard in havana, the capital of cuba, after being attacked by the us military.",
+      "source": "TNN16",
+      "date": "2026-12-30T00:00:00Z",
+      "image_url": "https://archive.org/services/img/TNN16_20261230_053000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/TNN16_20261230_053000",
+      "description_zh": "画面候选标签：text on screen、a news studio、新闻演播室、a train、a sports match、a road、屏幕文字、a protest、a speech、running、fire、a river",
+      "description_en": "Visual candidate labels: text on screen, a news studio, 新闻演播室, a train, a sports match, a road, 屏幕文字, a protest, a speech, running, fire, a river",
+      "keywords": "text on screen,a news studio,新闻演播室,a train,a sports match,a road,屏幕文字,a protest,a speech,running,fire,a river,smoke,an explosion,a city street,an animal,a forest,a building,a map,soccer",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.3767
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3752
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3613
+        },
+        {
+          "label": "a train",
+          "score": 0.3613
+        },
+        {
+          "label": "a sports match",
+          "score": 0.357
         },
         {
           "label": "a road",
+          "score": 0.3498
+        },
+        {
+          "label": "屏幕文字",
           "score": 0.3493
         },
         {
+          "label": "a protest",
+          "score": 0.348
+        },
+        {
+          "label": "a speech",
+          "score": 0.3459
+        },
+        {
+          "label": "running",
+          "score": 0.3455
+        },
+        {
+          "label": "fire",
+          "score": 0.3451
+        },
+        {
           "label": "a river",
-          "score": 0.3454
+          "score": 0.3448
         },
         {
-          "label": "a ship",
-          "score": 0.3437
+          "label": "smoke",
+          "score": 0.344
         },
         {
-          "label": "the countryside",
-          "score": 0.3431
+          "label": "an explosion",
+          "score": 0.3429
+        },
+        {
+          "label": "a city street",
+          "score": 0.3416
+        },
+        {
+          "label": "an animal",
+          "score": 0.3412
+        },
+        {
+          "label": "a forest",
+          "score": 0.3391
+        },
+        {
+          "label": "a building",
+          "score": 0.3389
+        },
+        {
+          "label": "a map",
+          "score": 0.3387
+        },
+        {
+          "label": "soccer",
+          "score": 0.3376
         }
       ]
     }
