@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T10:48:08+00:00",
+  "generated_at": "2026-12-31T18:42:03+00:00",
   "source": "https://data.gdeltproject.org/gdeltv2_iatelevision/",
   "source_label": "GDELT TV-GKG / Internet Archive Television News Archive",
   "data_day": "20230324",
@@ -242,8 +242,8 @@
     {
       "id": "DW_20230324_000000_DW_News",
       "title": "DW 20230324 000000 DW News",
-      "title_candidate": "DW 电视广播：GENERAL_GOVERNMENT、EPU_POLICY_GOVERNMENT、RS",
-      "summary": "该条 DW 广播记录由 TV-GKG 字幕知识图谱提取；主题信号包括 GENERAL_GOVERNMENT、EPU_POLICY_GOVERNMENT、EPU_POLICY_CONGRESSIONAL、EPU_CATS_NATIONAL_SECURITY、RETIREMENT；涉及地点字段包括 RS、US、CH；Tone 为 -4.85。这是一条机器生成摘要，需打开原片核验。",
+      "title_candidate": "a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention.",
+      "summary": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year.",
       "source": "DW",
       "source_url": "https://archive.org/details/DW_20230324_000000_DW_News",
       "date": "20230324000000",
@@ -266,6 +266,18 @@
         "GM"
       ],
       "keywords": [
+        "news",
+        "these",
+        "stories",
+        "leaders",
+        "approved",
+        "increased",
+        "military",
+        "ukraine",
+        "because",
+        "shortage",
+        "keith",
+        "facing",
         "GENERAL_GOVERNMENT",
         "EPU_POLICY_GOVERNMENT",
         "EPU_POLICY_CONGRESSIONAL",
@@ -273,26 +285,22 @@
         "RETIREMENT",
         "PUBLIC_TRANSPORT",
         "SECURITY_SERVICES",
-        "ARMEDCONFLICT",
-        "RS",
-        "US",
-        "CH",
-        "FR",
-        "UP",
-        "GM"
+        "ARMEDCONFLICT"
       ],
       "extraction_methods": [
-        "TV-GKG 字幕主题"
+        "TV-GKG 字幕主题",
+        "Archive 页面字幕/ASR 摘要"
       ],
       "extraction_status": {
-        "caption": "available_metadata",
-        "asr": "not_in_snapshot",
+        "caption": "archive_snippet",
+        "asr": "not_verified",
         "ocr": "not_in_snapshot",
-        "lip_reading": "not_supported"
+        "lip_reading": "not_supported",
+        "text": "available"
       },
       "tone": -4.854,
       "replay_url": "https://archive.org/details/DW_20230324_000000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -302,8 +310,21 @@
         "Tone 信号显著",
         "主要电视来源"
       ],
-      "transcript_text_raw": "",
-      "related_links": [],
+      "human_title": "a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention.",
+      "human_summary": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year.",
+      "related_links": [
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=news+these+stories+leaders+approved"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=news+these+stories+leaders+approved"
+        }
+      ],
+      "transcript_text": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year. the talk.",
+      "transcript_text_raw": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year. the talk.",
+      "transcript_source": "https://archive.org/details/DW_20230324_000000_DW_News",
       "visual_explorer_url": "https://visualexplorer.gdeltproject.org/tvv?id=DW_20230324_000000_DW_News",
       "source_links": [
         {
@@ -317,8 +338,23 @@
         {
           "label": "频道官网",
           "url": "https://www.dw.com/"
+        },
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=news+these+stories+leaders+approved"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=news+these+stories+leaders+approved"
         }
-      ]
+      ],
+      "transcript_source_type": "Archive 页面公开文字片段",
+      "model_analysis": {
+        "provider": "archive_transcript",
+        "judgment": "可优先核验",
+        "confidence": 0.35,
+        "basis": "依据 Archive 页面字幕/ASR 摘要和 TV-GKG 主题，仍需打开原片核验。"
+      }
     },
     {
       "id": "KGO_20230324_000000_ABC7_News_500PM",
@@ -376,7 +412,7 @@
       },
       "tone": -2.242,
       "replay_url": "https://archive.org/details/KGO_20230324_000000_ABC7_News_500PM",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -482,7 +518,7 @@
       },
       "tone": -1.564,
       "replay_url": "https://archive.org/details/KRON_20230324_000000_KRON_4_News_at_5pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -592,7 +628,7 @@
       },
       "tone": -1.602,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_000000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -710,7 +746,7 @@
       },
       "tone": -0.816,
       "replay_url": "https://archive.org/details/DW_20230324_000200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -828,7 +864,7 @@
       },
       "tone": -2.138,
       "replay_url": "https://archive.org/details/RT_20230324_000000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -886,8 +922,8 @@
     {
       "id": "KRON_20230324_003000_KRON_4_News_at_530pm",
       "title": "KRON 20230324 003000 KRON 4 News at 530pm",
-      "title_candidate": "KRON 电视广播：BAN、TAX_DISEASE_INFECTION、US",
-      "summary": "该条 KRON 广播记录由 TV-GKG 字幕知识图谱提取；主题信号包括 BAN、TAX_DISEASE_INFECTION、TAX_FNCACT_ATHLETE、CRISISLEX_T01_CAUTION_ADVICE、MANMADE_DISASTER_WITHOUT_POWER；涉及地点字段包括 US、CH；Tone 为 0.00。这是一条机器生成摘要，需打开原片核验。",
+      "title_candidate": ">> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed.",
+      "summary": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
       "source": "KRON",
       "source_url": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm",
       "date": "20230324003000",
@@ -906,6 +942,18 @@
         "CH"
       ],
       "keywords": [
+        "tuesday",
+        "francisco",
+        "take",
+        "cleanup",
+        "widespread",
+        "damage",
+        "after",
+        "storm",
+        "continued",
+        "today",
+        "first",
+        "yoon",
         "BAN",
         "TAX_DISEASE_INFECTION",
         "TAX_FNCACT_ATHLETE",
@@ -913,30 +961,43 @@
         "MANMADE_DISASTER_WITHOUT_POWER",
         "POWER_OUTAGE",
         "TAX_ETHNICITY_AMERICANS",
-        "CRISISLEX_C07_SAFETY",
-        "US",
-        "CH"
+        "CRISISLEX_C07_SAFETY"
       ],
       "extraction_methods": [
-        "TV-GKG 字幕主题"
+        "TV-GKG 字幕主题",
+        "Archive 页面字幕/ASR 摘要"
       ],
       "extraction_status": {
-        "caption": "available_metadata",
-        "asr": "not_in_snapshot",
+        "caption": "archive_snippet",
+        "asr": "not_verified",
         "ocr": "not_in_snapshot",
-        "lip_reading": "not_supported"
+        "lip_reading": "not_supported",
+        "text": "available"
       },
       "tone": 0.0,
       "replay_url": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
         "有 Archive 回放",
         "主题密度高"
       ],
-      "transcript_text_raw": "",
-      "related_links": [],
+      "human_title": ">> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed.",
+      "human_summary": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
+      "related_links": [
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=tuesday+francisco+take+cleanup+widespread"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=tuesday+francisco+take+cleanup+widespread"
+        }
+      ],
+      "transcript_text": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
+      "transcript_text_raw": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
+      "transcript_source": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm",
       "visual_explorer_url": "https://visualexplorer.gdeltproject.org/tvv?id=KRON_20230324_003000_KRON_4_News_at_530pm",
       "source_links": [
         {
@@ -946,8 +1007,23 @@
         {
           "label": "Internet Archive 原片",
           "url": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm"
+        },
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=tuesday+francisco+take+cleanup+widespread"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=tuesday+francisco+take+cleanup+widespread"
         }
-      ]
+      ],
+      "transcript_source_type": "Archive 页面公开文字片段",
+      "model_analysis": {
+        "provider": "archive_transcript",
+        "judgment": "可优先核验",
+        "confidence": 0.35,
+        "basis": "依据 Archive 页面字幕/ASR 摘要和 TV-GKG 主题，仍需打开原片核验。"
+      }
     },
     {
       "id": "RT_20230324_003000_The_Modus_Operandi",
@@ -1012,7 +1088,7 @@
       },
       "tone": -1.99,
       "replay_url": "https://archive.org/details/RT_20230324_003000_The_Modus_Operandi",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1130,7 +1206,7 @@
       },
       "tone": -1.24,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_003000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1248,7 +1324,7 @@
       },
       "tone": -0.381,
       "replay_url": "https://archive.org/details/DW_20230324_003000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1366,7 +1442,7 @@
       },
       "tone": -2.532,
       "replay_url": "https://archive.org/details/DW_20230324_010000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1477,7 +1553,7 @@
       },
       "tone": -1.684,
       "replay_url": "https://archive.org/details/KRON_20230324_010000_KRON_4_News_at_6pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -1589,7 +1665,7 @@
       },
       "tone": -1.57,
       "replay_url": "https://archive.org/details/RT_20230324_010000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1691,7 +1767,7 @@
       },
       "tone": 0.123,
       "replay_url": "https://archive.org/details/CSPAN_20230324_013000_U.S._House_of_Representatives_U.S._House_of_Representatives",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1776,7 +1852,7 @@
       },
       "tone": -4.444,
       "replay_url": "https://archive.org/details/DW_20230324_020000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -1889,7 +1965,7 @@
       },
       "tone": -2.176,
       "replay_url": "https://archive.org/details/RT_20230324_013000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2006,7 +2082,7 @@
       },
       "tone": -1.421,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_010000_Witness__This_is_Congo",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2117,7 +2193,7 @@
       },
       "tone": -0.879,
       "replay_url": "https://archive.org/details/DW_20230324_011500_The_Plight_of_the_Pangolin",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -2234,7 +2310,7 @@
       },
       "tone": -1.556,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_020000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2352,7 +2428,7 @@
       },
       "tone": -0.961,
       "replay_url": "https://archive.org/details/DW_20230324_020200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2470,7 +2546,7 @@
       },
       "tone": -1.651,
       "replay_url": "https://archive.org/details/RT_20230324_020000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2582,7 +2658,7 @@
       },
       "tone": -2.812,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_012500_Members_of_Congress_Testify_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2657,7 +2733,7 @@
       },
       "tone": 2.148,
       "replay_url": "https://archive.org/details/SFGTV_20230324_010000_BOS_Public_Safety__Neighborhood_Services_Committee",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2733,7 +2809,7 @@
       },
       "tone": -0.354,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_023000_The_Forbidden_Reel__The_Era_of_Darkness",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -2850,7 +2926,7 @@
       },
       "tone": -1.96,
       "replay_url": "https://archive.org/details/DW_20230324_023000_Focus_on_Europe",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -2967,7 +3043,7 @@
       },
       "tone": -3.865,
       "replay_url": "https://archive.org/details/RT_20230324_023000_The_Cost_of_Everything",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3084,7 +3160,7 @@
       },
       "tone": -1.292,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_030000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3202,7 +3278,7 @@
       },
       "tone": -2.649,
       "replay_url": "https://archive.org/details/DW_20230324_030000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3315,7 +3391,7 @@
       },
       "tone": -1.54,
       "replay_url": "https://archive.org/details/DW_20230324_031500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3426,7 +3502,7 @@
       },
       "tone": -0.459,
       "replay_url": "https://archive.org/details/RT_20230324_030000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -3527,7 +3603,7 @@
       },
       "tone": 0.535,
       "replay_url": "https://archive.org/details/CSPAN_20230324_000000_U.S._House_of_Representatives",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3613,7 +3689,7 @@
       },
       "tone": -1.972,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_033000_People__Power__Europes_New_Moral_Crusade",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3731,7 +3807,7 @@
       },
       "tone": -1.256,
       "replay_url": "https://archive.org/details/RT_20230324_033000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -3843,7 +3919,7 @@
       },
       "tone": -1.141,
       "replay_url": "https://archive.org/details/DW_20230324_033000_Made_in_Germany",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -3954,7 +4030,7 @@
       },
       "tone": -2.385,
       "replay_url": "https://archive.org/details/DW_20230324_040000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -4069,7 +4145,7 @@
       },
       "tone": -1.514,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_040000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -4187,7 +4263,7 @@
       },
       "tone": -1.624,
       "replay_url": "https://archive.org/details/RT_20230324_040000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -4305,7 +4381,7 @@
       },
       "tone": -0.175,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_043000_The_Stream",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -4421,7 +4497,7 @@
       },
       "tone": -4.469,
       "replay_url": "https://archive.org/details/DW_20230324_050000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -4540,7 +4616,7 @@
       },
       "tone": -0.702,
       "replay_url": "https://archive.org/details/RT_20230324_043000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -4645,7 +4721,7 @@
       },
       "tone": -0.966,
       "replay_url": "https://archive.org/details/KRON_20230324_040000_KRON_4_News_at_9",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 65,
       "jev_label": "可选",
       "jev_reasons": [
@@ -4755,7 +4831,7 @@
       },
       "tone": -1.966,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_050000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -4867,7 +4943,7 @@
       },
       "tone": -0.84,
       "replay_url": "https://archive.org/details/DW_20230324_041500_The_Plight_of_the_Pangolin",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -4984,7 +5060,7 @@
       },
       "tone": -1.195,
       "replay_url": "https://archive.org/details/DW_20230324_050200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5102,7 +5178,7 @@
       },
       "tone": -2.408,
       "replay_url": "https://archive.org/details/RT_20230324_050000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5217,7 +5293,7 @@
       },
       "tone": -0.599,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_024100_Hearing_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5325,7 +5401,7 @@
       },
       "tone": 1.621,
       "replay_url": "https://archive.org/details/SFGTV_20230324_023000_Entertainment_Commission",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 77,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5435,7 +5511,7 @@
       },
       "tone": -0.07,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_053000_Witness__Defending_French_Justice",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 80,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5551,7 +5627,7 @@
       },
       "tone": 0.917,
       "replay_url": "https://archive.org/details/RT_20230324_053000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5651,7 +5727,7 @@
       },
       "tone": 2.381,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_050400_Heritage_Foundation_Lecture_on_Natural_Law",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5735,7 +5811,7 @@
       },
       "tone": -0.591,
       "replay_url": "https://archive.org/details/DW_20230324_053000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -5847,7 +5923,7 @@
       },
       "tone": -1.541,
       "replay_url": "https://archive.org/details/DW_20230324_060000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -5959,7 +6035,7 @@
       },
       "tone": -2.319,
       "replay_url": "https://archive.org/details/DW_20230324_061500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6076,7 +6152,7 @@
       },
       "tone": -1.921,
       "replay_url": "https://archive.org/details/RT_20230324_060000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6192,7 +6268,7 @@
       },
       "tone": -1.135,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_060000_Al_Jazeera_World__A_New_Face_Of_Palestinian_Resistance",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6310,7 +6386,7 @@
       },
       "tone": -2.375,
       "replay_url": "https://archive.org/details/DW_20230324_063000_Conflict_Zone",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6419,7 +6495,7 @@
       },
       "tone": -0.856,
       "replay_url": "https://archive.org/details/RT_20230324_063000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -6536,7 +6612,7 @@
       },
       "tone": -1.743,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_070000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6649,7 +6725,7 @@
       },
       "tone": -2.091,
       "replay_url": "https://archive.org/details/DW_20230324_070000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6766,7 +6842,7 @@
       },
       "tone": -2.101,
       "replay_url": "https://archive.org/details/RT_20230324_070000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6881,7 +6957,7 @@
       },
       "tone": 1.417,
       "replay_url": "https://archive.org/details/SFGTV_20230324_050000_Retirement_Board",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -6994,7 +7070,7 @@
       },
       "tone": -1.184,
       "replay_url": "https://archive.org/details/CNNW_20230324_020000_CNN_Tonight",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7108,7 +7184,7 @@
       },
       "tone": -0.232,
       "replay_url": "https://archive.org/details/CNNW_20230324_050000_CNN_Primetime",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7225,7 +7301,7 @@
       },
       "tone": -0.751,
       "replay_url": "https://archive.org/details/RT_20230324_073000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7331,7 +7407,7 @@
       },
       "tone": 1.307,
       "replay_url": "https://archive.org/details/SFGTV_20230324_070000_Small_Business_Commission",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7415,7 +7491,7 @@
       },
       "tone": -0.961,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_073000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7533,7 +7609,7 @@
       },
       "tone": -0.721,
       "replay_url": "https://archive.org/details/DW_20230324_073000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7641,7 +7717,7 @@
       },
       "tone": -0.118,
       "replay_url": "https://archive.org/details/CSPAN_20230324_062500_U.S._House_of_Representatives_Debate_on_the_GOP_Parents_Bill_of_Rights",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 78,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7754,7 +7830,7 @@
       },
       "tone": -2.153,
       "replay_url": "https://archive.org/details/RT_20230324_080000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7871,7 +7947,7 @@
       },
       "tone": -2.158,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_080000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 84,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -7983,7 +8059,7 @@
       },
       "tone": -2.812,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_072000_Members_of_Congress_Testify_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -8059,7 +8135,7 @@
       },
       "tone": -1.913,
       "replay_url": "https://archive.org/details/DW_20230324_080000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -8176,7 +8252,7 @@
       },
       "tone": -0.292,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_083000_The_Stream",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -8294,7 +8370,7 @@
       },
       "tone": -0.629,
       "replay_url": "https://archive.org/details/RT_20230324_083000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -8406,7 +8482,7 @@
       },
       "tone": 0.942,
       "replay_url": "https://archive.org/details/CSPAN2_20230324_060200_Defense_Secretary_Testifies_on_Presidents_2024_Budget",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -8485,7 +8561,7 @@
       },
       "tone": -0.755,
       "replay_url": "https://archive.org/details/DW_20230324_083000_Global_3000",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -8569,7 +8645,7 @@
       },
       "tone": -0.524,
       "replay_url": "https://archive.org/details/KPIX_20230324_083700_The_Late_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 61,
       "jev_label": "可选",
       "jev_reasons": [
@@ -8653,7 +8729,7 @@
       },
       "tone": -2.019,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_090000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -8771,7 +8847,7 @@
       },
       "tone": -2.224,
       "replay_url": "https://archive.org/details/RT_20230324_090000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -8880,7 +8956,7 @@
       },
       "tone": -1.585,
       "replay_url": "https://archive.org/details/DW_20230324_090000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -8997,7 +9073,7 @@
       },
       "tone": 0.462,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_093000_101_East__North_Koreas_Most_Powerful_Woman",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -9110,7 +9186,7 @@
       },
       "tone": -0.088,
       "replay_url": "https://archive.org/details/CNBC_20230324_080000_Squawk_Box_Europe",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 71,
       "jev_label": "可选",
       "jev_reasons": [
@@ -9222,7 +9298,7 @@
       },
       "tone": -0.758,
       "replay_url": "https://archive.org/details/DW_20230324_091500_The_Invisible_River_that_Flows",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -9331,7 +9407,7 @@
       },
       "tone": -2.5,
       "replay_url": "https://archive.org/details/DW_20230324_100000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -9448,7 +9524,7 @@
       },
       "tone": -1.667,
       "replay_url": "https://archive.org/details/DW_20230324_101500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -9565,7 +9641,7 @@
       },
       "tone": 0.962,
       "replay_url": "https://archive.org/details/RT_20230324_093000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -9680,7 +9756,7 @@
       },
       "tone": -1.263,
       "replay_url": "https://archive.org/details/CNNW_20230324_090000_Early_Start_With_Christine_Romans",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -9796,7 +9872,7 @@
       },
       "tone": -2.48,
       "replay_url": "https://archive.org/details/RT_20230324_100000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -9914,7 +9990,7 @@
       },
       "tone": -0.492,
       "replay_url": "https://archive.org/details/RT_20230324_103000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10032,7 +10108,7 @@
       },
       "tone": -2.206,
       "replay_url": "https://archive.org/details/DW_20230324_103000_Conflict_Zone",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10147,7 +10223,7 @@
       },
       "tone": -0.06,
       "replay_url": "https://archive.org/details/KRON_20230324_110000_KRON_4_News_at_4am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10253,7 +10329,7 @@
       },
       "tone": -1.059,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_100000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -10370,7 +10446,7 @@
       },
       "tone": -2.581,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_110000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10488,7 +10564,7 @@
       },
       "tone": -2.287,
       "replay_url": "https://archive.org/details/RT_20230324_110000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10603,7 +10679,7 @@
       },
       "tone": -0.618,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_083600_Hearing_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10707,7 +10783,7 @@
       },
       "tone": -1.945,
       "replay_url": "https://archive.org/details/DW_20230324_110000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -10823,7 +10899,7 @@
       },
       "tone": -1.206,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_113000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -10923,7 +10999,7 @@
       },
       "tone": 2.38,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_105800_Heritage_Foundation_Lecture_on_Natural_Law",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11003,7 +11079,7 @@
       },
       "tone": -0.822,
       "replay_url": "https://archive.org/details/KRON_20230324_113000_KRON_4_News_at_430am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 79,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11115,7 +11191,7 @@
       },
       "tone": -1.26,
       "replay_url": "https://archive.org/details/RT_20230324_113000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 84,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11233,7 +11309,7 @@
       },
       "tone": -0.361,
       "replay_url": "https://archive.org/details/DW_20230324_113000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11342,7 +11418,7 @@
       },
       "tone": -2.114,
       "replay_url": "https://archive.org/details/DW_20230324_120000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -11459,7 +11535,7 @@
       },
       "tone": -2.066,
       "replay_url": "https://archive.org/details/RT_20230324_120000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11572,7 +11648,7 @@
       },
       "tone": -0.378,
       "replay_url": "https://archive.org/details/KRON_20230324_120000_KRON_4_News_at_5am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 77,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11685,7 +11761,7 @@
       },
       "tone": -0.397,
       "replay_url": "https://archive.org/details/RT_20230324_123000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11803,7 +11879,7 @@
       },
       "tone": 0.015,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_120000_Al_Jazeera_Investigations__The_Gold_Mafia_The_Laundry_Service",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -11920,7 +11996,7 @@
       },
       "tone": -0.023,
       "replay_url": "https://archive.org/details/DW_20230324_123000_In_Good_Shape",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -12033,7 +12109,7 @@
       },
       "tone": -0.632,
       "replay_url": "https://archive.org/details/DW_20230324_130000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -12146,7 +12222,7 @@
       },
       "tone": -0.711,
       "replay_url": "https://archive.org/details/KPIX_20230324_120000_CBS_News_Bay_Area_Morning_Edition_5am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -12248,7 +12324,7 @@
       },
       "tone": 1.331,
       "replay_url": "https://archive.org/details/SFGTV_20230324_040500_BOS_Government_Audits_and_Oversight_Committee",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -12324,7 +12400,7 @@
       },
       "tone": -1.544,
       "replay_url": "https://archive.org/details/DW_20230324_133000_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -12441,7 +12517,7 @@
       },
       "tone": -2.367,
       "replay_url": "https://archive.org/details/RT_20230324_130000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -12553,7 +12629,7 @@
       },
       "tone": -1.739,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_130000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -12663,7 +12739,7 @@
       },
       "tone": -0.714,
       "replay_url": "https://archive.org/details/DW_20230324_134500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -12780,7 +12856,7 @@
       },
       "tone": 0.801,
       "replay_url": "https://archive.org/details/RT_20230324_133000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -12894,7 +12970,7 @@
       },
       "tone": -0.192,
       "replay_url": "https://archive.org/details/KRON_20230324_130000_KRON_4_News_at_6am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 79,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -13007,7 +13083,7 @@
       },
       "tone": -2.789,
       "replay_url": "https://archive.org/details/RT_20230324_140000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -13125,7 +13201,7 @@
       },
       "tone": -3.502,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_140000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -13224,7 +13300,7 @@
       },
       "tone": -0.471,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_131800_Former_White_House_Lawyer_on_Democracy__Presidential_Elections",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -13299,7 +13375,7 @@
       },
       "tone": -2.14,
       "replay_url": "https://archive.org/details/DW_20230324_140000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -13405,7 +13481,7 @@
       },
       "tone": -1.486,
       "replay_url": "https://archive.org/details/DW_20230324_143000_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -13522,7 +13598,7 @@
       },
       "tone": -0.441,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_143000_The_Stream",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -13639,7 +13715,7 @@
       },
       "tone": -0.249,
       "replay_url": "https://archive.org/details/KRON_20230324_140000_KRON_4_News_at_7am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -13745,7 +13821,7 @@
       },
       "tone": -0.703,
       "replay_url": "https://archive.org/details/RT_20230324_143000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -13853,7 +13929,7 @@
       },
       "tone": -2.145,
       "replay_url": "https://archive.org/details/DW_20230324_150000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -13970,7 +14046,7 @@
       },
       "tone": -2.058,
       "replay_url": "https://archive.org/details/RT_20230324_150000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14088,7 +14164,7 @@
       },
       "tone": -0.765,
       "replay_url": "https://archive.org/details/DW_20230324_144500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14206,7 +14282,7 @@
       },
       "tone": -0.189,
       "replay_url": "https://archive.org/details/RT_20230324_153000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14317,7 +14393,7 @@
       },
       "tone": -1.359,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_150000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -14434,7 +14510,7 @@
       },
       "tone": 0.073,
       "replay_url": "https://archive.org/details/DW_20230324_153000_Eco_India",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14552,7 +14628,7 @@
       },
       "tone": -1.417,
       "replay_url": "https://archive.org/details/RT_20230324_160000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14670,7 +14746,7 @@
       },
       "tone": -2.727,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_160000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14770,7 +14846,7 @@
       },
       "tone": 3.842,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_153300_Michigan_Governor_Gives_State_of_the_State_Address",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 85,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -14846,7 +14922,7 @@
       },
       "tone": -2.306,
       "replay_url": "https://archive.org/details/DW_20230324_160000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -14954,7 +15030,7 @@
       },
       "tone": -1.5,
       "replay_url": "https://archive.org/details/DW_20230324_163000_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -15071,7 +15147,7 @@
       },
       "tone": -0.892,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_163000_The_Forbidden_Reel__The_Era_of_Darkness",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -15183,7 +15259,7 @@
       },
       "tone": 1.144,
       "replay_url": "https://archive.org/details/CSPAN2_20230324_130400_U.S._Trade_Representative_Testifies_on_2023_Agenda",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -15268,7 +15344,7 @@
       },
       "tone": -0.517,
       "replay_url": "https://archive.org/details/DW_20230324_164500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -15386,7 +15462,7 @@
       },
       "tone": -0.584,
       "replay_url": "https://archive.org/details/RT_20230324_163000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -15495,7 +15571,7 @@
       },
       "tone": -2.501,
       "replay_url": "https://archive.org/details/DW_20230324_170000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -15612,7 +15688,7 @@
       },
       "tone": -2.82,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_170000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -15721,7 +15797,7 @@
       },
       "tone": -0.843,
       "replay_url": "https://archive.org/details/DW_20230324_171500_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -15838,7 +15914,7 @@
       },
       "tone": -2.222,
       "replay_url": "https://archive.org/details/RT_20230324_170000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -15956,7 +16032,7 @@
       },
       "tone": -1.869,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_173000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16054,7 +16130,7 @@
       },
       "tone": -0.741,
       "replay_url": "https://archive.org/details/CSPAN_20230324_175600_President__First_Lady_Greet_Canadian_PM_Trudeau__His_Wife",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 78,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16139,7 +16215,7 @@
       },
       "tone": 2.083,
       "replay_url": "https://archive.org/details/DW_20230324_173000_Afrimaxx",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16257,7 +16333,7 @@
       },
       "tone": -0.08,
       "replay_url": "https://archive.org/details/CSPAN2_20230324_173200_Secretary_of_State_on_Foreign_Policy_Priorities__2024_Budget",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16361,7 +16437,7 @@
       },
       "tone": -2.196,
       "replay_url": "https://archive.org/details/DW_20230324_180000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -16475,7 +16551,7 @@
       },
       "tone": 1.069,
       "replay_url": "https://archive.org/details/RT_20230324_173000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16593,7 +16669,7 @@
       },
       "tone": -1.955,
       "replay_url": "https://archive.org/details/RT_20230324_180000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16705,7 +16781,7 @@
       },
       "tone": 1.174,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_170900_European_Union_Commissioner_on_Relations_With_U.S.",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16790,7 +16866,7 @@
       },
       "tone": -0.767,
       "replay_url": "https://archive.org/details/RT_20230324_183000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -16903,7 +16979,7 @@
       },
       "tone": -0.646,
       "replay_url": "https://archive.org/details/DW_20230324_181500_The_Plight_of_the_Pangolin",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -17020,7 +17096,7 @@
       },
       "tone": -2.763,
       "replay_url": "https://archive.org/details/RT_20230324_190000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -17131,7 +17207,7 @@
       },
       "tone": -1.91,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_180000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -17248,7 +17324,7 @@
       },
       "tone": -3.04,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_190000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -17360,7 +17436,7 @@
       },
       "tone": -1.766,
       "replay_url": "https://archive.org/details/DW_20230324_190000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -17459,7 +17535,7 @@
       },
       "tone": 1.473,
       "replay_url": "https://archive.org/details/CSPAN_20230324_130000_U.S._House_of_Representatives_U.S._House_of_Representatives",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 66,
       "jev_label": "可选",
       "jev_reasons": [
@@ -17565,7 +17641,7 @@
       },
       "tone": -1.668,
       "replay_url": "https://archive.org/details/CSPAN_20230324_175900_Washington_Journal_Rep._Andy_Biggs",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 80,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -17671,7 +17747,7 @@
       },
       "tone": -0.358,
       "replay_url": "https://archive.org/details/CSPAN_20230324_194000_House_Speaker_Holds_Briefing_on_Parents_Bill_of_Rights",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 78,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -17784,7 +17860,7 @@
       },
       "tone": -1.28,
       "replay_url": "https://archive.org/details/RT_20230324_193000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -17902,7 +17978,7 @@
       },
       "tone": 1.045,
       "replay_url": "https://archive.org/details/SFGTV_20230324_160000_Full_Board_of_Supervisors",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18015,7 +18091,7 @@
       },
       "tone": -2.94,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_193000_UpFront",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18133,7 +18209,7 @@
       },
       "tone": 0.302,
       "replay_url": "https://archive.org/details/CNNW_20230324_190000_CNN_Newsroom",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18248,7 +18324,7 @@
       },
       "tone": -0.051,
       "replay_url": "https://archive.org/details/DW_20230324_193000_Eco_Africa",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18356,7 +18432,7 @@
       },
       "tone": 0.066,
       "replay_url": "https://archive.org/details/KRON_20230324_190000_KRON_4_News_at_12Noon",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 69,
       "jev_label": "可选",
       "jev_reasons": [
@@ -18468,7 +18544,7 @@
       },
       "tone": -3.064,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_200000_The_Bottom_Line",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18580,7 +18656,7 @@
       },
       "tone": -2.099,
       "replay_url": "https://archive.org/details/DW_20230324_200000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -18697,7 +18773,7 @@
       },
       "tone": -1.536,
       "replay_url": "https://archive.org/details/RT_20230324_200000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18815,7 +18891,7 @@
       },
       "tone": -3.064,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_200000_The_Bottom_Line",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -18927,7 +19003,7 @@
       },
       "tone": -2.099,
       "replay_url": "https://archive.org/details/DW_20230324_200000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -19044,7 +19120,7 @@
       },
       "tone": -1.536,
       "replay_url": "https://archive.org/details/RT_20230324_200000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19142,7 +19218,7 @@
       },
       "tone": -0.488,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_193100_Former_White_House_Lawyer_on_Democracy__Presidential_Elections",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -19218,7 +19294,7 @@
       },
       "tone": -0.365,
       "replay_url": "https://archive.org/details/CSPAN_20230324_194500_President_Biden__Canadian_Prime_Minister_Hold_Press_Coference",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19299,7 +19375,7 @@
       },
       "tone": 0.585,
       "replay_url": "https://archive.org/details/SFGTV_20230324_120000_Full_Board_of_Supervisors",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 77,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19412,7 +19488,7 @@
       },
       "tone": 0.106,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_203000_Women_Make_Science__Kyrgyzstans_Space_School",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19530,7 +19606,7 @@
       },
       "tone": -0.576,
       "replay_url": "https://archive.org/details/DW_20230324_203000_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19645,7 +19721,7 @@
       },
       "tone": 0.908,
       "replay_url": "https://archive.org/details/SFGTV_20230324_220000_Women_at_Work",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19755,7 +19831,7 @@
       },
       "tone": -0.302,
       "replay_url": "https://archive.org/details/CSPAN_20230324_200600_Public_Affairs_Events",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19869,7 +19945,7 @@
       },
       "tone": 0.163,
       "replay_url": "https://archive.org/details/CSPAN_20230324_204400_President_Biden__Canadian_Prime_Minister_Hold_Press_Coference",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -19980,7 +20056,7 @@
       },
       "tone": -0.859,
       "replay_url": "https://archive.org/details/CSPAN_20230324_212900_House_Minority_Leader_Holds_Weekly_Briefing",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20094,7 +20170,7 @@
       },
       "tone": 1.296,
       "replay_url": "https://archive.org/details/RT_20230324_213000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20207,7 +20283,7 @@
       },
       "tone": -1.259,
       "replay_url": "https://archive.org/details/DW_20230324_213000_DW_News_Africa",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20324,7 +20400,7 @@
       },
       "tone": -2.222,
       "replay_url": "https://archive.org/details/RT_20230324_220000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20440,7 +20516,7 @@
       },
       "tone": -3.285,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_210000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20559,7 +20635,7 @@
       },
       "tone": -3.349,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_220000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20678,7 +20754,7 @@
       },
       "tone": -0.532,
       "replay_url": "https://archive.org/details/CNNW_20230324_200000_The_Lead_With_Jake_Tapper",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20789,7 +20865,7 @@
       },
       "tone": -0.075,
       "replay_url": "https://archive.org/details/CNNW_20230324_210000_The_Lead_With_Jake_Tapper",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 69,
       "jev_label": "可选",
       "jev_reasons": [
@@ -20887,7 +20963,7 @@
       },
       "tone": 3.842,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_214500_Michigan_Governor_Gives_State_of_the_State_Address",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 85,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -20963,7 +21039,7 @@
       },
       "tone": -0.23,
       "replay_url": "https://archive.org/details/CSPAN_20230324_221300_Boris_Johnson_Testifies_on_Allegations_He_Misled_Parliament_Part_2",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21076,7 +21152,7 @@
       },
       "tone": -0.583,
       "replay_url": "https://archive.org/details/DW_20230324_220200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21188,7 +21264,7 @@
       },
       "tone": -0.595,
       "replay_url": "https://archive.org/details/RT_20230324_223000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -21305,7 +21381,7 @@
       },
       "tone": -2.095,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_223000_Counting_the_Cost",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21420,7 +21496,7 @@
       },
       "tone": -0.073,
       "replay_url": "https://archive.org/details/KRON_20230324_220000_KRON_4_News_at_3pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21530,7 +21606,7 @@
       },
       "tone": -3.495,
       "replay_url": "https://archive.org/details/DW_20230324_220000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21642,7 +21718,7 @@
       },
       "tone": 0.779,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_233000_Studio_B_Unscripted__Ai_Weiwei__Anish_Kapoor_P1",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -21759,7 +21835,7 @@
       },
       "tone": -1.024,
       "replay_url": "https://archive.org/details/DW_20230324_233000_DW_News_Africa",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21877,7 +21953,7 @@
       },
       "tone": -2.032,
       "replay_url": "https://archive.org/details/RT_20230324_230000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -21989,7 +22065,7 @@
       },
       "tone": 1.174,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_231800_European_Union_Commissioner_on_Relations_With_U.S.",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22065,7 +22141,7 @@
       },
       "tone": -2.833,
       "replay_url": "https://archive.org/details/DW_20230324_210000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -22182,7 +22258,7 @@
       },
       "tone": -0.682,
       "replay_url": "https://archive.org/details/RT_20230324_203000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22300,7 +22376,7 @@
       },
       "tone": -1.813,
       "replay_url": "https://archive.org/details/DW_20230324_211500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22411,7 +22487,7 @@
       },
       "tone": -3.005,
       "replay_url": "https://archive.org/details/DW_20230324_230000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22529,7 +22605,7 @@
       },
       "tone": -2.203,
       "replay_url": "https://archive.org/details/RT_20230324_210000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22587,8 +22663,8 @@
     {
       "id": "DW_20230324_231500_Business_-_News",
       "title": "DW 20230324 231500 Business - News",
-      "title_candidate": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, st…",
-      "summary": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector.…",
+      "title_candidate": "DW 电视广播：MEDIA_SOCIAL、ECON_FOREIGNINVEST、US",
+      "summary": "该条 DW 广播记录由 TV-GKG 字幕知识图谱提取；主题信号包括 MEDIA_SOCIAL、ECON_FOREIGNINVEST、WB_471_ECONOMIC_GROWTH、WB_1078_DETERMINANTS_OF_GROWTH、WB_1081_FINANCE_AND_GROWTH；涉及地点字段包括 US、MJ、AS；Tone 为 -2.27。这是一条机器生成摘要，需打开原片核验。",
       "source": "DW",
       "source_url": "https://archive.org/details/DW_20230324_231500_Business_-_News",
       "date": "20230324231500",
@@ -22613,18 +22689,6 @@
         "GM"
       ],
       "keywords": [
-        "been",
-        "after",
-        "more",
-        "june",
-        "before",
-        "reminder",
-        "story",
-        "paris",
-        "cleaning",
-        "another",
-        "night",
-        "mass",
         "MEDIA_SOCIAL",
         "ECON_FOREIGNINVEST",
         "WB_471_ECONOMIC_GROWTH",
@@ -22632,22 +22696,28 @@
         "WB_1081_FINANCE_AND_GROWTH",
         "WB_863_FDI_SPILLOVERS",
         "TAX_FNCACT_WARRIORS",
-        "TAX_FNCACT_FACULTY"
+        "TAX_FNCACT_FACULTY",
+        "US",
+        "MJ",
+        "AS",
+        "RI",
+        "NI",
+        "MX",
+        "FR",
+        "GM"
       ],
       "extraction_methods": [
-        "TV-GKG 字幕主题",
-        "Archive 页面字幕/ASR 摘要"
+        "TV-GKG 字幕主题"
       ],
       "extraction_status": {
-        "caption": "archive_snippet",
-        "asr": "not_verified",
+        "caption": "available_metadata",
+        "asr": "not_in_snapshot",
         "ocr": "not_in_snapshot",
-        "lip_reading": "not_supported",
-        "text": "available"
+        "lip_reading": "not_supported"
       },
       "tone": -2.27,
       "replay_url": "https://archive.org/details/DW_20230324_231500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22656,21 +22726,8 @@
         "地点覆盖广",
         "主要电视来源"
       ],
-      "human_title": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, st…",
-      "human_summary": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector.…",
-      "related_links": [
-        {
-          "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=been+after+more+june+before"
-        },
-        {
-          "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=been+after+more+june+before"
-        }
-      ],
-      "transcript_text": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector. that's on top of your business after a short break. and john rodrigo, thanks with a nice it's avalanche. are my welcome to my podcast. love matters by and by the leverage teeth influences and experts to talk about all playing loved beg from day to day. nothing less of all these things and more in the new season of the",
-      "transcript_text_raw": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector. that's on top of your business after a short break. and john rodrigo, thanks with a nice it's avalanche. are my welcome to my podcast. love matters by and by the leverage teeth influences and experts to talk about all playing loved beg from day to day. nothing less of all these things and more in the new season of the",
-      "transcript_source": "https://archive.org/details/DW_20230324_231500_Business_-_News",
+      "transcript_text_raw": "",
+      "related_links": [],
       "visual_explorer_url": "https://visualexplorer.gdeltproject.org/tvv?id=DW_20230324_231500_Business_-_News",
       "source_links": [
         {
@@ -22684,23 +22741,8 @@
         {
           "label": "频道官网",
           "url": "https://www.dw.com/"
-        },
-        {
-          "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=been+after+more+june+before"
-        },
-        {
-          "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=been+after+more+june+before"
         }
-      ],
-      "transcript_source_type": "Archive 页面公开文字片段",
-      "model_analysis": {
-        "provider": "archive_transcript",
-        "judgment": "可优先核验",
-        "confidence": 0.35,
-        "basis": "依据 Archive 页面字幕/ASR 摘要和 TV-GKG 主题，仍需打开原片核验。"
-      }
+      ]
     },
     {
       "id": "ALJAZ_20230324_230000_News",
@@ -22765,7 +22807,7 @@
       },
       "tone": -2.987,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_230000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -22883,7 +22925,7 @@
       },
       "tone": -0.757,
       "replay_url": "https://archive.org/details/RT_20230324_233000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23001,7 +23043,7 @@
       },
       "tone": 0.072,
       "replay_url": "https://archive.org/details/DW_20230324_223000_Eco_India",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23061,8 +23103,8 @@
     {
       "id": "DW_20230324_000000_DW_News",
       "title": "DW 20230324 000000 DW News",
-      "title_candidate": "DW 电视广播：GENERAL_GOVERNMENT、EPU_POLICY_GOVERNMENT、RS",
-      "summary": "该条 DW 广播记录由 TV-GKG 字幕知识图谱提取；主题信号包括 GENERAL_GOVERNMENT、EPU_POLICY_GOVERNMENT、EPU_POLICY_CONGRESSIONAL、EPU_CATS_NATIONAL_SECURITY、RETIREMENT；涉及地点字段包括 RS、US、CH；Tone 为 -4.85。这是一条机器生成摘要，需打开原片核验。",
+      "title_candidate": "a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention.",
+      "summary": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year.",
       "source": "DW",
       "source_url": "https://archive.org/details/DW_20230324_000000_DW_News",
       "date": "20230324000000",
@@ -23085,6 +23127,18 @@
         "GM"
       ],
       "keywords": [
+        "news",
+        "these",
+        "stories",
+        "leaders",
+        "approved",
+        "increased",
+        "military",
+        "ukraine",
+        "because",
+        "shortage",
+        "keith",
+        "facing",
         "GENERAL_GOVERNMENT",
         "EPU_POLICY_GOVERNMENT",
         "EPU_POLICY_CONGRESSIONAL",
@@ -23092,26 +23146,22 @@
         "RETIREMENT",
         "PUBLIC_TRANSPORT",
         "SECURITY_SERVICES",
-        "ARMEDCONFLICT",
-        "RS",
-        "US",
-        "CH",
-        "FR",
-        "UP",
-        "GM"
+        "ARMEDCONFLICT"
       ],
       "extraction_methods": [
-        "TV-GKG 字幕主题"
+        "TV-GKG 字幕主题",
+        "Archive 页面字幕/ASR 摘要"
       ],
       "extraction_status": {
-        "caption": "available_metadata",
-        "asr": "not_in_snapshot",
+        "caption": "archive_snippet",
+        "asr": "not_verified",
         "ocr": "not_in_snapshot",
-        "lip_reading": "not_supported"
+        "lip_reading": "not_supported",
+        "text": "available"
       },
       "tone": -4.854,
       "replay_url": "https://archive.org/details/DW_20230324_000000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23121,8 +23171,21 @@
         "Tone 信号显著",
         "主要电视来源"
       ],
-      "transcript_text_raw": "",
-      "related_links": [],
+      "human_title": "a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention.",
+      "human_summary": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year.",
+      "related_links": [
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=news+these+stories+leaders+approved"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=news+these+stories+leaders+approved"
+        }
+      ],
+      "transcript_text": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year. the talk.",
+      "transcript_text_raw": "ah, ah ah ah ah, this is dw news, and these are our top stories. a you leaders have approved and increased in military i to ukraine because of the shortage keith is facing in its fight against roches invention. the plan will see you crying, receive $1000000.00 rounds about hillary ammunition over the next year. the talk.",
+      "transcript_source": "https://archive.org/details/DW_20230324_000000_DW_News",
       "visual_explorer_url": "https://visualexplorer.gdeltproject.org/tvv?id=DW_20230324_000000_DW_News",
       "source_links": [
         {
@@ -23136,8 +23199,23 @@
         {
           "label": "频道官网",
           "url": "https://www.dw.com/"
+        },
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=news+these+stories+leaders+approved"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=news+these+stories+leaders+approved"
         }
-      ]
+      ],
+      "transcript_source_type": "Archive 页面公开文字片段",
+      "model_analysis": {
+        "provider": "archive_transcript",
+        "judgment": "可优先核验",
+        "confidence": 0.35,
+        "basis": "依据 Archive 页面字幕/ASR 摘要和 TV-GKG 主题，仍需打开原片核验。"
+      }
     },
     {
       "id": "KGO_20230324_000000_ABC7_News_500PM",
@@ -23195,7 +23273,7 @@
       },
       "tone": -2.242,
       "replay_url": "https://archive.org/details/KGO_20230324_000000_ABC7_News_500PM",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -23301,7 +23379,7 @@
       },
       "tone": -1.564,
       "replay_url": "https://archive.org/details/KRON_20230324_000000_KRON_4_News_at_5pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23411,7 +23489,7 @@
       },
       "tone": -1.602,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_000000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23529,7 +23607,7 @@
       },
       "tone": -0.816,
       "replay_url": "https://archive.org/details/DW_20230324_000200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23647,7 +23725,7 @@
       },
       "tone": -2.138,
       "replay_url": "https://archive.org/details/RT_20230324_000000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23705,8 +23783,8 @@
     {
       "id": "KRON_20230324_003000_KRON_4_News_at_530pm",
       "title": "KRON 20230324 003000 KRON 4 News at 530pm",
-      "title_candidate": "KRON 电视广播：BAN、TAX_DISEASE_INFECTION、US",
-      "summary": "该条 KRON 广播记录由 TV-GKG 字幕知识图谱提取；主题信号包括 BAN、TAX_DISEASE_INFECTION、TAX_FNCACT_ATHLETE、CRISISLEX_T01_CAUTION_ADVICE、MANMADE_DISASTER_WITHOUT_POWER；涉及地点字段包括 US、CH；Tone 为 0.00。这是一条机器生成摘要，需打开原片核验。",
+      "title_candidate": ">> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed.",
+      "summary": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
       "source": "KRON",
       "source_url": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm",
       "date": "20230324003000",
@@ -23725,6 +23803,18 @@
         "CH"
       ],
       "keywords": [
+        "tuesday",
+        "francisco",
+        "take",
+        "cleanup",
+        "widespread",
+        "damage",
+        "after",
+        "storm",
+        "continued",
+        "today",
+        "first",
+        "yoon",
         "BAN",
         "TAX_DISEASE_INFECTION",
         "TAX_FNCACT_ATHLETE",
@@ -23732,30 +23822,43 @@
         "MANMADE_DISASTER_WITHOUT_POWER",
         "POWER_OUTAGE",
         "TAX_ETHNICITY_AMERICANS",
-        "CRISISLEX_C07_SAFETY",
-        "US",
-        "CH"
+        "CRISISLEX_C07_SAFETY"
       ],
       "extraction_methods": [
-        "TV-GKG 字幕主题"
+        "TV-GKG 字幕主题",
+        "Archive 页面字幕/ASR 摘要"
       ],
       "extraction_status": {
-        "caption": "available_metadata",
-        "asr": "not_in_snapshot",
+        "caption": "archive_snippet",
+        "asr": "not_verified",
         "ocr": "not_in_snapshot",
-        "lip_reading": "not_supported"
+        "lip_reading": "not_supported",
+        "text": "available"
       },
       "tone": 0.0,
       "replay_url": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
         "有 Archive 回放",
         "主题密度高"
       ],
-      "transcript_text_raw": "",
-      "related_links": [],
+      "human_title": ">> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed.",
+      "human_summary": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
+      "related_links": [
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=tuesday+francisco+take+cleanup+widespread"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=tuesday+francisco+take+cleanup+widespread"
+        }
+      ],
+      "transcript_text": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
+      "transcript_text_raw": "cleanup from the widespread damage after tuesday storm continued in san francisco today. >> our first that yoon has that part of our coverage. >> take a drive to san francisco and it won't take long to notice the lingering impact from tuesday still owed. that includes downed trees, tree lives and power",
+      "transcript_source": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm",
       "visual_explorer_url": "https://visualexplorer.gdeltproject.org/tvv?id=KRON_20230324_003000_KRON_4_News_at_530pm",
       "source_links": [
         {
@@ -23765,8 +23868,23 @@
         {
           "label": "Internet Archive 原片",
           "url": "https://archive.org/details/KRON_20230324_003000_KRON_4_News_at_530pm"
+        },
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=tuesday+francisco+take+cleanup+widespread"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=tuesday+francisco+take+cleanup+widespread"
         }
-      ]
+      ],
+      "transcript_source_type": "Archive 页面公开文字片段",
+      "model_analysis": {
+        "provider": "archive_transcript",
+        "judgment": "可优先核验",
+        "confidence": 0.35,
+        "basis": "依据 Archive 页面字幕/ASR 摘要和 TV-GKG 主题，仍需打开原片核验。"
+      }
     },
     {
       "id": "RT_20230324_003000_The_Modus_Operandi",
@@ -23831,7 +23949,7 @@
       },
       "tone": -1.99,
       "replay_url": "https://archive.org/details/RT_20230324_003000_The_Modus_Operandi",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -23949,7 +24067,7 @@
       },
       "tone": -1.24,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_003000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24067,7 +24185,7 @@
       },
       "tone": -0.381,
       "replay_url": "https://archive.org/details/DW_20230324_003000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24185,7 +24303,7 @@
       },
       "tone": -2.532,
       "replay_url": "https://archive.org/details/DW_20230324_010000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24296,7 +24414,7 @@
       },
       "tone": -1.684,
       "replay_url": "https://archive.org/details/KRON_20230324_010000_KRON_4_News_at_6pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -24408,7 +24526,7 @@
       },
       "tone": -1.57,
       "replay_url": "https://archive.org/details/RT_20230324_010000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24510,7 +24628,7 @@
       },
       "tone": 0.123,
       "replay_url": "https://archive.org/details/CSPAN_20230324_013000_U.S._House_of_Representatives_U.S._House_of_Representatives",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24595,7 +24713,7 @@
       },
       "tone": -4.444,
       "replay_url": "https://archive.org/details/DW_20230324_020000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24708,7 +24826,7 @@
       },
       "tone": -2.176,
       "replay_url": "https://archive.org/details/RT_20230324_013000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24825,7 +24943,7 @@
       },
       "tone": -1.421,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_010000_Witness__This_is_Congo",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -24936,7 +25054,7 @@
       },
       "tone": -0.879,
       "replay_url": "https://archive.org/details/DW_20230324_011500_The_Plight_of_the_Pangolin",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -25053,7 +25171,7 @@
       },
       "tone": -1.556,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_020000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25171,7 +25289,7 @@
       },
       "tone": -0.961,
       "replay_url": "https://archive.org/details/DW_20230324_020200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25289,7 +25407,7 @@
       },
       "tone": -1.651,
       "replay_url": "https://archive.org/details/RT_20230324_020000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25401,7 +25519,7 @@
       },
       "tone": -2.812,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_012500_Members_of_Congress_Testify_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25476,7 +25594,7 @@
       },
       "tone": 2.148,
       "replay_url": "https://archive.org/details/SFGTV_20230324_010000_BOS_Public_Safety__Neighborhood_Services_Committee",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25552,7 +25670,7 @@
       },
       "tone": -0.354,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_023000_The_Forbidden_Reel__The_Era_of_Darkness",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -25669,7 +25787,7 @@
       },
       "tone": -1.96,
       "replay_url": "https://archive.org/details/DW_20230324_023000_Focus_on_Europe",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25786,7 +25904,7 @@
       },
       "tone": -3.865,
       "replay_url": "https://archive.org/details/RT_20230324_023000_The_Cost_of_Everything",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -25903,7 +26021,7 @@
       },
       "tone": -1.292,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_030000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -26021,7 +26139,7 @@
       },
       "tone": -2.649,
       "replay_url": "https://archive.org/details/DW_20230324_030000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -26134,7 +26252,7 @@
       },
       "tone": -1.54,
       "replay_url": "https://archive.org/details/DW_20230324_031500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -26245,7 +26363,7 @@
       },
       "tone": -0.459,
       "replay_url": "https://archive.org/details/RT_20230324_030000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -26346,7 +26464,7 @@
       },
       "tone": 0.535,
       "replay_url": "https://archive.org/details/CSPAN_20230324_000000_U.S._House_of_Representatives",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -26432,7 +26550,7 @@
       },
       "tone": -1.972,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_033000_People__Power__Europes_New_Moral_Crusade",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -26550,7 +26668,7 @@
       },
       "tone": -1.256,
       "replay_url": "https://archive.org/details/RT_20230324_033000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -26662,7 +26780,7 @@
       },
       "tone": -1.141,
       "replay_url": "https://archive.org/details/DW_20230324_033000_Made_in_Germany",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -26773,7 +26891,7 @@
       },
       "tone": -2.385,
       "replay_url": "https://archive.org/details/DW_20230324_040000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -26888,7 +27006,7 @@
       },
       "tone": -1.514,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_040000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27006,7 +27124,7 @@
       },
       "tone": -1.624,
       "replay_url": "https://archive.org/details/RT_20230324_040000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27124,7 +27242,7 @@
       },
       "tone": -0.175,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_043000_The_Stream",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27240,7 +27358,7 @@
       },
       "tone": -4.469,
       "replay_url": "https://archive.org/details/DW_20230324_050000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27359,7 +27477,7 @@
       },
       "tone": -0.702,
       "replay_url": "https://archive.org/details/RT_20230324_043000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27464,7 +27582,7 @@
       },
       "tone": -0.966,
       "replay_url": "https://archive.org/details/KRON_20230324_040000_KRON_4_News_at_9",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 65,
       "jev_label": "可选",
       "jev_reasons": [
@@ -27574,7 +27692,7 @@
       },
       "tone": -1.966,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_050000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27686,7 +27804,7 @@
       },
       "tone": -0.84,
       "replay_url": "https://archive.org/details/DW_20230324_041500_The_Plight_of_the_Pangolin",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -27803,7 +27921,7 @@
       },
       "tone": -1.195,
       "replay_url": "https://archive.org/details/DW_20230324_050200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -27921,7 +28039,7 @@
       },
       "tone": -2.408,
       "replay_url": "https://archive.org/details/RT_20230324_050000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28036,7 +28154,7 @@
       },
       "tone": -0.599,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_024100_Hearing_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28144,7 +28262,7 @@
       },
       "tone": 1.621,
       "replay_url": "https://archive.org/details/SFGTV_20230324_023000_Entertainment_Commission",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 77,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28254,7 +28372,7 @@
       },
       "tone": -0.07,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_053000_Witness__Defending_French_Justice",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 80,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28370,7 +28488,7 @@
       },
       "tone": 0.917,
       "replay_url": "https://archive.org/details/RT_20230324_053000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28470,7 +28588,7 @@
       },
       "tone": 2.381,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_050400_Heritage_Foundation_Lecture_on_Natural_Law",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28554,7 +28672,7 @@
       },
       "tone": -0.591,
       "replay_url": "https://archive.org/details/DW_20230324_053000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28666,7 +28784,7 @@
       },
       "tone": -1.541,
       "replay_url": "https://archive.org/details/DW_20230324_060000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -28778,7 +28896,7 @@
       },
       "tone": -2.319,
       "replay_url": "https://archive.org/details/DW_20230324_061500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -28895,7 +29013,7 @@
       },
       "tone": -1.921,
       "replay_url": "https://archive.org/details/RT_20230324_060000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29011,7 +29129,7 @@
       },
       "tone": -1.135,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_060000_Al_Jazeera_World__A_New_Face_Of_Palestinian_Resistance",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29129,7 +29247,7 @@
       },
       "tone": -2.375,
       "replay_url": "https://archive.org/details/DW_20230324_063000_Conflict_Zone",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29238,7 +29356,7 @@
       },
       "tone": -0.856,
       "replay_url": "https://archive.org/details/RT_20230324_063000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -29355,7 +29473,7 @@
       },
       "tone": -1.743,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_070000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29468,7 +29586,7 @@
       },
       "tone": -2.091,
       "replay_url": "https://archive.org/details/DW_20230324_070000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29585,7 +29703,7 @@
       },
       "tone": -2.101,
       "replay_url": "https://archive.org/details/RT_20230324_070000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29700,7 +29818,7 @@
       },
       "tone": 1.417,
       "replay_url": "https://archive.org/details/SFGTV_20230324_050000_Retirement_Board",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29813,7 +29931,7 @@
       },
       "tone": -1.184,
       "replay_url": "https://archive.org/details/CNNW_20230324_020000_CNN_Tonight",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -29927,7 +30045,7 @@
       },
       "tone": -0.232,
       "replay_url": "https://archive.org/details/CNNW_20230324_050000_CNN_Primetime",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30044,7 +30162,7 @@
       },
       "tone": -0.751,
       "replay_url": "https://archive.org/details/RT_20230324_073000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30150,7 +30268,7 @@
       },
       "tone": 1.307,
       "replay_url": "https://archive.org/details/SFGTV_20230324_070000_Small_Business_Commission",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30234,7 +30352,7 @@
       },
       "tone": -0.961,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_073000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30352,7 +30470,7 @@
       },
       "tone": -0.721,
       "replay_url": "https://archive.org/details/DW_20230324_073000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30460,7 +30578,7 @@
       },
       "tone": -0.118,
       "replay_url": "https://archive.org/details/CSPAN_20230324_062500_U.S._House_of_Representatives_Debate_on_the_GOP_Parents_Bill_of_Rights",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 78,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30573,7 +30691,7 @@
       },
       "tone": -2.153,
       "replay_url": "https://archive.org/details/RT_20230324_080000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30690,7 +30808,7 @@
       },
       "tone": -2.158,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_080000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 84,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30802,7 +30920,7 @@
       },
       "tone": -2.812,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_072000_Members_of_Congress_Testify_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -30878,7 +30996,7 @@
       },
       "tone": -1.913,
       "replay_url": "https://archive.org/details/DW_20230324_080000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -30995,7 +31113,7 @@
       },
       "tone": -0.292,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_083000_The_Stream",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -31113,7 +31231,7 @@
       },
       "tone": -0.629,
       "replay_url": "https://archive.org/details/RT_20230324_083000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -31225,7 +31343,7 @@
       },
       "tone": 0.942,
       "replay_url": "https://archive.org/details/CSPAN2_20230324_060200_Defense_Secretary_Testifies_on_Presidents_2024_Budget",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -31304,7 +31422,7 @@
       },
       "tone": -0.755,
       "replay_url": "https://archive.org/details/DW_20230324_083000_Global_3000",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -31388,7 +31506,7 @@
       },
       "tone": -0.524,
       "replay_url": "https://archive.org/details/KPIX_20230324_083700_The_Late_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 61,
       "jev_label": "可选",
       "jev_reasons": [
@@ -31472,7 +31590,7 @@
       },
       "tone": -2.019,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_090000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -31590,7 +31708,7 @@
       },
       "tone": -2.224,
       "replay_url": "https://archive.org/details/RT_20230324_090000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -31699,7 +31817,7 @@
       },
       "tone": -1.585,
       "replay_url": "https://archive.org/details/DW_20230324_090000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -31816,7 +31934,7 @@
       },
       "tone": 0.462,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_093000_101_East__North_Koreas_Most_Powerful_Woman",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -31929,7 +32047,7 @@
       },
       "tone": -0.088,
       "replay_url": "https://archive.org/details/CNBC_20230324_080000_Squawk_Box_Europe",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 71,
       "jev_label": "可选",
       "jev_reasons": [
@@ -32041,7 +32159,7 @@
       },
       "tone": -0.758,
       "replay_url": "https://archive.org/details/DW_20230324_091500_The_Invisible_River_that_Flows",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32150,7 +32268,7 @@
       },
       "tone": -2.5,
       "replay_url": "https://archive.org/details/DW_20230324_100000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -32267,7 +32385,7 @@
       },
       "tone": -1.667,
       "replay_url": "https://archive.org/details/DW_20230324_101500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32384,7 +32502,7 @@
       },
       "tone": 0.962,
       "replay_url": "https://archive.org/details/RT_20230324_093000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32499,7 +32617,7 @@
       },
       "tone": -1.263,
       "replay_url": "https://archive.org/details/CNNW_20230324_090000_Early_Start_With_Christine_Romans",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32615,7 +32733,7 @@
       },
       "tone": -2.48,
       "replay_url": "https://archive.org/details/RT_20230324_100000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32733,7 +32851,7 @@
       },
       "tone": -0.492,
       "replay_url": "https://archive.org/details/RT_20230324_103000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32851,7 +32969,7 @@
       },
       "tone": -2.206,
       "replay_url": "https://archive.org/details/DW_20230324_103000_Conflict_Zone",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -32966,7 +33084,7 @@
       },
       "tone": -0.06,
       "replay_url": "https://archive.org/details/KRON_20230324_110000_KRON_4_News_at_4am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33072,7 +33190,7 @@
       },
       "tone": -1.059,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_100000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -33189,7 +33307,7 @@
       },
       "tone": -2.581,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_110000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33307,7 +33425,7 @@
       },
       "tone": -2.287,
       "replay_url": "https://archive.org/details/RT_20230324_110000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33422,7 +33540,7 @@
       },
       "tone": -0.618,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_083600_Hearing_on_Oversight_of_Justice_Department__FBI",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33526,7 +33644,7 @@
       },
       "tone": -1.945,
       "replay_url": "https://archive.org/details/DW_20230324_110000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -33642,7 +33760,7 @@
       },
       "tone": -1.206,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_113000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33742,7 +33860,7 @@
       },
       "tone": 2.38,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_105800_Heritage_Foundation_Lecture_on_Natural_Law",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33822,7 +33940,7 @@
       },
       "tone": -0.822,
       "replay_url": "https://archive.org/details/KRON_20230324_113000_KRON_4_News_at_430am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 79,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -33934,7 +34052,7 @@
       },
       "tone": -1.26,
       "replay_url": "https://archive.org/details/RT_20230324_113000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 84,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34052,7 +34170,7 @@
       },
       "tone": -0.361,
       "replay_url": "https://archive.org/details/DW_20230324_113000_To_the_Point",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34161,7 +34279,7 @@
       },
       "tone": -2.114,
       "replay_url": "https://archive.org/details/DW_20230324_120000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -34278,7 +34396,7 @@
       },
       "tone": -2.066,
       "replay_url": "https://archive.org/details/RT_20230324_120000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34391,7 +34509,7 @@
       },
       "tone": -0.378,
       "replay_url": "https://archive.org/details/KRON_20230324_120000_KRON_4_News_at_5am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 77,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34504,7 +34622,7 @@
       },
       "tone": -0.397,
       "replay_url": "https://archive.org/details/RT_20230324_123000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34622,7 +34740,7 @@
       },
       "tone": 0.015,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_120000_Al_Jazeera_Investigations__The_Gold_Mafia_The_Laundry_Service",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34739,7 +34857,7 @@
       },
       "tone": -0.023,
       "replay_url": "https://archive.org/details/DW_20230324_123000_In_Good_Shape",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34852,7 +34970,7 @@
       },
       "tone": -0.632,
       "replay_url": "https://archive.org/details/DW_20230324_130000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -34965,7 +35083,7 @@
       },
       "tone": -0.711,
       "replay_url": "https://archive.org/details/KPIX_20230324_120000_CBS_News_Bay_Area_Morning_Edition_5am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 75,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -35067,7 +35185,7 @@
       },
       "tone": 1.331,
       "replay_url": "https://archive.org/details/SFGTV_20230324_040500_BOS_Government_Audits_and_Oversight_Committee",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -35143,7 +35261,7 @@
       },
       "tone": -1.544,
       "replay_url": "https://archive.org/details/DW_20230324_133000_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -35260,7 +35378,7 @@
       },
       "tone": -2.367,
       "replay_url": "https://archive.org/details/RT_20230324_130000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -35372,7 +35490,7 @@
       },
       "tone": -1.739,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_130000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -35482,7 +35600,7 @@
       },
       "tone": -0.714,
       "replay_url": "https://archive.org/details/DW_20230324_134500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -35599,7 +35717,7 @@
       },
       "tone": 0.801,
       "replay_url": "https://archive.org/details/RT_20230324_133000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -35713,7 +35831,7 @@
       },
       "tone": -0.192,
       "replay_url": "https://archive.org/details/KRON_20230324_130000_KRON_4_News_at_6am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 79,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -35826,7 +35944,7 @@
       },
       "tone": -2.789,
       "replay_url": "https://archive.org/details/RT_20230324_140000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -35944,7 +36062,7 @@
       },
       "tone": -3.502,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_140000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -36043,7 +36161,7 @@
       },
       "tone": -0.471,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_131800_Former_White_House_Lawyer_on_Democracy__Presidential_Elections",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -36118,7 +36236,7 @@
       },
       "tone": -2.14,
       "replay_url": "https://archive.org/details/DW_20230324_140000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -36224,7 +36342,7 @@
       },
       "tone": -1.486,
       "replay_url": "https://archive.org/details/DW_20230324_143000_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -36341,7 +36459,7 @@
       },
       "tone": -0.441,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_143000_The_Stream",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -36458,7 +36576,7 @@
       },
       "tone": -0.249,
       "replay_url": "https://archive.org/details/KRON_20230324_140000_KRON_4_News_at_7am",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -36564,7 +36682,7 @@
       },
       "tone": -0.703,
       "replay_url": "https://archive.org/details/RT_20230324_143000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -36672,7 +36790,7 @@
       },
       "tone": -2.145,
       "replay_url": "https://archive.org/details/DW_20230324_150000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -36789,7 +36907,7 @@
       },
       "tone": -2.058,
       "replay_url": "https://archive.org/details/RT_20230324_150000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -36907,7 +37025,7 @@
       },
       "tone": -0.765,
       "replay_url": "https://archive.org/details/DW_20230324_144500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -37025,7 +37143,7 @@
       },
       "tone": -0.189,
       "replay_url": "https://archive.org/details/RT_20230324_153000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -37136,7 +37254,7 @@
       },
       "tone": -1.359,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_150000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -37253,7 +37371,7 @@
       },
       "tone": 0.073,
       "replay_url": "https://archive.org/details/DW_20230324_153000_Eco_India",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -37371,7 +37489,7 @@
       },
       "tone": -1.417,
       "replay_url": "https://archive.org/details/RT_20230324_160000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -37489,7 +37607,7 @@
       },
       "tone": -2.727,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_160000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -37589,7 +37707,7 @@
       },
       "tone": 3.842,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_153300_Michigan_Governor_Gives_State_of_the_State_Address",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 85,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -37665,7 +37783,7 @@
       },
       "tone": -2.306,
       "replay_url": "https://archive.org/details/DW_20230324_160000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -37773,7 +37891,7 @@
       },
       "tone": -1.5,
       "replay_url": "https://archive.org/details/DW_20230324_163000_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -37890,7 +38008,7 @@
       },
       "tone": -0.892,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_163000_The_Forbidden_Reel__The_Era_of_Darkness",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38002,7 +38120,7 @@
       },
       "tone": 1.144,
       "replay_url": "https://archive.org/details/CSPAN2_20230324_130400_U.S._Trade_Representative_Testifies_on_2023_Agenda",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38087,7 +38205,7 @@
       },
       "tone": -0.517,
       "replay_url": "https://archive.org/details/DW_20230324_164500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38205,7 +38323,7 @@
       },
       "tone": -0.584,
       "replay_url": "https://archive.org/details/RT_20230324_163000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38314,7 +38432,7 @@
       },
       "tone": -2.501,
       "replay_url": "https://archive.org/details/DW_20230324_170000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -38431,7 +38549,7 @@
       },
       "tone": -2.82,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_170000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38540,7 +38658,7 @@
       },
       "tone": -0.843,
       "replay_url": "https://archive.org/details/DW_20230324_171500_DW_News_Asia",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -38657,7 +38775,7 @@
       },
       "tone": -2.222,
       "replay_url": "https://archive.org/details/RT_20230324_170000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38775,7 +38893,7 @@
       },
       "tone": -1.869,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_173000_Inside_Story",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38873,7 +38991,7 @@
       },
       "tone": -0.741,
       "replay_url": "https://archive.org/details/CSPAN_20230324_175600_President__First_Lady_Greet_Canadian_PM_Trudeau__His_Wife",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 78,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -38958,7 +39076,7 @@
       },
       "tone": 2.083,
       "replay_url": "https://archive.org/details/DW_20230324_173000_Afrimaxx",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39076,7 +39194,7 @@
       },
       "tone": -0.08,
       "replay_url": "https://archive.org/details/CSPAN2_20230324_173200_Secretary_of_State_on_Foreign_Policy_Priorities__2024_Budget",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39180,7 +39298,7 @@
       },
       "tone": -2.196,
       "replay_url": "https://archive.org/details/DW_20230324_180000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -39294,7 +39412,7 @@
       },
       "tone": 1.069,
       "replay_url": "https://archive.org/details/RT_20230324_173000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39412,7 +39530,7 @@
       },
       "tone": -1.955,
       "replay_url": "https://archive.org/details/RT_20230324_180000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39524,7 +39642,7 @@
       },
       "tone": 1.174,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_170900_European_Union_Commissioner_on_Relations_With_U.S.",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39609,7 +39727,7 @@
       },
       "tone": -0.767,
       "replay_url": "https://archive.org/details/RT_20230324_183000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39722,7 +39840,7 @@
       },
       "tone": -0.646,
       "replay_url": "https://archive.org/details/DW_20230324_181500_The_Plight_of_the_Pangolin",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39839,7 +39957,7 @@
       },
       "tone": -2.763,
       "replay_url": "https://archive.org/details/RT_20230324_190000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -39950,7 +40068,7 @@
       },
       "tone": -1.91,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_180000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -40067,7 +40185,7 @@
       },
       "tone": -3.04,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_190000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -40179,7 +40297,7 @@
       },
       "tone": -1.766,
       "replay_url": "https://archive.org/details/DW_20230324_190000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -40278,7 +40396,7 @@
       },
       "tone": 1.473,
       "replay_url": "https://archive.org/details/CSPAN_20230324_130000_U.S._House_of_Representatives_U.S._House_of_Representatives",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 66,
       "jev_label": "可选",
       "jev_reasons": [
@@ -40384,7 +40502,7 @@
       },
       "tone": -1.668,
       "replay_url": "https://archive.org/details/CSPAN_20230324_175900_Washington_Journal_Rep._Andy_Biggs",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 80,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -40490,7 +40608,7 @@
       },
       "tone": -0.358,
       "replay_url": "https://archive.org/details/CSPAN_20230324_194000_House_Speaker_Holds_Briefing_on_Parents_Bill_of_Rights",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 78,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -40603,7 +40721,7 @@
       },
       "tone": -1.28,
       "replay_url": "https://archive.org/details/RT_20230324_193000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -40721,7 +40839,7 @@
       },
       "tone": 1.045,
       "replay_url": "https://archive.org/details/SFGTV_20230324_160000_Full_Board_of_Supervisors",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -40834,7 +40952,7 @@
       },
       "tone": -2.94,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_193000_UpFront",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -40952,7 +41070,7 @@
       },
       "tone": 0.302,
       "replay_url": "https://archive.org/details/CNNW_20230324_190000_CNN_Newsroom",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -41067,7 +41185,7 @@
       },
       "tone": -0.051,
       "replay_url": "https://archive.org/details/DW_20230324_193000_Eco_Africa",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -41175,7 +41293,7 @@
       },
       "tone": 0.066,
       "replay_url": "https://archive.org/details/KRON_20230324_190000_KRON_4_News_at_12Noon",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 69,
       "jev_label": "可选",
       "jev_reasons": [
@@ -41287,7 +41405,7 @@
       },
       "tone": -3.064,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_200000_The_Bottom_Line",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -41399,7 +41517,7 @@
       },
       "tone": -2.099,
       "replay_url": "https://archive.org/details/DW_20230324_200000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -41516,7 +41634,7 @@
       },
       "tone": -1.536,
       "replay_url": "https://archive.org/details/RT_20230324_200000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -41634,7 +41752,7 @@
       },
       "tone": -3.064,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_200000_The_Bottom_Line",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -41746,7 +41864,7 @@
       },
       "tone": -2.099,
       "replay_url": "https://archive.org/details/DW_20230324_200000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -41863,7 +41981,7 @@
       },
       "tone": -1.536,
       "replay_url": "https://archive.org/details/RT_20230324_200000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -41961,7 +42079,7 @@
       },
       "tone": -0.488,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_193100_Former_White_House_Lawyer_on_Democracy__Presidential_Elections",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 73,
       "jev_label": "可选",
       "jev_reasons": [
@@ -42037,7 +42155,7 @@
       },
       "tone": -0.365,
       "replay_url": "https://archive.org/details/CSPAN_20230324_194500_President_Biden__Canadian_Prime_Minister_Hold_Press_Coference",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42118,7 +42236,7 @@
       },
       "tone": 0.585,
       "replay_url": "https://archive.org/details/SFGTV_20230324_120000_Full_Board_of_Supervisors",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 77,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42231,7 +42349,7 @@
       },
       "tone": 0.106,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_203000_Women_Make_Science__Kyrgyzstans_Space_School",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42349,7 +42467,7 @@
       },
       "tone": -0.576,
       "replay_url": "https://archive.org/details/DW_20230324_203000_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42464,7 +42582,7 @@
       },
       "tone": 0.908,
       "replay_url": "https://archive.org/details/SFGTV_20230324_220000_Women_at_Work",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42574,7 +42692,7 @@
       },
       "tone": -0.302,
       "replay_url": "https://archive.org/details/CSPAN_20230324_200600_Public_Affairs_Events",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42688,7 +42806,7 @@
       },
       "tone": 0.163,
       "replay_url": "https://archive.org/details/CSPAN_20230324_204400_President_Biden__Canadian_Prime_Minister_Hold_Press_Coference",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42799,7 +42917,7 @@
       },
       "tone": -0.859,
       "replay_url": "https://archive.org/details/CSPAN_20230324_212900_House_Minority_Leader_Holds_Weekly_Briefing",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -42913,7 +43031,7 @@
       },
       "tone": 1.296,
       "replay_url": "https://archive.org/details/RT_20230324_213000_Inland_Visions",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43026,7 +43144,7 @@
       },
       "tone": -1.259,
       "replay_url": "https://archive.org/details/DW_20230324_213000_DW_News_Africa",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43143,7 +43261,7 @@
       },
       "tone": -2.222,
       "replay_url": "https://archive.org/details/RT_20230324_220000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43259,7 +43377,7 @@
       },
       "tone": -3.285,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_210000_NEWSHOUR",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43378,7 +43496,7 @@
       },
       "tone": -3.349,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_220000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43497,7 +43615,7 @@
       },
       "tone": -0.532,
       "replay_url": "https://archive.org/details/CNNW_20230324_200000_The_Lead_With_Jake_Tapper",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43608,7 +43726,7 @@
       },
       "tone": -0.075,
       "replay_url": "https://archive.org/details/CNNW_20230324_210000_The_Lead_With_Jake_Tapper",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 69,
       "jev_label": "可选",
       "jev_reasons": [
@@ -43706,7 +43824,7 @@
       },
       "tone": 3.842,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_214500_Michigan_Governor_Gives_State_of_the_State_Address",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 85,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43782,7 +43900,7 @@
       },
       "tone": -0.23,
       "replay_url": "https://archive.org/details/CSPAN_20230324_221300_Boris_Johnson_Testifies_on_Allegations_He_Misled_Parliament_Part_2",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 76,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -43895,7 +44013,7 @@
       },
       "tone": -0.583,
       "replay_url": "https://archive.org/details/DW_20230324_220200_The_Day",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44007,7 +44125,7 @@
       },
       "tone": -0.595,
       "replay_url": "https://archive.org/details/RT_20230324_223000_CrossTalk",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 74,
       "jev_label": "可选",
       "jev_reasons": [
@@ -44124,7 +44242,7 @@
       },
       "tone": -2.095,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_223000_Counting_the_Cost",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44239,7 +44357,7 @@
       },
       "tone": -0.073,
       "replay_url": "https://archive.org/details/KRON_20230324_220000_KRON_4_News_at_3pm",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44349,7 +44467,7 @@
       },
       "tone": -3.495,
       "replay_url": "https://archive.org/details/DW_20230324_220000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 96,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44461,7 +44579,7 @@
       },
       "tone": 0.779,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_233000_Studio_B_Unscripted__Ai_Weiwei__Anish_Kapoor_P1",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 72,
       "jev_label": "可选",
       "jev_reasons": [
@@ -44578,7 +44696,7 @@
       },
       "tone": -1.024,
       "replay_url": "https://archive.org/details/DW_20230324_233000_DW_News_Africa",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44696,7 +44814,7 @@
       },
       "tone": -2.032,
       "replay_url": "https://archive.org/details/RT_20230324_230000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44808,7 +44926,7 @@
       },
       "tone": 1.174,
       "replay_url": "https://archive.org/details/CSPAN3_20230324_231800_European_Union_Commissioner_on_Relations_With_U.S.",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 81,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -44884,7 +45002,7 @@
       },
       "tone": -2.833,
       "replay_url": "https://archive.org/details/DW_20230324_210000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 70,
       "jev_label": "可选",
       "jev_reasons": [
@@ -45001,7 +45119,7 @@
       },
       "tone": -0.682,
       "replay_url": "https://archive.org/details/RT_20230324_203000_The_360_View",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45119,7 +45237,7 @@
       },
       "tone": -1.813,
       "replay_url": "https://archive.org/details/DW_20230324_211500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45230,7 +45348,7 @@
       },
       "tone": -3.005,
       "replay_url": "https://archive.org/details/DW_20230324_230000_DW_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 82,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45348,7 +45466,7 @@
       },
       "tone": -2.203,
       "replay_url": "https://archive.org/details/RT_20230324_210000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45406,8 +45524,8 @@
     {
       "id": "DW_20230324_231500_Business_-_News",
       "title": "DW 20230324 231500 Business - News",
-      "title_candidate": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, st…",
-      "summary": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector.…",
+      "title_candidate": "DW 电视广播：MEDIA_SOCIAL、ECON_FOREIGNINVEST、US",
+      "summary": "该条 DW 广播记录由 TV-GKG 字幕知识图谱提取；主题信号包括 MEDIA_SOCIAL、ECON_FOREIGNINVEST、WB_471_ECONOMIC_GROWTH、WB_1078_DETERMINANTS_OF_GROWTH、WB_1081_FINANCE_AND_GROWTH；涉及地点字段包括 US、MJ、AS；Tone 为 -2.27。这是一条机器生成摘要，需打开原片核验。",
       "source": "DW",
       "source_url": "https://archive.org/details/DW_20230324_231500_Business_-_News",
       "date": "20230324231500",
@@ -45432,18 +45550,6 @@
         "GM"
       ],
       "keywords": [
-        "been",
-        "after",
-        "more",
-        "june",
-        "before",
-        "reminder",
-        "story",
-        "paris",
-        "cleaning",
-        "another",
-        "night",
-        "mass",
         "MEDIA_SOCIAL",
         "ECON_FOREIGNINVEST",
         "WB_471_ECONOMIC_GROWTH",
@@ -45451,22 +45557,28 @@
         "WB_1081_FINANCE_AND_GROWTH",
         "WB_863_FDI_SPILLOVERS",
         "TAX_FNCACT_WARRIORS",
-        "TAX_FNCACT_FACULTY"
+        "TAX_FNCACT_FACULTY",
+        "US",
+        "MJ",
+        "AS",
+        "RI",
+        "NI",
+        "MX",
+        "FR",
+        "GM"
       ],
       "extraction_methods": [
-        "TV-GKG 字幕主题",
-        "Archive 页面字幕/ASR 摘要"
+        "TV-GKG 字幕主题"
       ],
       "extraction_status": {
-        "caption": "archive_snippet",
-        "asr": "not_verified",
+        "caption": "available_metadata",
+        "asr": "not_in_snapshot",
         "ocr": "not_in_snapshot",
-        "lip_reading": "not_supported",
-        "text": "available"
+        "lip_reading": "not_supported"
       },
       "tone": -2.27,
       "replay_url": "https://archive.org/details/DW_20230324_231500_Business_-_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45475,21 +45587,8 @@
         "地点覆盖广",
         "主要电视来源"
       ],
-      "human_title": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, st…",
-      "human_summary": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector.…",
-      "related_links": [
-        {
-          "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=been+after+more+june+before"
-        },
-        {
-          "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=been+after+more+june+before"
-        }
-      ],
-      "transcript_text": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector. that's on top of your business after a short break. and john rodrigo, thanks with a nice it's avalanche. are my welcome to my podcast. love matters by and by the leverage teeth influences and experts to talk about all playing loved beg from day to day. nothing less of all these things and more in the new season of the",
-      "transcript_text_raw": "in june, ah, before we go his reminder of our top story, paris has been cleaning off after another night of mass protests against the government's controversial pension reforms, strikes blockades and demonstrations of cause to widespread disruption in the country and to visit vibrations. king charles has been post, aren't coming up on dw rob walks. we'll have more on the warriors in the global banking sector. that's on top of your business after a short break. and john rodrigo, thanks with a nice it's avalanche. are my welcome to my podcast. love matters by and by the leverage teeth influences and experts to talk about all playing loved beg from day to day. nothing less of all these things and more in the new season of the",
-      "transcript_source": "https://archive.org/details/DW_20230324_231500_Business_-_News",
+      "transcript_text_raw": "",
+      "related_links": [],
       "visual_explorer_url": "https://visualexplorer.gdeltproject.org/tvv?id=DW_20230324_231500_Business_-_News",
       "source_links": [
         {
@@ -45503,23 +45602,8 @@
         {
           "label": "频道官网",
           "url": "https://www.dw.com/"
-        },
-        {
-          "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=been+after+more+june+before"
-        },
-        {
-          "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=been+after+more+june+before"
         }
-      ],
-      "transcript_source_type": "Archive 页面公开文字片段",
-      "model_analysis": {
-        "provider": "archive_transcript",
-        "judgment": "可优先核验",
-        "confidence": 0.35,
-        "basis": "依据 Archive 页面字幕/ASR 摘要和 TV-GKG 主题，仍需打开原片核验。"
-      }
+      ]
     },
     {
       "id": "ALJAZ_20230324_230000_News",
@@ -45584,7 +45668,7 @@
       },
       "tone": -2.987,
       "replay_url": "https://archive.org/details/ALJAZ_20230324_230000_News",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45702,7 +45786,7 @@
       },
       "tone": -0.757,
       "replay_url": "https://archive.org/details/RT_20230324_233000_Documentary",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45820,7 +45904,7 @@
       },
       "tone": 0.072,
       "replay_url": "https://archive.org/details/DW_20230324_223000_Eco_India",
-      "generated_at": "2026-12-31T10:48:08+00:00",
+      "generated_at": "2026-12-31T18:42:03+00:00",
       "jev_score": 86,
       "jev_label": "值得看",
       "jev_reasons": [
@@ -45878,49 +45962,49 @@
   ],
   "latest_videos": [
     {
-      "id": "ESPRESO_20261231_053000",
-      "title": "ESPRESO : December 31, 2026 7:30am-8:01am EET",
-      "title_candidate": "we still have to get used to it anyway, the war can last a long time, meaning that what we planned for six months from now, perhaps a truce, for elections, or something else, that…",
-      "human_title": "we still have to get used to it anyway, the war can last a long time, meaning that what we planned for six months from now, perhaps a truce, for elections, or something else, that…",
-      "program_title": "ESPRESO电视节目",
-      "image_url": "https://archive.org/services/img/ESPRESO_20261231_053000/full/pct:200/0/default.jpg",
+      "id": "CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on...",
+      "title": "The Hearing Room Fmr. Special Counsel Jack Smith Faces Senate Questions on Trump Probes : CSPAN3 : December 31, 2026 11:06am-11:37am EST",
+      "title_candidate": ">> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its inves…",
+      "human_title": ">> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its inves…",
+      "program_title": "The Hearing Room Fmr. Special Counsel Jack Smith Faces Senate Questions on Trump Probes",
+      "image_url": "https://archive.org/services/img/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on.../full/pct:200/0/default.jpg",
       "image_source": "Internet Archive 视频缩略图",
       "visual_frame_grid_url": "",
       "summary_method": "全文文字抽取式归纳：按信息密度、实体和事件词选择跨全文关键句",
-      "summary": "really, everyone is in a new year's mood. it seems to me that we, both odessans and ukrainians, are already starting to get used to the state in which we live, for the 12th year in a row, and in which a full-scale war has been going on for almost five years, and we are starting to get used to it, but we don't need to. we still have to get used to it anyway, the war can last a long time, meaning that what we…",
-      "human_summary": "really, everyone is in a new year's mood. it seems to me that we, both odessans and ukrainians, are already starting to get used to the state in which we live, for the 12th year in a row, and in which a full-scale war has been going on for almost five years, and we are starting to get used to it, but we don't need to. we still have to get used to it anyway, the war can last a long time, meaning that what we…",
+      "summary": ">> for those of us who actually tune in to c-span, this season is going to be off the hook. >> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its investigations into president trump's alleged election interference and alleged mishandling of classified documents. smith said the records obtained…",
+      "human_summary": ">> for those of us who actually tune in to c-span, this season is going to be off the hook. >> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its investigations into president trump's alleged election interference and alleged mishandling of classified documents. smith said the records obtained…",
       "model_analysis": {
         "provider": "not_configured",
         "judgment": "可优先核验",
         "confidence": 0.35,
         "basis": "依据 Archive 页面字幕/ASR 摘要和关键词，仍需打开原片核验。"
       },
-      "source": "ESPRESO",
-      "source_url": "https://archive.org/details/ESPRESO_20261231_053000",
+      "source": "CSPAN3",
+      "source_url": "https://archive.org/details/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on...",
       "visual_explorer_url": "",
       "date": "2026-12-31T00:00:00Z",
       "keywords": [
-        "used",
-        "live",
-        "starting",
-        "which",
-        "really",
-        "everyone",
-        "year's",
-        "mood",
-        "more",
-        "seems",
-        "both",
-        "odessans"
+        "c-span",
+        "hook",
+        "records",
+        "smith",
+        "investigations",
+        "alleged",
+        "washington",
+        "journal",
+        "prime",
+        "time",
+        "grateful",
+        "those"
       ],
       "related_links": [
         {
           "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=used+live+starting+which+really"
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=c-span+hook+records+smith+investigations"
         },
         {
           "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=used+live+starting+which+really"
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=c-span+hook+records+smith+investigations"
         }
       ],
       "themes": [],
@@ -45930,7 +46014,7 @@
         "Archive 页面字幕/ASR 摘要"
       ],
       "text_sources": [
-        "https://archive.org/details/ESPRESO_20261231_053000"
+        "https://archive.org/details/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on..."
       ],
       "extraction_status": {
         "caption": "archive_snippet",
@@ -45940,112 +46024,27 @@
         "lip_reading": "not_supported"
       },
       "transcript_source_type": "Archive 页面公开文字片段",
-      "replay_url": "https://archive.org/details/ESPRESO_20261231_053000",
-      "generated_at": "2026-12-31T10:48:53+00:00",
-      "transcript_text": "really, everyone is in a new year's mood. what more can i say? it seems to me that we, both odessans and ukrainians, are already starting to get used to the state in which we live, for the 12th year in a row, and in which a full-scale war has been going on for almost five years, and we are starting to get used to it, but we don't need to. we still have to get used to it anyway, the war can last a long time, meaning that what we planned for six months from now, perhaps a truce, for elections, or something else, that might happen, but the war will continue afterwards, and we have to get used to it, get used to how people live, for example, in israel, since the creation of that country. life does not end there. we have to learn to live in",
-      "transcript_text_raw": "really, everyone is in a new year's mood. what more can i say? it seems to me that we, both odessans and ukrainians, are already starting to get used to the state in which we live, for the 12th year in a row, and in which a full-scale war has been going on for almost five years, and we are starting to get used to it, but we don't need to. we still have to get used to it anyway, the war can last a long time, meaning that what we planned for six months from now, perhaps a truce, for elections, or something else, that might happen, but the war will continue afterwards, and we have to get used to it, get used to how people live, for example, in israel, since the creation of that country. life does not end there. we have to learn to live in",
-      "transcript_source": "https://archive.org/details/ESPRESO_20261231_053000",
+      "replay_url": "https://archive.org/details/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on...",
+      "generated_at": "2026-12-31T18:42:46+00:00",
+      "transcript_text": "c-span on washington journal prime time. >> so, so grateful for c-span. >> for those of us who actually tune in to c-span, this season is going to be off the hook. >> carro off the hook. it will be, it will be. it will be interesting. >> the hook. >> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its investigations into president trump's alleged election interference and alleged mishandling of classified documents. smith said the records obtained were non-content toll records and argued that accessing the data was relevant to his investigations for legitimate investigative purposes. he also emphasized that no wiretapping occurred in this portion. we'll show you exchanges involving senators eric schmitt of missouri and amy klobuchar of",
+      "transcript_text_raw": "c-span on washington journal prime time. >> so, so grateful for c-span. >> for those of us who actually tune in to c-span, this season is going to be off the hook. >> carro off the hook. it will be, it will be. it will be interesting. >> the hook. >> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its investigations into president trump's alleged election interference and alleged mishandling of classified documents. smith said the records obtained were non-content toll records and argued that accessing the data was relevant to his investigations for legitimate investigative purposes. he also emphasized that no wiretapping occurred in this portion. we'll show you exchanges involving senators eric schmitt of missouri and amy klobuchar of",
+      "transcript_source": "https://archive.org/details/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on...",
       "source_links": [
         {
           "label": "Internet Archive 原片",
-          "url": "https://archive.org/details/ESPRESO_20261231_053000"
+          "url": "https://archive.org/details/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on..."
         },
         {
           "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=used+live+starting+which+really"
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=c-span+hook+records+smith+investigations"
         },
         {
           "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=used+live+starting+which+really"
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=c-span+hook+records+smith+investigations"
         }
       ],
-      "featured_score": 43,
-      "featured_reason": "已有正文；包含事件信号；关键词覆盖较广"
-    },
-    {
-      "id": "OMAN_20261231_020000",
-      "title": "OMAN : December 31, 2026 6:00am-6:31am GST",
-      "title_candidate": "thank you very much to professor rashid bin humaid al-daghishi, director of the administrative and financial affairs department at the sultan qaboos higher center give a qualitativ…",
-      "human_title": "thank you very much to professor rashid bin humaid al-daghishi, director of the administrative and financial affairs department at the sultan qaboos higher center give a qualitativ…",
-      "program_title": "OMAN电视节目",
-      "image_url": "https://archive.org/services/img/OMAN_20261231_020000/full/pct:200/0/default.jpg",
-      "image_source": "Internet Archive 视频缩略图",
-      "visual_frame_grid_url": "",
-      "summary_method": "全文文字抽取式归纳：按信息密度、实体和事件词选择跨全文关键句",
-      "summary": "for the three fields every road will certainly be better than year, and certainly all of this enriches the cultural scene here in the sultanate of even the vision that came to us from oman. thank you very much to professor rashid bin humaid al-daghishi, director of the administrative and financial affairs department at the sultan qaboos higher center give a qualitative leap for culture and sciences. this…",
-      "human_summary": "for the three fields every road will certainly be better than year, and certainly all of this enriches the cultural scene here in the sultanate of even the vision that came to us from oman. thank you very much to professor rashid bin humaid al-daghishi, director of the administrative and financial affairs department at the sultan qaboos higher center give a qualitative leap for culture and sciences. this…",
-      "model_analysis": {
-        "provider": "not_configured",
-        "judgment": "可优先核验",
-        "confidence": 0.35,
-        "basis": "依据 Archive 页面字幕/ASR 摘要和关键词，仍需打开原片核验。"
-      },
-      "source": "OMAN",
-      "source_url": "https://archive.org/details/OMAN_20261231_020000",
-      "visual_explorer_url": "",
-      "date": "2026-12-31T00:00:00Z",
-      "keywords": [
-        "thank",
-        "also",
-        "certainly",
-        "very",
-        "much",
-        "culture",
-        "fields",
-        "cultural",
-        "scene",
-        "here",
-        "sultanate",
-        "oman"
-      ],
-      "related_links": [
-        {
-          "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=thank+also+certainly+very+much"
-        },
-        {
-          "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=thank+also+certainly+very+much"
-        }
-      ],
-      "themes": [],
-      "countries": [],
-      "extraction_methods": [
-        "Internet Archive tvnews 目录",
-        "Archive 页面字幕/ASR 摘要"
-      ],
-      "text_sources": [
-        "https://archive.org/details/OMAN_20261231_020000"
-      ],
-      "extraction_status": {
-        "caption": "archive_snippet",
-        "asr": "not_verified",
-        "text": "available",
-        "ocr": "not_in_catalog",
-        "lip_reading": "not_supported"
-      },
-      "transcript_source_type": "Archive 页面公开文字片段",
-      "replay_url": "https://archive.org/details/OMAN_20261231_020000",
-      "generated_at": "2026-12-31T10:48:53+00:00",
-      "transcript_text": "for the three fields every road will certainly be better than year, and certainly all of this enriches the cultural scene here in the sultanate of even the vision that came to us from oman. thank you very much to professor rashid bin humaid al-daghishi, director of the administrative and financial affairs department at the sultan qaboos higher center give a qualitative leap for culture and sciences. thank you very much, professor rashid. thank you very much. culture may disappear, thank you. so, this is the sultan qaboos award for culture, arts, and literature. this prestigious award certainly aims to enrich the cultural scene here in the sultanate of oman with many creative works. the awards for the third session were handed over today. also, the this village, and these are some fourth session was announced with its fields, which will also be open for competition for omanis and also for arabs from different countries around the world. i return to you, ali, in the studio. all thanks to you, intisar, and to your esteemed guest. we congratulate to achieve such integration the winners and wish good luck, god willing, associations, from your peers in is also expected from to the participants in the next edition, which, as mentioned, will be available to omanis and arabs wherever they are across this wide earth.",
-      "transcript_text_raw": "for the three fields every road will certainly be better than year, and certainly all of this enriches the cultural scene here in the sultanate of even the vision that came to us from oman. thank you very much to professor rashid bin humaid al-daghishi, director of the administrative and financial affairs department at the sultan qaboos higher center give a qualitative leap for culture and sciences. thank you very much, professor rashid. thank you very much. culture may disappear, thank you. so, this is the sultan qaboos award for culture, arts, and literature. this prestigious award certainly aims to enrich the cultural scene here in the sultanate of oman with many creative works. the awards for the third session were handed over today. also, the this village, and these are some fourth session was announced with its fields, which will also be open for competition for omanis and also for arabs from different countries around the world. i return to you, ali, in the studio. all thanks to you, intisar, and to your esteemed guest. we congratulate to achieve such integration the winners and wish good luck, god willing, associations, from your peers in is also expected from to the participants in the next edition, which, as mentioned, will be available to omanis and arabs wherever they are across this wide earth.",
-      "transcript_source": "https://archive.org/details/OMAN_20261231_020000",
-      "source_links": [
-        {
-          "label": "Internet Archive 原片",
-          "url": "https://archive.org/details/OMAN_20261231_020000"
-        },
-        {
-          "label": "GDELT 新闻/GKG",
-          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=thank+also+certainly+very+much"
-        },
-        {
-          "label": "GDELT 事件",
-          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=thank+also+certainly+very+much"
-        }
-      ],
-      "featured_score": 41,
-      "featured_reason": "已有正文；包含事件信号；关键词覆盖较广"
+      "featured_score": 38,
+      "featured_reason": "已有正文；包含事件信号；关键词覆盖较广；新闻来源"
     },
     {
       "id": "CURRENTTIME_20261231_033000",
@@ -46111,7 +46110,7 @@
       },
       "transcript_source_type": "Archive 页面公开文字片段",
       "replay_url": "https://archive.org/details/CURRENTTIME_20261231_033000",
-      "generated_at": "2026-12-31T10:48:53+00:00",
+      "generated_at": "2026-12-31T18:42:46+00:00",
       "transcript_text": "also can be there, let's say, without part is complete. specialized education, there on two legs he came, something there he tells, or there without two legs on the contrary, without legs came a participant of the special military operation, let's have him, this is elementary school teachers, all there's nobody there, well, this kind of thing, it will be bad, the level of education will decrease, juvenile delinquency will increase, nothing good, war does nothing good to anyone, wherever you poke, it's bad everywhere. you know, again, regarding this hotline, it's a direct line. what do you call it, well, this is our final event. if you look at the list of questions, the picture that emerges is quite heartbreaking. so, a correspondent comes out and says: i'm from crimea, i have a gas burner at home, so i warm up my food on it because when there's no electricity. what do you think about this, dear vladimir vladimirovich, like, how about your hot food, or this war correspondent comes out and says: we have makiivka, we have some other avdiivka, and there is no water or light there, and now it's winter.",
       "transcript_text_raw": "also can be there, let's say, without part is complete. specialized education, there on two legs he came, something there he tells, or there without two legs on the contrary, without legs came a participant of the special military operation, let's have him, this is elementary school teachers, all there's nobody there, well, this kind of thing, it will be bad, the level of education will decrease, juvenile delinquency will increase, nothing good, war does nothing good to anyone, wherever you poke, it's bad everywhere. you know, again, regarding this hotline, it's a direct line. what do you call it, well, this is our final event. if you look at the list of questions, the picture that emerges is quite heartbreaking. so, a correspondent comes out and says: i'm from crimea, i have a gas burner at home, so i warm up my food on it because when there's no electricity. what do you think about this, dear vladimir vladimirovich, like, how about your hot food, or this war correspondent comes out and says: we have makiivka, we have some other avdiivka, and there is no water or light there, and now it's winter.",
       "transcript_source": "https://archive.org/details/CURRENTTIME_20261231_033000",
@@ -46130,6 +46129,91 @@
         }
       ],
       "featured_score": 37,
+      "featured_reason": "已有正文；包含事件信号；关键词覆盖较广"
+    },
+    {
+      "id": "SYRIANNEWS_20261231_130000",
+      "title": "SYRIANNEWS : December 31, 2026 4:00pm-4:31pm +03",
+      "title_candidate": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-…",
+      "human_title": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-…",
+      "program_title": "SYRIANNEWS电视节目",
+      "image_url": "https://archive.org/services/img/SYRIANNEWS_20261231_130000/full/pct:200/0/default.jpg",
+      "image_source": "Internet Archive 视频缩略图",
+      "visual_frame_grid_url": "",
+      "summary_method": "全文文字抽取式归纳：按信息密度、实体和事件词选择跨全文关键句",
+      "summary": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-furat university and a law for financial rights for authors. the league of arab states, the arab parliament, qatar, and jordan condemn the israeli violations and incursions in southern syria. the ministry of interior warns against…",
+      "human_summary": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-furat university and a law for financial rights for authors. the league of arab states, the arab parliament, qatar, and jordan condemn the israeli violations and incursions in southern syria. the ministry of interior warns against…",
+      "model_analysis": {
+        "provider": "not_configured",
+        "judgment": "可优先核验",
+        "confidence": 0.35,
+        "basis": "依据 Archive 页面字幕/ASR 摘要和关键词，仍需打开原片核验。"
+      },
+      "source": "SYRIANNEWS",
+      "source_url": "https://archive.org/details/SYRIANNEWS_20261231_130000",
+      "visual_explorer_url": "",
+      "date": "2026-12-31T00:00:00Z",
+      "keywords": [
+        "president",
+        "interior",
+        "against",
+        "arab",
+        "al-shara",
+        "issues",
+        "decrees",
+        "regulate",
+        "legal",
+        "framework",
+        "syrian",
+        "petroleum"
+      ],
+      "related_links": [
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=president+interior+against+arab+al-shara"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=president+interior+against+arab+al-shara"
+        }
+      ],
+      "themes": [],
+      "countries": [],
+      "extraction_methods": [
+        "Internet Archive tvnews 目录",
+        "Archive 页面字幕/ASR 摘要"
+      ],
+      "text_sources": [
+        "https://archive.org/details/SYRIANNEWS_20261231_130000"
+      ],
+      "extraction_status": {
+        "caption": "archive_snippet",
+        "asr": "not_verified",
+        "text": "available",
+        "ocr": "not_in_catalog",
+        "lip_reading": "not_supported"
+      },
+      "transcript_source_type": "Archive 页面公开文字片段",
+      "replay_url": "https://archive.org/details/SYRIANNEWS_20261231_130000",
+      "generated_at": "2026-12-31T18:42:46+00:00",
+      "transcript_text": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-furat university and a law for financial rights for authors. the league of arab states, the arab parliament, qatar, and jordan condemn the israeli violations and incursions in southern syria. the ministry of interior warns against illegal excavation or tampering with archaeological sites and trading in them, stressing that these are criminal acts with penalties reaching 25 خمسه. 20",
+      "transcript_text_raw": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-furat university and a law for financial rights for authors. the league of arab states, the arab parliament, qatar, and jordan condemn the israeli violations and incursions in southern syria. the ministry of interior warns against illegal excavation or tampering with archaeological sites and trading in them, stressing that these are criminal acts with penalties reaching 25 خمسه. 20",
+      "transcript_source": "https://archive.org/details/SYRIANNEWS_20261231_130000",
+      "source_links": [
+        {
+          "label": "Internet Archive 原片",
+          "url": "https://archive.org/details/SYRIANNEWS_20261231_130000"
+        },
+        {
+          "label": "GDELT 新闻/GKG",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc?format=html&mode=artlist&query=president+interior+against+arab+al-shara"
+        },
+        {
+          "label": "GDELT 事件",
+          "url": "https://api.gdeltproject.org/api/v2/events/events?format=html&query=president+interior+against+arab+al-shara"
+        }
+      ],
+      "featured_score": 36,
       "featured_reason": "已有正文；包含事件信号；关键词覆盖较广"
     }
   ],
