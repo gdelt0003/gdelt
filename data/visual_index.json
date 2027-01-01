@@ -1,285 +1,99 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T18:42:03+00:00",
+  "generated_at": "2027-01-01T00:29:58+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 3,
+  "records": 1,
   "items": [
     {
-      "id": "CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on...",
-      "title": ">> former special counsel jack smith testified before the senate judiciary committee about his office obtaining phone records belonging to republican lawmakers as part of its inves…",
-      "source": "CSPAN3",
-      "date": "2026-12-31T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on.../full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CSPAN3_20261231_160600_The_Hearing_Room_Fmr._Special_Counsel_Jack_Smith_Faces_Senate_Questions_on...",
-      "description_zh": "画面候选标签：a news studio、a protest、a speech、a building、an explosion、text on screen、新闻演播室、an animal、a ship、a train、police、a road",
-      "description_en": "Visual candidate labels: a news studio, a protest, a speech, a building, an explosion, text on screen, 新闻演播室, an animal, a ship, a train, police, a road",
-      "keywords": "a news studio,a protest,a speech,a building,an explosion,text on screen,新闻演播室,an animal,a ship,a train,police,a road,a crowd,演讲,a map,a car,屏幕文字,a flag,a beach,a river",
+      "id": "DW_20270101_000000_DW_News",
+      "title": "and inside these fake buildings in the middle of the city were standing right here.",
+      "source": "DW",
+      "date": "2027-01-01T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DW_20270101_000000_DW_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20270101_000000_DW_News",
+      "description_zh": "画面候选标签：a speech、a protest、smoke、a news studio、a flag、a forest、新闻演播室、演讲、text on screen、屏幕文字、乡村、人",
+      "description_en": "Visual candidate labels: a speech, a protest, smoke, a news studio, a flag, a forest, 新闻演播室, 演讲, text on screen, 屏幕文字, 乡村, 人",
+      "keywords": "a speech,a protest,smoke,a news studio,a flag,a forest,新闻演播室,演讲,text on screen,屏幕文字,乡村,人,爆炸,flooding,a river,fire,旗帜,动物,an animal,an explosion",
       "visual_labels": [
         {
-          "label": "a news studio",
-          "score": 0.3968
+          "label": "a speech",
+          "score": 0.3863
         },
         {
           "label": "a protest",
-          "score": 0.3926
-        },
-        {
-          "label": "a speech",
-          "score": 0.3902
-        },
-        {
-          "label": "a building",
-          "score": 0.375
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3693
-        },
-        {
-          "label": "text on screen",
-          "score": 0.3588
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3576
-        },
-        {
-          "label": "an animal",
-          "score": 0.3537
-        },
-        {
-          "label": "a ship",
-          "score": 0.3529
-        },
-        {
-          "label": "a train",
-          "score": 0.3422
-        },
-        {
-          "label": "police",
-          "score": 0.3384
-        },
-        {
-          "label": "a road",
-          "score": 0.3381
-        },
-        {
-          "label": "a crowd",
-          "score": 0.3374
-        },
-        {
-          "label": "演讲",
-          "score": 0.3352
-        },
-        {
-          "label": "a map",
-          "score": 0.331
-        },
-        {
-          "label": "a car",
-          "score": 0.3297
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3264
-        },
-        {
-          "label": "a flag",
-          "score": 0.3258
-        },
-        {
-          "label": "a beach",
-          "score": 0.3241
-        },
-        {
-          "label": "a river",
-          "score": 0.3213
-        }
-      ]
-    },
-    {
-      "id": "CURRENTTIME_20261231_033000",
-      "title": "specialized education, there on two legs he came, something there he tells, or there without two legs on the contrary, without legs came a participant of the special military opera…",
-      "source": "CURRENTTIME",
-      "date": "2026-12-31T00:00:00Z",
-      "image_url": "https://archive.org/services/img/CURRENTTIME_20261231_033000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/CURRENTTIME_20261231_033000",
-      "description_zh": "画面候选标签：a news studio、text on screen、a protest、a speech、an explosion、新闻演播室、屏幕文字、an animal、a sports match、抗议活动、a mountain、a river",
-      "description_en": "Visual candidate labels: a news studio, text on screen, a protest, a speech, an explosion, 新闻演播室, 屏幕文字, an animal, a sports match, 抗议活动, a mountain, a river",
-      "keywords": "a news studio,text on screen,a protest,a speech,an explosion,新闻演播室,屏幕文字,an animal,a sports match,抗议活动,a mountain,a river,a flag,演讲,smoke,a map,fire,a train,a building,flooding",
-      "visual_labels": [
-        {
-          "label": "a news studio",
-          "score": 0.4112
-        },
-        {
-          "label": "text on screen",
-          "score": 0.403
-        },
-        {
-          "label": "a protest",
-          "score": 0.4021
-        },
-        {
-          "label": "a speech",
-          "score": 0.3883
-        },
-        {
-          "label": "an explosion",
-          "score": 0.3835
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3834
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3726
-        },
-        {
-          "label": "an animal",
-          "score": 0.3704
-        },
-        {
-          "label": "a sports match",
-          "score": 0.3659
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.3645
-        },
-        {
-          "label": "a mountain",
-          "score": 0.364
-        },
-        {
-          "label": "a river",
-          "score": 0.364
-        },
-        {
-          "label": "a flag",
-          "score": 0.3602
-        },
-        {
-          "label": "演讲",
-          "score": 0.36
+          "score": 0.3625
         },
         {
           "label": "smoke",
-          "score": 0.3598
+          "score": 0.362
         },
-        {
-          "label": "a map",
-          "score": 0.3596
-        },
-        {
-          "label": "fire",
-          "score": 0.3587
-        },
-        {
-          "label": "a train",
-          "score": 0.3583
-        },
-        {
-          "label": "a building",
-          "score": 0.3558
-        },
-        {
-          "label": "flooding",
-          "score": 0.3554
-        }
-      ]
-    },
-    {
-      "id": "SYRIANNEWS_20261231_130000",
-      "title": "president al-shara issues two decrees to regulate the legal framework of the syrian petroleum company and appoint a president of interior issued a statement warning against for al-…",
-      "source": "SYRIANNEWS",
-      "date": "2026-12-31T00:00:00Z",
-      "image_url": "https://archive.org/services/img/SYRIANNEWS_20261231_130000/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/SYRIANNEWS_20261231_130000",
-      "description_zh": "画面候选标签：a news studio、新闻演播室、text on screen、a road、a map、a protest、a city street、抗议活动、running、屏幕文字、police、military",
-      "description_en": "Visual candidate labels: a news studio, 新闻演播室, text on screen, a road, a map, a protest, a city street, 抗议活动, running, 屏幕文字, police, military",
-      "keywords": "a news studio,新闻演播室,text on screen,a road,a map,a protest,a city street,抗议活动,running,屏幕文字,police,military,a building,a flag,a river,旗帜,fire,城市街道,a car,flooding",
-      "visual_labels": [
         {
           "label": "a news studio",
-          "score": 0.415
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.4038
-        },
-        {
-          "label": "text on screen",
-          "score": 0.401
-        },
-        {
-          "label": "a road",
-          "score": 0.3879
-        },
-        {
-          "label": "a map",
-          "score": 0.3846
-        },
-        {
-          "label": "a protest",
-          "score": 0.3837
-        },
-        {
-          "label": "a city street",
-          "score": 0.3817
-        },
-        {
-          "label": "抗议活动",
-          "score": 0.38
-        },
-        {
-          "label": "running",
-          "score": 0.376
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3751
-        },
-        {
-          "label": "police",
-          "score": 0.373
-        },
-        {
-          "label": "military",
-          "score": 0.3718
-        },
-        {
-          "label": "a building",
-          "score": 0.3695
+          "score": 0.3576
         },
         {
           "label": "a flag",
-          "score": 0.3677
+          "score": 0.3538
         },
         {
-          "label": "a river",
-          "score": 0.3628
+          "label": "a forest",
+          "score": 0.353
         },
         {
-          "label": "旗帜",
-          "score": 0.3607
+          "label": "新闻演播室",
+          "score": 0.3516
         },
         {
-          "label": "fire",
-          "score": 0.3598
+          "label": "演讲",
+          "score": 0.3486
         },
         {
-          "label": "城市街道",
-          "score": 0.3593
+          "label": "text on screen",
+          "score": 0.3455
         },
         {
-          "label": "a car",
-          "score": 0.3558
+          "label": "屏幕文字",
+          "score": 0.3453
+        },
+        {
+          "label": "乡村",
+          "score": 0.344
+        },
+        {
+          "label": "人",
+          "score": 0.3434
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3424
         },
         {
           "label": "flooding",
-          "score": 0.3552
+          "score": 0.3418
+        },
+        {
+          "label": "a river",
+          "score": 0.3414
+        },
+        {
+          "label": "fire",
+          "score": 0.3409
+        },
+        {
+          "label": "旗帜",
+          "score": 0.339
+        },
+        {
+          "label": "动物",
+          "score": 0.3375
+        },
+        {
+          "label": "an animal",
+          "score": 0.3375
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3371
         }
       ]
     }
