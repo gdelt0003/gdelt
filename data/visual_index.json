@@ -1,99 +1,285 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T00:29:58+00:00",
+  "generated_at": "2027-01-01T16:40:49+00:00",
   "model": "OFA-Sys/chinese-clip-vit-base-patch16",
-  "records": 1,
+  "records": 3,
   "items": [
     {
-      "id": "DW_20270101_000000_DW_News",
-      "title": "and inside these fake buildings in the middle of the city were standing right here.",
+      "id": "DW_20270101_130000_DW_News",
+      "title": "can central asia gain enough geo political weights to hold its own between russia, china, and the west?",
       "source": "DW",
       "date": "2027-01-01T00:00:00Z",
-      "image_url": "https://archive.org/services/img/DW_20270101_000000_DW_News/full/pct:200/0/default.jpg",
-      "replay_url": "https://archive.org/details/DW_20270101_000000_DW_News",
-      "description_zh": "画面候选标签：a speech、a protest、smoke、a news studio、a flag、a forest、新闻演播室、演讲、text on screen、屏幕文字、乡村、人",
-      "description_en": "Visual candidate labels: a speech, a protest, smoke, a news studio, a flag, a forest, 新闻演播室, 演讲, text on screen, 屏幕文字, 乡村, 人",
-      "keywords": "a speech,a protest,smoke,a news studio,a flag,a forest,新闻演播室,演讲,text on screen,屏幕文字,乡村,人,爆炸,flooding,a river,fire,旗帜,动物,an animal,an explosion",
+      "image_url": "https://archive.org/services/img/DW_20270101_130000_DW_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DW_20270101_130000_DW_News",
+      "description_zh": "画面候选标签：a building、text on screen、an explosion、a news studio、a road、flooding、a city street、a crowd、a protest、police、屏幕文字、a train",
+      "description_en": "Visual candidate labels: a building, text on screen, an explosion, a news studio, a road, flooding, a city street, a crowd, a protest, police, 屏幕文字, a train",
+      "keywords": "a building,text on screen,an explosion,a news studio,a road,flooding,a city street,a crowd,a protest,police,屏幕文字,a train,a map,a flag,a speech,smoke,running,抗议活动,建筑物,fire",
       "visual_labels": [
         {
-          "label": "a speech",
-          "score": 0.3863
-        },
-        {
-          "label": "a protest",
-          "score": 0.3625
-        },
-        {
-          "label": "smoke",
-          "score": 0.362
-        },
-        {
-          "label": "a news studio",
-          "score": 0.3576
-        },
-        {
-          "label": "a flag",
-          "score": 0.3538
-        },
-        {
-          "label": "a forest",
-          "score": 0.353
-        },
-        {
-          "label": "新闻演播室",
-          "score": 0.3516
-        },
-        {
-          "label": "演讲",
-          "score": 0.3486
+          "label": "a building",
+          "score": 0.3904
         },
         {
           "label": "text on screen",
-          "score": 0.3455
-        },
-        {
-          "label": "屏幕文字",
-          "score": 0.3453
-        },
-        {
-          "label": "乡村",
-          "score": 0.344
-        },
-        {
-          "label": "人",
-          "score": 0.3434
-        },
-        {
-          "label": "爆炸",
-          "score": 0.3424
-        },
-        {
-          "label": "flooding",
-          "score": 0.3418
-        },
-        {
-          "label": "a river",
-          "score": 0.3414
-        },
-        {
-          "label": "fire",
-          "score": 0.3409
-        },
-        {
-          "label": "旗帜",
-          "score": 0.339
-        },
-        {
-          "label": "动物",
-          "score": 0.3375
-        },
-        {
-          "label": "an animal",
-          "score": 0.3375
+          "score": 0.379
         },
         {
           "label": "an explosion",
-          "score": 0.3371
+          "score": 0.3654
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3647
+        },
+        {
+          "label": "a road",
+          "score": 0.3644
+        },
+        {
+          "label": "flooding",
+          "score": 0.3574
+        },
+        {
+          "label": "a city street",
+          "score": 0.3569
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3553
+        },
+        {
+          "label": "a protest",
+          "score": 0.3538
+        },
+        {
+          "label": "police",
+          "score": 0.3524
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3523
+        },
+        {
+          "label": "a train",
+          "score": 0.3519
+        },
+        {
+          "label": "a map",
+          "score": 0.3479
+        },
+        {
+          "label": "a flag",
+          "score": 0.3432
+        },
+        {
+          "label": "a speech",
+          "score": 0.3419
+        },
+        {
+          "label": "smoke",
+          "score": 0.3414
+        },
+        {
+          "label": "running",
+          "score": 0.3398
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3397
+        },
+        {
+          "label": "建筑物",
+          "score": 0.3396
+        },
+        {
+          "label": "fire",
+          "score": 0.3378
+        }
+      ]
+    },
+    {
+      "id": "DR1_20270101_103000",
+      "title": "that it is entirely due to an accident, there are probably some people who do it deliberately here, so that means those bubbles, where you can sort your waste, where it then goes d…",
+      "source": "DR1",
+      "date": "2027-01-01T00:00:00Z",
+      "image_url": "https://archive.org/services/img/DR1_20270101_103000/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/DR1_20270101_103000",
+      "description_zh": "画面候选标签：a news studio、fire、an explosion、a truck、text on screen、a protest、police、a car、a train、flooding、新闻演播室、抗议活动",
+      "description_en": "Visual candidate labels: a news studio, fire, an explosion, a truck, text on screen, a protest, police, a car, a train, flooding, 新闻演播室, 抗议活动",
+      "keywords": "a news studio,fire,an explosion,a truck,text on screen,a protest,police,a car,a train,flooding,新闻演播室,抗议活动,a sports match,屏幕文字,警察,an airplane,a crowd,火灾,military,a speech",
+      "visual_labels": [
+        {
+          "label": "a news studio",
+          "score": 0.4296
+        },
+        {
+          "label": "fire",
+          "score": 0.4224
+        },
+        {
+          "label": "an explosion",
+          "score": 0.415
+        },
+        {
+          "label": "a truck",
+          "score": 0.4104
+        },
+        {
+          "label": "text on screen",
+          "score": 0.3992
+        },
+        {
+          "label": "a protest",
+          "score": 0.3896
+        },
+        {
+          "label": "police",
+          "score": 0.387
+        },
+        {
+          "label": "a car",
+          "score": 0.3819
+        },
+        {
+          "label": "a train",
+          "score": 0.3773
+        },
+        {
+          "label": "flooding",
+          "score": 0.376
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3741
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3722
+        },
+        {
+          "label": "a sports match",
+          "score": 0.3688
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3687
+        },
+        {
+          "label": "警察",
+          "score": 0.3653
+        },
+        {
+          "label": "an airplane",
+          "score": 0.3642
+        },
+        {
+          "label": "a crowd",
+          "score": 0.3613
+        },
+        {
+          "label": "火灾",
+          "score": 0.3612
+        },
+        {
+          "label": "military",
+          "score": 0.3586
+        },
+        {
+          "label": "a speech",
+          "score": 0.3555
+        }
+      ]
+    },
+    {
+      "id": "RT_20270101_050000_News",
+      "title": "somehow i managed to get out, i had intended to stop by a pharmacy, so i turned in here, i turned in and well, that's where i ended up.",
+      "source": "RT",
+      "date": "2027-01-01T00:00:00Z",
+      "image_url": "https://archive.org/services/img/RT_20270101_050000_News/full/pct:200/0/default.jpg",
+      "replay_url": "https://archive.org/details/RT_20270101_050000_News",
+      "description_zh": "画面候选标签：text on screen、抗议活动、旗帜、烟雾、军队、a news studio、military、新闻演播室、屏幕文字、a protest、警察、police",
+      "description_en": "Visual candidate labels: text on screen, 抗议活动, 旗帜, 烟雾, 军队, a news studio, military, 新闻演播室, 屏幕文字, a protest, 警察, police",
+      "keywords": "text on screen,抗议活动,旗帜,烟雾,军队,a news studio,military,新闻演播室,屏幕文字,a protest,警察,police,the countryside,乡村,爆炸,basketball,an explosion,人群,running,a flag",
+      "visual_labels": [
+        {
+          "label": "text on screen",
+          "score": 0.3924
+        },
+        {
+          "label": "抗议活动",
+          "score": 0.3866
+        },
+        {
+          "label": "旗帜",
+          "score": 0.3821
+        },
+        {
+          "label": "烟雾",
+          "score": 0.3786
+        },
+        {
+          "label": "军队",
+          "score": 0.3782
+        },
+        {
+          "label": "a news studio",
+          "score": 0.3734
+        },
+        {
+          "label": "military",
+          "score": 0.3731
+        },
+        {
+          "label": "新闻演播室",
+          "score": 0.3705
+        },
+        {
+          "label": "屏幕文字",
+          "score": 0.3697
+        },
+        {
+          "label": "a protest",
+          "score": 0.3666
+        },
+        {
+          "label": "警察",
+          "score": 0.3611
+        },
+        {
+          "label": "police",
+          "score": 0.3588
+        },
+        {
+          "label": "the countryside",
+          "score": 0.3563
+        },
+        {
+          "label": "乡村",
+          "score": 0.3549
+        },
+        {
+          "label": "爆炸",
+          "score": 0.3537
+        },
+        {
+          "label": "basketball",
+          "score": 0.3532
+        },
+        {
+          "label": "an explosion",
+          "score": 0.3527
+        },
+        {
+          "label": "人群",
+          "score": 0.3523
+        },
+        {
+          "label": "running",
+          "score": 0.3521
+        },
+        {
+          "label": "a flag",
+          "score": 0.3488
         }
       ]
     }
